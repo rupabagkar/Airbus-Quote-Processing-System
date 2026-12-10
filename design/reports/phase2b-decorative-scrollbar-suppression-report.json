@@ -1,0 +1,7 @@
+{
+  "generatedAt": "2026-12-10T16:27:45.436Z",
+  "reportId": "phase2b-decorative-scrollbar-suppression-report",
+  "scopeStatement": "Generic, geometry/name-driven detection — no project/screen/route/node-ID-specific logic. Applies to any Figma URL whose design contains a decorative scrollbar-illustration layer group.",
+  "totalSuppressed": 0,
+  "suppressedLayers": []
+}

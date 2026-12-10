@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="6" failures="0" skipped="0" time="0.74">
+  <testsuite name="ConfidenceAuditor" tests="6" failures="0" skipped="0">
+    <testcase name="run-context-available" classname="ConfidenceAuditor.run-context-available">
+    </testcase>
+    <testcase name="confidence-overall-generated" classname="ConfidenceAuditor.confidence-overall-generated">
+    </testcase>
+    <testcase name="confidence-readiness" classname="ConfidenceAuditor.confidence-readiness">
+    </testcase>
+    <testcase name="json-report-written" classname="ConfidenceAuditor.json-report-written">
+    </testcase>
+    <testcase name="md-report-written" classname="ConfidenceAuditor.md-report-written">
+    </testcase>
+    <testcase name="confidence-report-shape" classname="ConfidenceAuditor.confidence-report-shape">
+    </testcase>
+  </testsuite>
+</testsuites>

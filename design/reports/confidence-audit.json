@@ -1,0 +1,258 @@
+{
+  "generatedAt": "2026-12-10T16:45:13.956Z",
+  "project": "Airbus-Quote-Processing-System",
+  "confidenceReport": {
+    "overallScore": 61,
+    "readiness": "needs_review",
+    "categoryScores": {
+      "requirementClarity": 85,
+      "impactConfidence": 60,
+      "changePlanCompleteness": 10,
+      "patchCompleteness": 75,
+      "acCoverage": 50,
+      "testCoverage": 38,
+      "securityHealth": 90,
+      "modeSafety": 80
+    },
+    "blockers": [],
+    "warnings": [
+      "No ChangePlan operations found for non-trivial scope",
+      "AC coverage below threshold: 50%"
+    ],
+    "recommendations": [
+      "Add explicit change plan operations for impacted files",
+      "Complete acceptance task coverage before readiness sign-off"
+    ]
+  },
+  "inputs": {
+    "hasRequirement": true,
+    "acceptanceTasks": 0,
+    "businessRules": 0,
+    "businessRequirements": {
+      "count": 24,
+      "byConfidence": {
+        "high": 23,
+        "medium": 1,
+        "low": 0
+      },
+      "items": [
+        {
+          "id": "br-1",
+          "description": "A held line is not released for quoting until a Sales Manager approves the discount.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-2",
+          "description": "An approved discount releases the line; a rejected discount keeps the line held with the contract discount.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-3",
+          "description": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-4",
+          "description": "A line whose requested part is superseded is shown as Superseded and the replacement part becomes the quoted part number, while the requested part number stays visible next to it.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-5",
+          "description": "A line with no catalogue match is shown as No Match and flagged for analyst review.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-6",
+          "description": "An acknowledgement made within 15 minutes is recorded as Within target.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-7",
+          "description": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-8",
+          "description": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-9",
+          "description": "An RFQ with no urgency indicator is not flagged as AOG and keeps its normal queue position.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-10",
+          "description": "Lines whose confidence score is below the review threshold are marked Needs Review and highlighted.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-11",
+          "description": "Saving a line changes the line to Confirmed and confirms the save with the message 'Line saved'.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-12",
+          "description": "Extraction works for email body, Excel, PDF and scanned RFQs.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-13",
+          "description": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-14",
+          "description": "Each resolved line shows warehouse, condition code, available quantity and lead time in days, and a part held in several warehouses is shown as one row per warehouse.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-15",
+          "description": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-16",
+          "description": "The RFQ intake job runs on a schedule, capturing messages every 5 minutes.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-17",
+          "description": "Release Lines for Quoting first opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines sends the request and Cancel closes it without saving.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-18",
+          "description": "Approve sends decision Approved, Reject sends decision Rejected, and Cancel closes the Decision dialog without saving.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-19",
+          "description": "Acknowledge AOG has no input fields: it sends acknowledgedBy as the signed-in user and priorityHandlingStarted true.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-20",
+          "description": "The customer name and code are shown above the Extracted Lines table together with their confidence score.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-21",
+          "description": "The summary above the Resolved Lines table shows Total lines, Matched, Superseded and No Match counts for the RFQ.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-22",
+          "description": "Clicking Edit on a row of the Extracted Lines Table fills the Edit Line form with that line's partNumber, quantity and reviewStatus.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-23",
+          "description": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments.",
+          "confidence": "high"
+        },
+        {
+          "id": "br-24",
+          "description": "rfqId and lineId are optional query parameters on the discount approvals request; when given, the table shows only that line's approvals.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "changeOperations": 0,
+    "patches": 14,
+    "validations": 24,
+    "warnings": 23,
+    "provenance": {
+      "totals": {
+        "total": 138,
+        "deterministic": 47,
+        "llm": 91,
+        "tagged": 138,
+        "untagged": 0
+      },
+      "byCategory": {
+        "uiChanges": {
+          "total": 12,
+          "deterministic": 0,
+          "llm": 12,
+          "tagged": 12,
+          "untagged": 0
+        },
+        "apiChanges": {
+          "total": 8,
+          "deterministic": 0,
+          "llm": 8,
+          "tagged": 8,
+          "untagged": 0
+        },
+        "stateChanges": {
+          "total": 7,
+          "deterministic": 0,
+          "llm": 7,
+          "tagged": 7,
+          "untagged": 0
+        },
+        "validationChanges": {
+          "total": 6,
+          "deterministic": 3,
+          "llm": 3,
+          "tagged": 6,
+          "untagged": 0
+        },
+        "navigationChanges": {
+          "total": 14,
+          "deterministic": 0,
+          "llm": 14,
+          "tagged": 14,
+          "untagged": 0
+        },
+        "dataChanges": {
+          "total": 0,
+          "deterministic": 0,
+          "llm": 0,
+          "tagged": 0,
+          "untagged": 0
+        },
+        "businessRules": {
+          "total": 56,
+          "deterministic": 32,
+          "llm": 24,
+          "tagged": 56,
+          "untagged": 0
+        },
+        "conditionalBehaviors": {
+          "total": 5,
+          "deterministic": 0,
+          "llm": 5,
+          "tagged": 5,
+          "untagged": 0
+        },
+        "accessibilityRequirements": {
+          "total": 0,
+          "deterministic": 0,
+          "llm": 0,
+          "tagged": 0,
+          "untagged": 0
+        },
+        "interactionFlows": {
+          "total": 30,
+          "deterministic": 12,
+          "llm": 18,
+          "tagged": 30,
+          "untagged": 0
+        }
+      },
+      "llmDerivedCategories": [
+        "uiChanges",
+        "apiChanges",
+        "stateChanges",
+        "validationChanges",
+        "navigationChanges",
+        "businessRules",
+        "conditionalBehaviors",
+        "interactionFlows"
+      ],
+      "absentCategories": []
+    }
+  }
+}

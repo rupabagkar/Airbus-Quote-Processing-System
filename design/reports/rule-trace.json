@@ -1,0 +1,1067 @@
+{
+  "generatedAt": "2026-12-10T16:30:18.573Z",
+  "backendDirs": [
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend"
+  ],
+  "totals": {
+    "texts": 0,
+    "textsTraced": 0,
+    "endpoints": 18,
+    "endpointsTraced": 18,
+    "endpointsNotCalled": 0,
+    "untested": 0
+  },
+  "texts": [],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discount-approvals",
+      "status": "traced",
+      "frontend": [
+        "pages/DecisionPage.tsx",
+        "pages/DiscountApprovalsPage.tsx",
+        "services/decisionService.ts",
+        "services/discountApprovalService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/DiscountApprovalsPostApprovalIdDecisionRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/DecisionPage.tsx",
+        "pages/DiscountApprovalsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/discount-approvals/{approvalId}/decision",
+      "status": "traced",
+      "frontend": [
+        "pages/DecisionPage.tsx",
+        "pages/DiscountApprovalsPage.tsx",
+        "services/decisionService.ts",
+        "services/discountApprovalService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/DiscountApprovalsPostApprovalIdDecisionRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/DecisionPage.tsx",
+        "pages/DiscountApprovalsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users/me/permissions",
+      "status": "traced",
+      "frontend": [
+        "services/permissionService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/UsersController.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/DecisionPage.tsx",
+        "pages/DiscountApprovalsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discount-approvals/summary",
+      "status": "traced",
+      "frontend": [
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsController.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/DiscountApprovalsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/aog-timer",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "pages/RfqDetailPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "pages/RfqDetailPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/summary",
+      "status": "traced",
+      "frontend": [
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AnalystQueuePage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/aog-pending",
+      "status": "traced",
+      "frontend": [
+        "pages/AnalystQueuePage.tsx",
+        "services/aogPendingService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AnalystQueuePage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/lines",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/rfqs/{rfqId}/release",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/rfqs",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}",
+      "status": "traced",
+      "frontend": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "services/alternateService.ts",
+        "services/aogAcknowledgementService.ts",
+        "services/aogPendingService.ts",
+        "services/aogTimerService.ts",
+        "services/availabilityPricingService.ts",
+        "services/lineService.ts",
+        "services/partResolutionService.ts",
+        "services/releaseService.ts",
+        "services/rfqService.ts",
+        "services/summaryService.ts"
+      ],
+      "backend": [
+        "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+        "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "calledFrom": [
+        "pages/AlternatesPanelPage.tsx",
+        "pages/AnalystQueuePage.tsx",
+        "pages/AvailabilityPricingPage.tsx",
+        "pages/EditLinePage.tsx",
+        "pages/ExtractedLinesPage.tsx",
+        "pages/PartResolutionPage.tsx",
+        "pages/RfqDetailPage.tsx"
+      ]
+    }
+  ],
+  "placeholders": [
+    {
+      "label": "arrow-right",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "flag",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Availability &amp; Pricing",
+      "file": "pages/AlternatesPanelPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Mailbox",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "CustomerPortal",
+      "file": "pages/AnalystQueuePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Hydraulic filter element",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "5 lines ready",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "·",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "1 line held",
+      "file": "pages/AvailabilityPricingPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Contract discount",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "arrow-right",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Requested discount",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Dismiss",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Review",
+      "file": "pages/DecisionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Dismiss",
+      "file": "pages/DiscountApprovalsPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Part Resolution",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "alert",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "1",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "2",
+      "file": "pages/EditLinePage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "alert",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "1",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "2",
+      "file": "pages/ExtractedLinesPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "flag",
+      "file": "pages/PartResolutionPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Customers",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Reports",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Settings",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Updated 09 Dec 2026, 09:42 UTC",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "bell",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "MS",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "more-horizontal",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "Due 09 Dec 2026, 10:29 CET",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "10:14 received",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "35% of the 15-minute window elapsed",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "10:29 due",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    },
+    {
+      "label": "alert",
+      "file": "pages/RfqDetailPage.tsx",
+      "storyNames": false
+    }
+  ],
+  "unreachable": [
+    {
+      "route": "/rfq-detail/:rfqId",
+      "file": "pages/routes.tsx"
+    },
+    {
+      "route": "/extracted-lines/:rfqId",
+      "file": "pages/routes.tsx"
+    },
+    {
+      "route": "/part-resolution/:rfqId",
+      "file": "pages/routes.tsx"
+    },
+    {
+      "route": "/availability-pricing/:rfqId",
+      "file": "pages/routes.tsx"
+    },
+    {
+      "route": "/decision/:approvalId",
+      "file": "pages/routes.tsx"
+    }
+  ]
+}

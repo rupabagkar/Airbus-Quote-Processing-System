@@ -1,0 +1,11 @@
+{
+  "note": "What the design does not show, for its designer (not code defects).",
+  "gaps": [
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/RfqDetailPage.tsx",
+      "nodeId": "131:64",
+      "name": "Icon/chevron-right",
+      "gap": "nothing for it to open in the design"
+    }
+  ]
+}

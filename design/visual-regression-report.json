@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-10T16:30:20.335Z",
+  "screensCompared": 0,
+  "methodology": "heuristic-source-text-analysis",
+  "limitations": [
+    "Does not capture or compare screenshots — no real pixel/visual diff against the Figma design is performed.",
+    "Scores start from fixed baseline constants and are only adjusted by regex heuristics on generated source text.",
+    "figmaContext is loaded but not used for any structural or visual comparison."
+  ],
+  "heuristicFidelityScore": 0,
+  "heuristicVisualScore": 0,
+  "colorAccuracy": 0,
+  "typographyAccuracy": 0,
+  "layoutAccuracy": 0,
+  "spacingAccuracy": 0,
+  "totalIssues": 0,
+  "issuesBySeverity": {
+    "critical": 0,
+    "major": 0,
+    "minor": 0
+  },
+  "screensWithIssues": 0,
+  "regressions": [],
+  "heuristicResult": "HEURISTIC_REVIEW_REQUIRED"
+}

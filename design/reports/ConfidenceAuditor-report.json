@@ -1,0 +1,206 @@
+{
+  "agent": "ConfidenceAuditor",
+  "version": "2.0.0",
+  "success": true,
+  "status": "success",
+  "noOp": false,
+  "noOpReason": null,
+  "noOpRetracted": null,
+  "artifacts": [
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\confidence-audit.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\confidence-audit.md"
+  ],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:31:10.753Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "Read agent-config.json from c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\agent-config.json",
+      "context": {
+        "scope": "greenfield",
+        "framework": "react"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:10.754Z",
+      "phase": "plan",
+      "decision": "Config merge: inheriting global API keys",
+      "rationale": "Project config has no API keys, using global: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:10.754Z",
+      "phase": "plan",
+      "decision": "Global config merged",
+      "rationale": "~/.agent-panel/config.json — providers: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:10.760Z",
+      "phase": "plan",
+      "decision": "Output directory resolved",
+      "rationale": "Sub-project dir: c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "context": {
+        "outputDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:10.771Z",
+      "phase": "execute",
+      "decision": "Readiness: needs_review",
+      "rationale": "Overall confidence score 61",
+      "context": {
+        "blockers": 0,
+        "warnings": 2,
+        "categoryScores": {
+          "requirementClarity": 85,
+          "impactConfidence": 60,
+          "changePlanCompleteness": 10,
+          "patchCompleteness": 75,
+          "acCoverage": 50,
+          "testCoverage": 38,
+          "securityHealth": 90,
+          "modeSafety": 80
+        }
+      },
+      "severity": "info"
+    }
+  ],
+  "gates": [
+    {
+      "id": "run-context-available",
+      "description": "design/run-context.json exists",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "confidence-overall-generated",
+      "description": "ConfidenceReport generated",
+      "status": "pass",
+      "message": "overallScore=61",
+      "data": null
+    },
+    {
+      "id": "confidence-readiness",
+      "description": "Readiness state computed",
+      "status": "pass",
+      "message": "needs_review",
+      "data": null
+    },
+    {
+      "id": "json-report-written",
+      "description": "confidence-audit.json produced",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "md-report-written",
+      "description": "confidence-audit.md produced",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "confidence-report-shape",
+      "description": "ConfidenceReport shape is valid",
+      "status": "pass",
+      "message": "",
+      "data": null
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "duration": 45,
+    "gatesTotal": 6,
+    "gatesPassed": 6
+  },
+  "duration": 743,
+  "failureType": null,
+  "retryable": false,
+  "exitContract": {
+    "idempotent": false,
+    "writes": [
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\confidence-audit.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\confidence-audit.md"
+    ],
+    "semanticOutcomeHash": null,
+    "noOp": false
+  },
+  "artifactOwnership": {
+    "owned": [
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\confidence-audit.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\confidence-audit.md"
+    ],
+    "touched": [],
+    "read": []
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 54,
+        "heapTotal": 14,
+        "heapUsed": 11,
+        "external": 6,
+        "arrayBuffers": 0
+      },
+      "cpu": 0,
+      "elapsed": 111,
+      "memoryPercent": "0.5",
+      "cpuPercent": "0.0",
+      "executionPercent": "0.0"
+    },
+    "averages": {
+      "memory": 11,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 11,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 0,
+    "elapsed": 111
+  },
+  "llmUsage": {
+    "calls": 0,
+    "totals": {
+      "calls": 0,
+      "callsOk": 0,
+      "callsFailed": 0,
+      "callsWithUsage": 0,
+      "callsWithoutUsage": 0,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "durationMs": 0,
+      "usageAvailable": false
+    },
+    "byAgent": {},
+    "byComponent": {},
+    "byProvider": {},
+    "providers": [],
+    "models": [],
+    "agent": "ConfidenceAuditor",
+    "droppedRecords": 0,
+    "records": []
+  },
+  "code": 0,
+  "safetyNet": {
+    "agentId": "ConfidenceAuditor",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "healingPass": true
+}

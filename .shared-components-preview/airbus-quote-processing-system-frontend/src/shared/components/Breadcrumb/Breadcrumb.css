@@ -1,0 +1,47 @@
+.sc-breadcrumb, .sc-breadcrumb * {
+  box-sizing: border-box;
+}
+
+.sc-breadcrumb__n0 {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+}
+
+.sc-breadcrumb__n1 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+  white-space: nowrap;
+}
+
+.sc-breadcrumb__n2 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-breadcrumb__n3 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+  white-space: nowrap;
+}
+
+.sc-breadcrumb__n4 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-breadcrumb__n5 {
+  color: #09151f;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 19px;
+  white-space: nowrap;
+}

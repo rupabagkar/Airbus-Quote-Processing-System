@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/UIBuilder",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "no-orphan-components",
+              "shortDescription": {
+                "text": "8 orphan component(s) not referenced by any screen"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "token-usage",
+              "shortDescription": {
+                "text": "Generated code uses design tokens, not raw values"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "a11y-attributes",
+              "shortDescription": {
+                "text": "Accessibility attributes present on generated components"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "tsc-compile-check",
+              "shortDescription": {
+                "text": "Generated TypeScript has 18 compile error(s)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "vision-validation",
+              "shortDescription": {
+                "text": "Vision validation disabled in config"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "no-orphan-components",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "01Analyst-Queue, 02Rfq-Detail, 03Extracted-Lines, 03Edit-Line, 04Part-Resolution, 05Availability-Pricing, 06Discount-Approvals, 06Decision"
+          }
+        },
+        {
+          "ruleId": "token-usage",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "24 raw value(s) detected — prefer design tokens"
+          }
+        },
+        {
+          "ruleId": "a11y-attributes",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "30 a11y issues found"
+          }
+        },
+        {
+          "ruleId": "token-usage",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "361 raw value(s) found"
+          }
+        },
+        {
+          "ruleId": "tsc-compile-check",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "tsc --noEmit reported 18 error(s); declared but not installed yet: msw, @testing-library/react, @tanstack/react-query, socket.io-client, i18next, react-i18next, web-vitals, swagger-ui-react. First errors: src/__tests__/utils/testUtils.tsx(8,31): error TS2307: Cannot find module '@/contexts/ToastContext' or its corresponding type declarations.\nsrc/pages/AlternatesPanelPage.tsx(12,30): error TS2307: Cannot find module '../services/alternateService' or its corresponding type declarations.\nsrc/pages/Alte"
+          }
+        },
+        {
+          "ruleId": "vision-validation",
+          "ruleIndex": 4,
+          "level": "warning",
+          "message": {
+            "text": "Vision validation disabled in config"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-12-10T16:20:49.814Z",
+          "endTimeUtc": "2026-12-10T16:27:45.435Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="3" failures="0" skipped="0" time="292.51">
+  <testsuite name="SemanticContextExtractionAgent" tests="3" failures="0" skipped="0">
+    <testcase name="design-ir-exists" classname="SemanticContextExtractionAgent.design-ir-exists">
+    </testcase>
+    <testcase name="semantic-ir-written-and-valid" classname="SemanticContextExtractionAgent.semantic-ir-written-and-valid">
+    </testcase>
+    <testcase name="semantic-ir-schema" classname="SemanticContextExtractionAgent.semantic-ir-schema">
+    </testcase>
+  </testsuite>
+</testsuites>

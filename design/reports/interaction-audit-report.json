@@ -1,0 +1,2293 @@
+{
+  "projectDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "screens": [
+    {
+      "screen": "AlternatesPanelPage",
+      "findings": [
+        {
+          "control": "close-icon:Close",
+          "detectedSemantic": "STANDALONE_ACTION_ICON (close/dismiss)",
+          "evidence": "alt=\"Close\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex present",
+          "status": "pass",
+          "nodeId": "139:1087"
+        },
+        {
+          "control": "clickable-img:Close",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:1087"
+        },
+        {
+          "control": "clickable-img:Icon/arrow-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:1097"
+        },
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I139:705;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I139:705;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I139:705;179:184"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "139:709"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "139:711"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "139:720"
+        },
+        {
+          "control": "card:Total lines\n                  ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "139:747"
+        },
+        {
+          "control": "card:Matched\n                  7\n  ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "139:757"
+        },
+        {
+          "control": "card:Superseded\n                  3",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "139:767"
+        },
+        {
+          "control": "card:No Match\n                  2\n ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "139:777"
+        },
+        {
+          "control": "selection-control:139:797",
+          "detectedSemantic": "tab bound to shared state \"row2\"",
+          "evidence": "aria-selected/checked={row2 === \"139:797\"}",
+          "generatedBehavior": "visual appearance references \"row2\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "139:797"
+        },
+        {
+          "control": "selection-control:139:801",
+          "detectedSemantic": "tab bound to shared state \"row2\"",
+          "evidence": "aria-selected/checked={row2 === \"139:801\"}",
+          "generatedBehavior": "visual appearance references \"row2\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "139:801"
+        },
+        {
+          "control": "selection-control:139:805",
+          "detectedSemantic": "tab bound to shared state \"row2\"",
+          "evidence": "aria-selected/checked={row2 === \"139:805\"}",
+          "generatedBehavior": "visual appearance references \"row2\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "139:805"
+        },
+        {
+          "control": "selection-control:139:809",
+          "detectedSemantic": "tab bound to shared state \"row2\"",
+          "evidence": "aria-selected/checked={row2 === \"139:809\"}",
+          "generatedBehavior": "visual appearance references \"row2\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "139:809"
+        },
+        {
+          "control": "clickable-tr:View Alternates",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 256138,
+            "end": 256144,
+            "loc": {
+              "start": {
+                "line": 5010,
+                "column": 42,
+                "index": 256138
+              },
+              "end": {
+                "line": 5010,
+                "column": 48,
+                "index": 256144
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 256138,
+              "end": 256141,
+              "loc": {
+                "start": {
+                  "line": 5010,
+                  "column": 42,
+                  "index": 256138
+                },
+                "end": {
+                  "line": 5010,
+                  "column": 45,
+                  "index": 256141
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 256142,
+              "end": 256144,
+              "loc": {
+                "start": {
+                  "line": 5010,
+                  "column": 46,
+                  "index": 256142
+                },
+                "end": {
+                  "line": 5010,
+                  "column": 48,
+                  "index": 256144
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "139:921"
+        },
+        {
+          "control": "clickable-img:Button/chevron-left",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:1064"
+        },
+        {
+          "control": "clickable-img:Button/chevron-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:1069"
+        },
+        {
+          "control": "clickable-img:Icon tile/flag",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:1072"
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "AnalystQueuePage",
+      "findings": [
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I128:41;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I128:41;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I128:41;179:184"
+        },
+        {
+          "control": "icon:Icon tile/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "128:75"
+        },
+        {
+          "control": "selection-control:128:129",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"128:129\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "128:129"
+        },
+        {
+          "control": "selection-control:128:132",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"128:132\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "128:132"
+        },
+        {
+          "control": "clickable-p:RFQ",
+          "detectedSemantic": "non-native clickable <p>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "128:133"
+        },
+        {
+          "control": "selection-control:181:5124",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"181:5124\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "181:5124"
+        },
+        {
+          "control": "selection-control:181:5134",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"181:5134\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "181:5134"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "128:205"
+        },
+        {
+          "control": "card:Acknowledge in\n               ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "128:318"
+        },
+        {
+          "control": "selection-control:128:318",
+          "detectedSemantic": "tab bound to shared state \"aOGCards\"",
+          "evidence": "aria-selected/checked={aOGCards === String(item.rfqId)}",
+          "generatedBehavior": "visual appearance references \"aOGCards\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "128:318"
+        },
+        {
+          "control": "card:Acknowledge in",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "160:2303"
+        },
+        {
+          "control": "card:Acknowledge in\n               ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "128:208"
+        },
+        {
+          "control": "selection-control:128:208",
+          "detectedSemantic": "tab bound to shared state \"aOGCards\"",
+          "evidence": "aria-selected/checked={aOGCards === String(item.rfqId)}",
+          "generatedBehavior": "visual appearance references \"aOGCards\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "128:208"
+        },
+        {
+          "control": "card:Acknowledge in",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "160:2291"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-down",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-down\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "128:172"
+        },
+        {
+          "control": "clickable-tr:Open RFQ",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 228062,
+            "end": 228068,
+            "loc": {
+              "start": {
+                "line": 4481,
+                "column": 40,
+                "index": 228062
+              },
+              "end": {
+                "line": 4481,
+                "column": 46,
+                "index": 228068
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 228062,
+              "end": 228065,
+              "loc": {
+                "start": {
+                  "line": 4481,
+                  "column": 40,
+                  "index": 228062
+                },
+                "end": {
+                  "line": 4481,
+                  "column": 43,
+                  "index": 228065
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 228066,
+              "end": 228068,
+              "loc": {
+                "start": {
+                  "line": 4481,
+                  "column": 44,
+                  "index": 228066
+                },
+                "end": {
+                  "line": 4481,
+                  "column": 46,
+                  "index": 228068
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "clickable-img:Button/chevron-left",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "128:622"
+        },
+        {
+          "control": "clickable-img:Button/chevron-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "128:641"
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "AvailabilityPricingPage",
+      "findings": [
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I176:979;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I176:979;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I176:979;179:184"
+        },
+        {
+          "control": "clickable-nav:Analyst Queue\n                ",
+          "detectedSemantic": "non-native clickable <nav>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "176:1002"
+        },
+        {
+          "control": "clickable-div:Analyst Queue",
+          "detectedSemantic": "non-native clickable <div>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "176:1003"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "176:1019"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "176:1025"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "176:1043"
+        },
+        {
+          "control": "selection-control:176:1106",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"176:1106\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "176:1106"
+        },
+        {
+          "control": "selection-control:176:1108",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"176:1108\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "176:1108"
+        },
+        {
+          "control": "selection-control:176:1110",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"176:1110\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "176:1110"
+        },
+        {
+          "control": "clickable-tr:[object Object]",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 204722,
+            "end": 204728,
+            "loc": {
+              "start": {
+                "line": 4092,
+                "column": 40,
+                "index": 204722
+              },
+              "end": {
+                "line": 4092,
+                "column": 46,
+                "index": 204728
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 204722,
+              "end": 204725,
+              "loc": {
+                "start": {
+                  "line": 4092,
+                  "column": 40,
+                  "index": 204722
+                },
+                "end": {
+                  "line": 4092,
+                  "column": 43,
+                  "index": 204725
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 204726,
+              "end": 204728,
+              "loc": {
+                "start": {
+                  "line": 4092,
+                  "column": 44,
+                  "index": 204726
+                },
+                "end": {
+                  "line": 4092,
+                  "column": 46,
+                  "index": 204728
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "clickable-img:Button/chevron-left",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "176:1365"
+        },
+        {
+          "control": "clickable-img:Button/chevron-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "176:1384"
+        },
+        {
+          "control": "row-group:3 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "3 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "row-group:4 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "4 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "DecisionPage",
+      "findings": [
+        {
+          "control": "close-icon:Close",
+          "detectedSemantic": "STANDALONE_ACTION_ICON (close/dismiss)",
+          "evidence": "alt=\"Close\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex present",
+          "status": "pass",
+          "nodeId": "180:970"
+        },
+        {
+          "control": "clickable-img:Close",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "180:970"
+        },
+        {
+          "control": "clickable-img:Icon/arrow-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "180:1002"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:1009"
+        },
+        {
+          "control": "icon:Icon/user",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "180:1013"
+        },
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I180:635;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I180:635;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I180:635;179:184"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:642"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:644"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:646"
+        },
+        {
+          "control": "selection-control:180:683",
+          "detectedSemantic": "tab bound to shared state \"statusFilter\"",
+          "evidence": "aria-selected/checked={statusFilter === \"180:683\"}",
+          "generatedBehavior": "visual appearance references \"statusFilter\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "180:683"
+        },
+        {
+          "control": "selection-control:180:686",
+          "detectedSemantic": "tab bound to shared state \"statusFilter\"",
+          "evidence": "aria-selected/checked={statusFilter === \"180:686\"}",
+          "generatedBehavior": "visual appearance references \"statusFilter\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "180:686"
+        },
+        {
+          "control": "selection-control:180:688",
+          "detectedSemantic": "tab bound to shared state \"statusFilter\"",
+          "evidence": "aria-selected/checked={statusFilter === \"180:688\"}",
+          "generatedBehavior": "visual appearance references \"statusFilter\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "180:688"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:693"
+        },
+        {
+          "control": "clickable-tr:Review",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 250590,
+            "end": 250596,
+            "loc": {
+              "start": {
+                "line": 5010,
+                "column": 42,
+                "index": 250590
+              },
+              "end": {
+                "line": 5010,
+                "column": 48,
+                "index": 250596
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 250590,
+              "end": 250593,
+              "loc": {
+                "start": {
+                  "line": 5010,
+                  "column": 42,
+                  "index": 250590
+                },
+                "end": {
+                  "line": 5010,
+                  "column": 45,
+                  "index": 250593
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 250594,
+              "end": 250596,
+              "loc": {
+                "start": {
+                  "line": 5010,
+                  "column": 46,
+                  "index": 250594
+                },
+                "end": {
+                  "line": 5010,
+                  "column": 48,
+                  "index": 250596
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "180:763"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:739"
+        },
+        {
+          "control": "clickable-div:180:957",
+          "detectedSemantic": "non-native clickable <div>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "180:957"
+        },
+        {
+          "control": "row-group:3 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "3 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "row-group:4 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "4 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "DiscountApprovalsPage",
+      "findings": [
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I180:183;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I180:183;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I180:183;179:184"
+        },
+        {
+          "control": "clickable-nav:Analyst Queue\n                ",
+          "detectedSemantic": "non-native clickable <nav>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "180:208"
+        },
+        {
+          "control": "clickable-div:Analyst Queue",
+          "detectedSemantic": "non-native clickable <div>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "180:209"
+        },
+        {
+          "control": "selection-control:180:276",
+          "detectedSemantic": "tab bound to shared state \"statusFilter\"",
+          "evidence": "aria-selected/checked={statusFilter === \"180:276\"}",
+          "generatedBehavior": "visual appearance references \"statusFilter\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "180:276"
+        },
+        {
+          "control": "selection-control:180:280",
+          "detectedSemantic": "tab bound to shared state \"statusFilter\"",
+          "evidence": "aria-selected/checked={statusFilter === \"180:280\"}",
+          "generatedBehavior": "visual appearance references \"statusFilter\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "180:280"
+        },
+        {
+          "control": "selection-control:180:282",
+          "detectedSemantic": "tab bound to shared state \"statusFilter\"",
+          "evidence": "aria-selected/checked={statusFilter === \"180:282\"}",
+          "generatedBehavior": "visual appearance references \"statusFilter\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "180:282"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:287"
+        },
+        {
+          "control": "clickable-tr:Review",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 170511,
+            "end": 170517,
+            "loc": {
+              "start": {
+                "line": 3465,
+                "column": 40,
+                "index": 170511
+              },
+              "end": {
+                "line": 3465,
+                "column": 46,
+                "index": 170517
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 170511,
+              "end": 170514,
+              "loc": {
+                "start": {
+                  "line": 3465,
+                  "column": 40,
+                  "index": 170511
+                },
+                "end": {
+                  "line": 3465,
+                  "column": 43,
+                  "index": 170514
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 170515,
+              "end": 170517,
+              "loc": {
+                "start": {
+                  "line": 3465,
+                  "column": 44,
+                  "index": 170515
+                },
+                "end": {
+                  "line": 3465,
+                  "column": 46,
+                  "index": 170517
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "180:371"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "180:337"
+        },
+        {
+          "control": "clickable-div:180:622",
+          "detectedSemantic": "non-native clickable <div>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "180:622"
+        },
+        {
+          "control": "row-group:4 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "4 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "EditLinePage",
+      "findings": [
+        {
+          "control": "close-icon:Close",
+          "detectedSemantic": "STANDALONE_ACTION_ICON (close/dismiss)",
+          "evidence": "alt=\"Close\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex present",
+          "status": "pass",
+          "nodeId": "135:824"
+        },
+        {
+          "control": "clickable-img:Close",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "135:824"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "135:835"
+        },
+        {
+          "control": "dropdown:select",
+          "detectedSemantic": "select",
+          "evidence": "tag=select",
+          "generatedBehavior": "value+onChange bound",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        },
+        {
+          "control": "submit:Save Line",
+          "detectedSemantic": "form submit button",
+          "evidence": "type=\"submit\"",
+          "generatedBehavior": "NO onClick/handler",
+          "accessibility": "",
+          "status": "fail",
+          "nodeId": null
+        },
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I135:505;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I135:505;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I135:505;179:184"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "135:509"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "135:511"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "135:520"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "135:529"
+        },
+        {
+          "control": "card:12\n                        lin",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:560"
+        },
+        {
+          "control": "card:3\n                        Need",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:566"
+        },
+        {
+          "control": "icon:Icon tile/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"alert\"",
+          "status": "pass",
+          "nodeId": "135:567"
+        },
+        {
+          "control": "clickable-img:Icon tile/alert",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "135:567"
+        },
+        {
+          "control": "card:9\n                        Conf",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:572"
+        },
+        {
+          "control": "card:85%\n                        Re",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:578"
+        },
+        {
+          "control": "selection-control:135:595",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"135:595\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "135:595"
+        },
+        {
+          "control": "selection-control:135:598",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"135:598\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "135:598"
+        },
+        {
+          "control": "selection-control:135:600",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"135:600\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "135:600"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "135:604"
+        },
+        {
+          "control": "clickable-tr:Edit",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 250212,
+            "end": 250218,
+            "loc": {
+              "start": {
+                "line": 4937,
+                "column": 42,
+                "index": 250212
+              },
+              "end": {
+                "line": 4937,
+                "column": 48,
+                "index": 250218
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 250212,
+              "end": 250215,
+              "loc": {
+                "start": {
+                  "line": 4937,
+                  "column": 42,
+                  "index": 250212
+                },
+                "end": {
+                  "line": 4937,
+                  "column": 45,
+                  "index": 250215
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 250216,
+              "end": 250218,
+              "loc": {
+                "start": {
+                  "line": 4937,
+                  "column": 46,
+                  "index": 250216
+                },
+                "end": {
+                  "line": 4937,
+                  "column": 48,
+                  "index": 250218
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "row-group:3 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "3 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "row-group:3 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "3 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "ExtractedLinesPage",
+      "findings": [
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I135:41;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I135:41;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I135:41;179:184"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "135:58"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "135:61"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "135:78"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "135:97"
+        },
+        {
+          "control": "card:12\n                      lines",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:133"
+        },
+        {
+          "control": "card:3\n                      Needs ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:140"
+        },
+        {
+          "control": "icon:Icon tile/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"alert\"",
+          "status": "pass",
+          "nodeId": "135:141"
+        },
+        {
+          "control": "clickable-img:Icon tile/alert",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "135:141"
+        },
+        {
+          "control": "card:9\n                      Confir",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:147"
+        },
+        {
+          "control": "card:85%\n                      Revi",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "135:154"
+        },
+        {
+          "control": "selection-control:135:171",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"135:171\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "135:171"
+        },
+        {
+          "control": "selection-control:181:5177",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"181:5177\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "181:5177"
+        },
+        {
+          "control": "selection-control:135:177",
+          "detectedSemantic": "tab bound to shared state \"segmentedControl\"",
+          "evidence": "aria-selected/checked={segmentedControl === \"135:177\"}",
+          "generatedBehavior": "visual appearance references \"segmentedControl\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "135:177"
+        },
+        {
+          "control": "nav-icon:Icon/arrow-up",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/arrow-up\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "135:181"
+        },
+        {
+          "control": "clickable-tr:Edit",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 195839,
+            "end": 195845,
+            "loc": {
+              "start": {
+                "line": 3902,
+                "column": 40,
+                "index": 195839
+              },
+              "end": {
+                "line": 3902,
+                "column": 46,
+                "index": 195845
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 195839,
+              "end": 195842,
+              "loc": {
+                "start": {
+                  "line": 3902,
+                  "column": 40,
+                  "index": 195839
+                },
+                "end": {
+                  "line": 3902,
+                  "column": 43,
+                  "index": 195842
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 195843,
+              "end": 195845,
+              "loc": {
+                "start": {
+                  "line": 3902,
+                  "column": 44,
+                  "index": 195843
+                },
+                "end": {
+                  "line": 3902,
+                  "column": 46,
+                  "index": 195845
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "row-group:3 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "3 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "row-group:3 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "3 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "PartResolutionPage",
+      "findings": [
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I139:181;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I139:181;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I139:181;179:184"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "139:198"
+        },
+        {
+          "control": "nav-icon:Icon/chevron-right",
+          "detectedSemantic": "NAV_ICON (decorative beside text)",
+          "evidence": "alt=\"Icon/chevron-right\", no onClick",
+          "generatedBehavior": "inert by design — adjacent text/card owns the click",
+          "accessibility": "n/a",
+          "status": "decorative",
+          "nodeId": "139:201"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "139:218"
+        },
+        {
+          "control": "card:Total lines\n                  ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "inert (no onClick)",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": "139:250"
+        },
+        {
+          "control": "card:Matched\n                    Ex",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "139:261"
+        },
+        {
+          "control": "card:Superseded\n                   ",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "139:272"
+        },
+        {
+          "control": "card:No Match\n                    N",
+          "detectedSemantic": "dashboard-card",
+          "evidence": "data-component-semantic=\"dashboard-card\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "pass",
+          "nodeId": "139:283"
+        },
+        {
+          "control": "selection-control:153:3275",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"153:3275\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "153:3275"
+        },
+        {
+          "control": "clickable-p:All",
+          "detectedSemantic": "non-native clickable <p>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "153:3277"
+        },
+        {
+          "control": "selection-control:153:3271",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"153:3271\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "153:3271"
+        },
+        {
+          "control": "selection-control:181:5237",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"181:5237\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "181:5237"
+        },
+        {
+          "control": "selection-control:181:5209",
+          "detectedSemantic": "tab bound to shared state \"acAc6Ac2Segments\"",
+          "evidence": "aria-selected/checked={acAc6Ac2Segments === \"181:5209\"}",
+          "generatedBehavior": "visual appearance references \"acAc6Ac2Segments\" via style",
+          "accessibility": "n/a",
+          "status": "pass",
+          "nodeId": "181:5209"
+        },
+        {
+          "control": "clickable-tr:View Alternates",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 222757,
+            "end": 222763,
+            "loc": {
+              "start": {
+                "line": 4385,
+                "column": 40,
+                "index": 222757
+              },
+              "end": {
+                "line": 4385,
+                "column": 46,
+                "index": 222763
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 222757,
+              "end": 222760,
+              "loc": {
+                "start": {
+                  "line": 4385,
+                  "column": 40,
+                  "index": 222757
+                },
+                "end": {
+                  "line": 4385,
+                  "column": 43,
+                  "index": 222760
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 222761,
+              "end": 222763,
+              "loc": {
+                "start": {
+                  "line": 4385,
+                  "column": 44,
+                  "index": 222761
+                },
+                "end": {
+                  "line": 4385,
+                  "column": 46,
+                  "index": 222763
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "I181:5219;139:473"
+        },
+        {
+          "control": "clickable-img:Button/chevron-left",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:670"
+        },
+        {
+          "control": "clickable-img:Button/chevron-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:679"
+        },
+        {
+          "control": "clickable-img:Icon tile/flag",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "139:685"
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    },
+    {
+      "screen": "RfqDetailPage",
+      "findings": [
+        {
+          "control": "icon:Action/bell",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"bell\"",
+          "status": "pass",
+          "nodeId": "I131:41;179:178"
+        },
+        {
+          "control": "clickable-img:Action/bell",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "I131:41;179:178"
+        },
+        {
+          "control": "icon:button",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"Profile menu\"",
+          "status": "pass",
+          "nodeId": "I131:41;179:184"
+        },
+        {
+          "control": "clickable-div:Back to queue",
+          "detectedSemantic": "non-native clickable <div>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "131:57"
+        },
+        {
+          "control": "clickable-div:Analyst Queue",
+          "detectedSemantic": "non-native clickable <div>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "131:62"
+        },
+        {
+          "control": "clickable-img:Icon/chevron-right",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "131:64"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "131:72"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "131:79"
+        },
+        {
+          "control": "icon:Icon/user",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "131:94"
+        },
+        {
+          "control": "clickable-img:Button/more-horizontal",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "131:115"
+        },
+        {
+          "control": "icon:Icon/user",
+          "detectedSemantic": "profile-action",
+          "evidence": "data-component-semantic=\"profile-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "131:189"
+        },
+        {
+          "control": "date-icon:Icon/calendar",
+          "detectedSemantic": "DATE_PICKER icon",
+          "evidence": "alt=\"Icon/calendar\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "MISSING role/tabIndex",
+          "status": "fail",
+          "nodeId": "131:228"
+        },
+        {
+          "control": "clickable-tr:[object Object]",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 212444,
+            "end": 212450,
+            "loc": {
+              "start": {
+                "line": 4084,
+                "column": 46,
+                "index": 212444
+              },
+              "end": {
+                "line": 4084,
+                "column": 52,
+                "index": 212450
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 212444,
+              "end": 212447,
+              "loc": {
+                "start": {
+                  "line": 4084,
+                  "column": 46,
+                  "index": 212444
+                },
+                "end": {
+                  "line": 4084,
+                  "column": 49,
+                  "index": 212447
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 212448,
+              "end": 212450,
+              "loc": {
+                "start": {
+                  "line": 4084,
+                  "column": 50,
+                  "index": 212448
+                },
+                "end": {
+                  "line": 4084,
+                  "column": 52,
+                  "index": 212450
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "clickable-tr:Open",
+          "detectedSemantic": "non-native clickable <tr>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": {
+            "type": "MemberExpression",
+            "start": 232730,
+            "end": 232736,
+            "loc": {
+              "start": {
+                "line": 4460,
+                "column": 44,
+                "index": 232730
+              },
+              "end": {
+                "line": 4460,
+                "column": 50,
+                "index": 232736
+              }
+            },
+            "object": {
+              "type": "Identifier",
+              "start": 232730,
+              "end": 232733,
+              "loc": {
+                "start": {
+                  "line": 4460,
+                  "column": 44,
+                  "index": 232730
+                },
+                "end": {
+                  "line": 4460,
+                  "column": 47,
+                  "index": 232733
+                },
+                "identifierName": "row"
+              },
+              "name": "row"
+            },
+            "computed": false,
+            "property": {
+              "type": "Identifier",
+              "start": 232734,
+              "end": 232736,
+              "loc": {
+                "start": {
+                  "line": 4460,
+                  "column": 48,
+                  "index": 232734
+                },
+                "end": {
+                  "line": 4460,
+                  "column": 50,
+                  "index": 232736
+                },
+                "identifierName": "id"
+              },
+              "name": "id"
+            }
+          }
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "131:335"
+        },
+        {
+          "control": "icon:Icon/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "NO onClick",
+          "accessibility": "no aria-label",
+          "status": "fail",
+          "nodeId": "131:347"
+        },
+        {
+          "control": "icon:Icon tile/alert",
+          "detectedSemantic": "notification-action",
+          "evidence": "data-component-semantic=\"notification-action\"",
+          "generatedBehavior": "onClick present",
+          "accessibility": "aria-label=\"alert\"",
+          "status": "pass",
+          "nodeId": "131:374"
+        },
+        {
+          "control": "clickable-img:Icon tile/alert",
+          "detectedSemantic": "non-native clickable <img>",
+          "evidence": "onClick present on non-native element",
+          "generatedBehavior": "onClick present",
+          "accessibility": "role+tabIndex+onKeyDown present",
+          "status": "pass",
+          "nodeId": "131:374"
+        },
+        {
+          "control": "row-group:5 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "5 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "row-group:4 items",
+          "detectedSemantic": "repeated icon+label row group",
+          "evidence": "4 structurally-similar sibling rows, none wired",
+          "generatedBehavior": "inert",
+          "accessibility": "n/a",
+          "status": "unresolved",
+          "nodeId": null
+        },
+        {
+          "control": "navigation",
+          "detectedSemantic": "useNavigate/navigate() usage",
+          "evidence": "navigate( call found",
+          "generatedBehavior": "real navigate() call(s) present",
+          "accessibility": "",
+          "status": "pass",
+          "nodeId": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "totalFindings": 187,
+    "pass": 120,
+    "fail": 23,
+    "unresolved": 23,
+    "decorative": 21,
+    "blocked": 0
+  },
+  "status": "fail",
+  "framework": "react"
+}

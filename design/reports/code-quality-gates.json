@@ -1,0 +1,196 @@
+{
+  "mode": "report",
+  "measuredAt": "2026-12-10T17:03:31.694Z",
+  "react": {
+    "filesMeasured": 99,
+    "maxPageElements": 374,
+    "largestPage": "src\\pages\\AlternatesPanelPage.tsx",
+    "maxComponentElements": 58,
+    "largestComponent": "src\\components\\decision-page\\ContextRowSection.tsx",
+    "anyCount": 255,
+    "inlineStyleSharePct": 1.2,
+    "rawColorValues": 1,
+    "fetchInPages": 2,
+    "placeholderHandlers": 0,
+    "tsStrict": false,
+    "lintConfigured": false,
+    "lintProblems": null,
+    "coverageLinesPct": 40.48,
+    "coverageFunctionsPct": 26.44
+  },
+  "springBoot": {
+    "filesMeasured": 52,
+    "maxClassLines": 471,
+    "largestClass": "src\\main\\java\\com\\airbusquoteprocessingsystem\\api\\model\\RfqsRecord.java",
+    "untypedServiceMethods": 18,
+    "requestBodyWithoutValid": 0,
+    "fieldInjection": 0,
+    "controllersWithoutTests": 0,
+    "moduleBoundaryViolations": 0,
+    "useCasesImportingAdapters": 0,
+    "coverageLinesPct": 66,
+    "compilerWarnings": 0
+  },
+  "angular": null,
+  "express": null,
+  "aspnet": null,
+  "measures": {
+    "react.maxPageElements": {
+      "value": 374,
+      "threshold": 120,
+      "score": 3.2,
+      "pass": false
+    },
+    "react.maxComponentElements": {
+      "value": 58,
+      "threshold": 60,
+      "score": 10,
+      "pass": true
+    },
+    "react.anyCount": {
+      "value": 255,
+      "threshold": 0,
+      "score": 0.4,
+      "pass": false
+    },
+    "react.inlineStyleSharePct": {
+      "value": 1.2,
+      "threshold": 5,
+      "score": 10,
+      "pass": true
+    },
+    "react.rawColorValues": {
+      "value": 1,
+      "threshold": 0,
+      "score": 9.1,
+      "pass": false
+    },
+    "react.fetchInPages": {
+      "value": 2,
+      "threshold": 0,
+      "score": 8.3,
+      "pass": false
+    },
+    "react.placeholderHandlers": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    },
+    "react.tsStrict": {
+      "value": false,
+      "threshold": true,
+      "score": 0,
+      "pass": false
+    },
+    "react.lintConfigured": {
+      "value": false,
+      "threshold": true,
+      "score": 0,
+      "pass": false
+    },
+    "react.lintProblems": {
+      "value": null,
+      "threshold": 0,
+      "score": null,
+      "pass": null
+    },
+    "react.coverageLinesPct": {
+      "value": 40.48,
+      "threshold": {
+        "min": 90
+      },
+      "score": 4.5,
+      "pass": false
+    },
+    "react.coverageFunctionsPct": {
+      "value": 26.44,
+      "threshold": {
+        "min": 80
+      },
+      "score": 3.3,
+      "pass": false
+    },
+    "springBoot.maxClassLines": {
+      "value": 471,
+      "threshold": 400,
+      "score": 8.5,
+      "pass": false
+    },
+    "springBoot.untypedServiceMethods": {
+      "value": 18,
+      "threshold": 0,
+      "score": 3.6,
+      "pass": false
+    },
+    "springBoot.requestBodyWithoutValid": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    },
+    "springBoot.fieldInjection": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    },
+    "springBoot.controllersWithoutTests": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    },
+    "springBoot.moduleBoundaryViolations": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    },
+    "springBoot.useCasesImportingAdapters": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    },
+    "springBoot.coverageLinesPct": {
+      "value": 66,
+      "threshold": {
+        "min": 90
+      },
+      "score": 7.3,
+      "pass": false
+    },
+    "springBoot.compilerWarnings": {
+      "value": 0,
+      "threshold": 0,
+      "score": 10,
+      "pass": true
+    }
+  },
+  "dimensions": {
+    "React architecture": 7.2,
+    "React code style": 2.6,
+    "Design tokens": 9.6,
+    "Spring Boot architecture": 8,
+    "Spring Boot code style": 10,
+    "Generated tests": 6.3
+  },
+  "failing": [
+    "react.maxPageElements 374 (limit 120)",
+    "react.anyCount 255 (limit 0)",
+    "react.rawColorValues 1 (limit 0)",
+    "react.fetchInPages 2 (limit 0)",
+    "react.tsStrict false (limit true)",
+    "react.lintConfigured false (limit true)",
+    "react.coverageLinesPct 40.48 (limit >= 90)",
+    "react.coverageFunctionsPct 26.44 (limit >= 80)",
+    "springBoot.maxClassLines 471 (limit 400)",
+    "springBoot.untypedServiceMethods 18 (limit 0)",
+    "springBoot.coverageLinesPct 66 (limit >= 90)"
+  ],
+  "notMeasured": [
+    "react.lintProblems"
+  ],
+  "ok": true
+}

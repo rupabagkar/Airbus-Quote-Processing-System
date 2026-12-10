@@ -1,0 +1,2512 @@
+{
+  "schemaVersion": "6",
+  "hash": "3ea425886fbcd788721ad56b722f40b26ae15fd36d82252885b403bf309eadb6",
+  "ticketId": "#206",
+  "generatedAt": "2026-12-10T16:11:09.239Z",
+  "interpretation": {
+    "entities": [
+      {
+        "name": "RFQ",
+        "evidence": "Satair receives RFQs for aircraft spare parts.",
+        "confidence": "high"
+      },
+      {
+        "name": "RFQ line",
+        "evidence": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+        "confidence": "high"
+      },
+      {
+        "name": "alternate part",
+        "evidence": "As a Quote Analyst, I want to see the alternate parts approved for the customer's fleet for an RFQ line, so that I can offer a valid alternate when the requested part is not the best option. (#198)",
+        "confidence": "high"
+      },
+      {
+        "name": "discount approval",
+        "evidence": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)",
+        "confidence": "high"
+      },
+      {
+        "name": "attachment",
+        "evidence": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record. (#203)",
+        "confidence": "high"
+      },
+      {
+        "name": "customer",
+        "evidence": "The customer name and code are shown above the table with their confidence score. (#202)",
+        "confidence": "high"
+      },
+      {
+        "name": "AOG timer",
+        "evidence": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "confidence": "high"
+      },
+      {
+        "name": "Satair catalogue",
+        "evidence": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description. (#199)",
+        "confidence": "high"
+      },
+      {
+        "name": "warehouse",
+        "evidence": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "confidence": "high"
+      },
+      {
+        "name": "contract price",
+        "evidence": "When the customer has a contract price for the part, the contract price is applied and Price Source shows Contract with the contract reference. (#197)",
+        "confidence": "high"
+      },
+      {
+        "name": "message",
+        "evidence": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue. (#201)",
+        "confidence": "high"
+      }
+    ],
+    "screens": [
+      {
+        "name": "Analyst Queue",
+        "evidence": "On page load, the Analyst Queue calls GET /api/v1/rfqs and shows a loading indicator until the response returns. (#201)",
+        "confidence": "high"
+      },
+      {
+        "name": "RFQ Detail",
+        "evidence": "Clicking a row opens the RFQ Detail page for that RFQ. (#201)",
+        "confidence": "high"
+      },
+      {
+        "name": "Extracted Lines",
+        "evidence": "Back to RFQ Detail returns to the RFQ Detail page. Part Resolution opens the Part Resolution page for the same RFQ. (#202)",
+        "confidence": "high"
+      },
+      {
+        "name": "Part Resolution",
+        "evidence": "Close closes the Alternates panel and returns to the Part Resolution page. (#198)",
+        "confidence": "high"
+      },
+      {
+        "name": "Availability and Pricing",
+        "evidence": "Back to Extracted Lines returns to the Extracted Lines page. Availability & Pricing opens the Availability and Pricing page for the same RFQ. (#199)",
+        "confidence": "high"
+      },
+      {
+        "name": "Discount Approvals",
+        "evidence": "Back to Availability & Pricing on the Discount Approvals page navigates to Availability and Pricing with the rfqId of the selected approval. (#196)",
+        "confidence": "high"
+      },
+      {
+        "name": "Alternates panel",
+        "evidence": "Close closes the Alternates panel. (#198)",
+        "confidence": "high"
+      },
+      {
+        "name": "Decision dialog",
+        "evidence": "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)",
+        "confidence": "high"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Part Number",
+        "name": "Part Number",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "alternate part",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "partNumber",
+        "validationMessage": null,
+        "evidence": "The panel lists Part Number, Description and Approval Reference for each alternate. (#198)",
+        "confidence": "high"
+      },
+      {
+        "label": "Description",
+        "name": "Description",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "alternate part",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "description",
+        "validationMessage": null,
+        "evidence": "The panel lists Part Number, Description and Approval Reference for each alternate. (#198)",
+        "confidence": "high"
+      },
+      {
+        "label": "Approval Reference",
+        "name": "Approval Reference",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "alternate part",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "approvalReference",
+        "validationMessage": null,
+        "evidence": "The panel lists Part Number, Description and Approval Reference for each alternate. (#198)",
+        "confidence": "high"
+      },
+      {
+        "label": "RFQ",
+        "name": "RFQ",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "rfqId",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Customer",
+        "name": "Customer",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "customerName",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Contract Discount %",
+        "name": "Contract Discount %",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "contractDiscountPercent",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Requested Discount %",
+        "name": "Requested Discount %",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "discountPercent",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Requested By",
+        "name": "Requested By",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "requestedBy",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Requested At",
+        "name": "Requested At",
+        "designRef": null,
+        "semanticType": "date",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "requestedAt",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Status",
+        "name": "Status",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "status",
+        "validationMessage": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Decision Comment",
+        "name": "Decision Comment",
+        "designRef": null,
+        "semanticType": "longText",
+        "required": false,
+        "purpose": "create",
+        "belongsTo": "discount approval",
+        "constraints": [
+          {
+            "kind": "maxLength",
+            "value": 500,
+            "message": null
+          }
+        ],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "comment",
+        "validationMessage": null,
+        "evidence": "The decision comment is optional and limited to 500 characters. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Line",
+        "name": "Line",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "lineNumber",
+        "validationMessage": null,
+        "evidence": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "Quantity",
+        "name": "Quantity",
+        "designRef": null,
+        "semanticType": "number",
+        "required": true,
+        "purpose": "update",
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "quantity",
+        "validationMessage": null,
+        "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "Confidence Score",
+        "name": "Confidence Score",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "confidenceScore",
+        "validationMessage": null,
+        "evidence": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "Review Status",
+        "name": "Review Status",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "reviewStatus",
+        "validationMessage": null,
+        "evidence": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "Part Number",
+        "name": "Part Number",
+        "designRef": null,
+        "semanticType": "text",
+        "required": true,
+        "purpose": "update",
+        "belongsTo": "RFQ line",
+        "constraints": [
+          {
+            "kind": "maxLength",
+            "value": 40,
+            "message": null
+          }
+        ],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "partNumber",
+        "validationMessage": null,
+        "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "customer name",
+        "name": "customer name",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "customer",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "name",
+        "validationMessage": null,
+        "evidence": "The customer name and code are shown above the table with their confidence score. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "code",
+        "name": "code",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "customer",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "customerCode",
+        "validationMessage": null,
+        "evidence": "The customer name and code are shown above the table with their confidence score. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "warehouse",
+        "name": "warehouse",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "warehouse",
+        "validationMessage": null,
+        "evidence": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "condition code",
+        "name": "condition code",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "conditionCode",
+        "validationMessage": null,
+        "evidence": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "available quantity",
+        "name": "available quantity",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "availableQuantity",
+        "validationMessage": null,
+        "evidence": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "lead time in days",
+        "name": "lead time in days",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "leadTimeDays",
+        "validationMessage": null,
+        "evidence": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Price Source",
+        "name": "Price Source",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "priceSource",
+        "validationMessage": null,
+        "evidence": "When no contract price exists, the list price is applied and Price Source shows List. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "contract reference",
+        "name": "contract reference",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "contractReference",
+        "validationMessage": null,
+        "evidence": "When the customer has a contract price for the part, the contract price is applied and Price Source shows Contract with the contract reference. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Available Quantity",
+        "name": "Available Quantity",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "availableQuantity",
+        "validationMessage": null,
+        "evidence": "When no stock is available, Available Quantity shows 0 and the lead time is still shown. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Discount Status",
+        "name": "Discount Status",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "discountStatus",
+        "validationMessage": null,
+        "evidence": "A held line shows Discount Status Held and a View Discount Status button; other lines show —. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Unit prices",
+        "name": "Unit prices",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "unitPrice",
+        "validationMessage": null,
+        "evidence": "Unit prices are shown in the RFQ currency with two decimals. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "requested part number",
+        "name": "requested part number",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "requestedPartNumber",
+        "validationMessage": null,
+        "evidence": "The requested part number stays visible next to the quoted replacement part. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "quoted part number",
+        "name": "quoted part number",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "quotedPartNumber",
+        "validationMessage": null,
+        "evidence": "A line whose requested part is superseded is shown as Superseded, and the replacement part is shown as the quoted part number. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "Match Status",
+        "name": "Match Status",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": "filter",
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "matchStatus",
+        "validationMessage": null,
+        "evidence": "The Match Status filter offers All, Matched, Superseded and No Match, and defaults to All. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "catalogue description",
+        "name": "catalogue description",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ line",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "description",
+        "validationMessage": null,
+        "evidence": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "Total lines",
+        "name": "Total lines",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "totalLines",
+        "validationMessage": null,
+        "evidence": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "Matched",
+        "name": "Matched",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "matchedCount",
+        "validationMessage": null,
+        "evidence": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "Superseded",
+        "name": "Superseded",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "supersededCount",
+        "validationMessage": null,
+        "evidence": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "No Match",
+        "name": "No Match",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "noMatchCount",
+        "validationMessage": null,
+        "evidence": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "remaining time",
+        "name": "remaining time",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "AOG timer",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "remainingSeconds",
+        "validationMessage": null,
+        "evidence": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "confidence": "high"
+      },
+      {
+        "label": "due time",
+        "name": "due time",
+        "designRef": null,
+        "semanticType": "date",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "AOG timer",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "dueAt",
+        "validationMessage": null,
+        "evidence": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "confidence": "high"
+      },
+      {
+        "label": "timer state",
+        "name": "timer state",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "AOG timer",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "state",
+        "validationMessage": null,
+        "evidence": "If 15 minutes pass without acknowledgement, the timer state changes to Breached and the banner and queue row are shown in the breach style. (#200)",
+        "confidence": "high"
+      },
+      {
+        "label": "Classification",
+        "name": "Classification",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": "filter",
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "classification",
+        "validationMessage": null,
+        "evidence": "The Classification filter offers All, RFQ, Follow-up and Non-RFQ, defaults to RFQ, and re-queries the API on change. (#201)",
+        "confidence": "high"
+      },
+      {
+        "label": "detected indicator",
+        "name": "detected indicator",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "aogIndicator",
+        "validationMessage": null,
+        "evidence": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown. (#201)",
+        "confidence": "high"
+      },
+      {
+        "label": "channel",
+        "name": "channel",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "channel",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "received time",
+        "name": "received time",
+        "designRef": null,
+        "semanticType": "date",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "receivedAt",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "sender",
+        "name": "sender",
+        "designRef": null,
+        "semanticType": "email",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "senderEmail",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "subject",
+        "name": "subject",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "subject",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "body",
+        "name": "body",
+        "designRef": null,
+        "semanticType": "longText",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "body",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "status",
+        "name": "status",
+        "designRef": null,
+        "semanticType": "choice",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "status",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "attachments",
+        "name": "attachments",
+        "designRef": null,
+        "semanticType": "text",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "RFQ",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "attachments",
+        "validationMessage": null,
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      },
+      {
+        "label": "Pending",
+        "name": "Pending",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "pendingCount",
+        "validationMessage": null,
+        "evidence": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Oldest waiting",
+        "name": "Oldest waiting",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "oldestWaitingMinutes",
+        "validationMessage": null,
+        "evidence": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Approved today",
+        "name": "Approved today",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "approvedTodayCount",
+        "validationMessage": null,
+        "evidence": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Rejected today",
+        "name": "Rejected today",
+        "designRef": null,
+        "semanticType": "number",
+        "required": null,
+        "purpose": null,
+        "belongsTo": "discount approval",
+        "constraints": [],
+        "recordTime": null,
+        "assignedFormat": null,
+        "apiField": "rejectedTodayCount",
+        "validationMessage": null,
+        "evidence": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+        "confidence": "high"
+      }
+    ],
+    "collections": [
+      {
+        "entity": "alternate part",
+        "displayShape": "List",
+        "sectionLabel": "Alternates Panel",
+        "fieldNames": [
+          "Part Number",
+          "Description",
+          "Approval Reference"
+        ],
+        "screen": "Alternates panel",
+        "collectionBehavior": null,
+        "choiceBinding": null,
+        "evidence": "The panel lists Part Number, Description and Approval Reference for each alternate. (#198)",
+        "confidence": "high"
+      },
+      {
+        "entity": "discount approval",
+        "displayShape": "Table",
+        "sectionLabel": "Discount Approvals Table",
+        "fieldNames": [
+          "RFQ",
+          "Customer",
+          "Part Number",
+          "Contract Discount %",
+          "Requested Discount %",
+          "Requested By",
+          "Requested At",
+          "Status"
+        ],
+        "screen": "Discount Approvals",
+        "collectionBehavior": {
+          "sorting": {
+            "enabled": true,
+            "defaultSortColumn": "requestedAt",
+            "defaultSortOrder": "asc"
+          },
+          "filtering": {
+            "enabled": true,
+            "filterField": "status",
+            "filterValues": [
+              "Pending",
+              "Approved",
+              "Rejected"
+            ],
+            "defaultFilter": "Pending",
+            "filterMode": "single"
+          },
+          "pagination": {
+            "enabled": true,
+            "pageSize": 10
+          },
+          "searching": {
+            "enabled": false,
+            "searchFields": []
+          }
+        },
+        "choiceBinding": null,
+        "evidence": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "confidence": "high"
+      },
+      {
+        "entity": "RFQ line",
+        "displayShape": "Table",
+        "sectionLabel": "Resolved Lines table",
+        "fieldNames": [
+          "Line",
+          "requested part number",
+          "quoted part number",
+          "catalogue description",
+          "Match Status"
+        ],
+        "screen": "Part Resolution",
+        "collectionBehavior": {
+          "sorting": {
+            "enabled": true,
+            "defaultSortColumn": "lineNumber",
+            "defaultSortOrder": "asc"
+          },
+          "filtering": {
+            "enabled": true,
+            "filterField": "matchStatus",
+            "filterValues": [
+              "All",
+              "Matched",
+              "Superseded",
+              "No Match"
+            ],
+            "defaultFilter": "All",
+            "filterMode": "single"
+          },
+          "pagination": {
+            "enabled": true,
+            "pageSize": 10
+          },
+          "searching": {
+            "enabled": true,
+            "searchFields": [
+              "requestedPartNumber",
+              "quotedPartNumber",
+              "description"
+            ]
+          }
+        },
+        "choiceBinding": null,
+        "evidence": "On page load, the Resolved Lines table calls GET /api/v1/rfqs/{rfqId}/part-resolution and shows a loading indicator until the response returns. (#199)",
+        "confidence": "high"
+      },
+      {
+        "entity": "RFQ",
+        "displayShape": "Table",
+        "sectionLabel": "Analyst Queue",
+        "fieldNames": [],
+        "screen": "Analyst Queue",
+        "collectionBehavior": {
+          "sorting": {
+            "enabled": true,
+            "defaultSortColumn": "priority",
+            "defaultSortOrder": "desc"
+          },
+          "filtering": {
+            "enabled": true,
+            "filterField": "classification",
+            "filterValues": [
+              "All",
+              "RFQ",
+              "Follow-up",
+              "Non-RFQ"
+            ],
+            "defaultFilter": "RFQ",
+            "filterMode": "single"
+          },
+          "pagination": {
+            "enabled": true,
+            "pageSize": 25
+          },
+          "searching": {
+            "enabled": true,
+            "searchFields": [
+              "rfqId",
+              "customerName",
+              "subject"
+            ]
+          }
+        },
+        "choiceBinding": null,
+        "evidence": "On page load, the Analyst Queue calls GET /api/v1/rfqs and shows a loading indicator until the response returns. (#201)",
+        "confidence": "high"
+      },
+      {
+        "entity": "RFQ line",
+        "displayShape": "Table",
+        "sectionLabel": "Extracted Lines table",
+        "fieldNames": [
+          "Line",
+          "Part Number",
+          "Quantity",
+          "Confidence Score",
+          "Review Status"
+        ],
+        "screen": "Extracted Lines",
+        "collectionBehavior": {
+          "sorting": {
+            "enabled": true,
+            "defaultSortColumn": "lineNumber",
+            "defaultSortOrder": "asc"
+          },
+          "filtering": {
+            "enabled": true,
+            "filterField": "reviewStatus",
+            "filterValues": [
+              "All",
+              "Needs Review",
+              "Confirmed"
+            ],
+            "defaultFilter": "All",
+            "filterMode": "single"
+          },
+          "pagination": {
+            "enabled": false,
+            "pageSize": null
+          },
+          "searching": {
+            "enabled": false,
+            "searchFields": []
+          }
+        },
+        "choiceBinding": null,
+        "evidence": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+        "confidence": "high"
+      },
+      {
+        "entity": "RFQ line",
+        "displayShape": "Table",
+        "sectionLabel": "Availability and Pricing Table",
+        "fieldNames": [
+          "warehouse",
+          "condition code",
+          "available quantity",
+          "lead time in days"
+        ],
+        "screen": "Availability and Pricing",
+        "collectionBehavior": {
+          "sorting": {
+            "enabled": true,
+            "defaultSortColumn": "lineNumber",
+            "defaultSortOrder": "asc"
+          },
+          "filtering": {
+            "enabled": true,
+            "filterField": "priceSource",
+            "filterValues": [
+              "All",
+              "Contract",
+              "List"
+            ],
+            "defaultFilter": "All",
+            "filterMode": "single"
+          },
+          "pagination": {
+            "enabled": true,
+            "pageSize": 6
+          },
+          "searching": {
+            "enabled": false,
+            "searchFields": []
+          }
+        },
+        "choiceBinding": null,
+        "evidence": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "confidence": "high"
+      },
+      {
+        "entity": "attachment",
+        "displayShape": "List",
+        "sectionLabel": "RFQ Source Panel",
+        "fieldNames": [],
+        "screen": "RFQ Detail",
+        "collectionBehavior": null,
+        "choiceBinding": null,
+        "evidence": "Show the RFQ source details, the body and the list of linked attachments. (#203)",
+        "confidence": "high"
+      },
+      {
+        "entity": "AOG request",
+        "displayShape": "Cards",
+        "sectionLabel": "AOG cards",
+        "fieldNames": [],
+        "screen": "Analyst Queue",
+        "collectionBehavior": null,
+        "choiceBinding": null,
+        "evidence": "Render one card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button. Open RFQ navigates to RFQ Detail with the card's rfqId. (#201)",
+        "confidence": "high"
+      }
+    ],
+    "operations": [
+      {
+        "effect": "read",
+        "entity": "alternate part",
+        "trigger": "on-click",
+        "fields": [
+          "Part Number",
+          "Description",
+          "Approval Reference"
+        ],
+        "evidence": "Clicking View Alternates on a resolved line calls GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates and shows a loading indicator. (#198)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "discount approval",
+        "trigger": "on-load",
+        "fields": [
+          "RFQ",
+          "Customer",
+          "Part Number",
+          "Contract Discount %",
+          "Requested Discount %",
+          "Requested By",
+          "Requested At",
+          "Status"
+        ],
+        "evidence": "On page load, the Discount Approvals table calls GET /api/v1/discount-approvals with status Pending and shows a loading indicator. (#196)",
+        "confidence": "high"
+      },
+      {
+        "effect": "create",
+        "entity": "discount approval decision",
+        "trigger": "on-click",
+        "fields": [
+          "Decision Comment"
+        ],
+        "evidence": "Clicking Approve or Reject calls POST /api/v1/discount-approvals/{approvalId}/decision, records who decided and when, and shows 'Decision saved'. (#196)",
+        "confidence": "high"
+      },
+      {
+        "effect": "create",
+        "entity": "discount approval",
+        "trigger": null,
+        "fields": [],
+        "evidence": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "discount approval summary",
+        "trigger": "on-load",
+        "fields": [
+          "Pending",
+          "Oldest waiting",
+          "Approved today",
+          "Rejected today"
+        ],
+        "evidence": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+        "confidence": "medium"
+      },
+      {
+        "effect": "read",
+        "entity": "user permissions",
+        "trigger": "on-load",
+        "fields": [],
+        "evidence": "Show Approve and Reject only when canDecideDiscounts is true. (#196)",
+        "confidence": "medium"
+      },
+      {
+        "effect": "read",
+        "entity": "resolved RFQ line",
+        "trigger": "on-load",
+        "fields": [
+          "Line",
+          "requested part number",
+          "quoted part number",
+          "catalogue description",
+          "Match Status"
+        ],
+        "evidence": "On page load, the Resolved Lines table calls GET /api/v1/rfqs/{rfqId}/part-resolution and shows a loading indicator until the response returns. (#199)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "part resolution summary",
+        "trigger": "on-load",
+        "fields": [
+          "Total lines",
+          "Matched",
+          "Superseded",
+          "No Match"
+        ],
+        "evidence": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "AOG timer",
+        "trigger": "on-load",
+        "fields": [
+          "remaining time",
+          "due time",
+          "timer state"
+        ],
+        "evidence": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "confidence": "high"
+      },
+      {
+        "effect": "create",
+        "entity": "AOG acknowledgement",
+        "trigger": "on-click",
+        "fields": [],
+        "evidence": "Clicking Acknowledge AOG calls POST /api/v1/rfqs/{rfqId}/aog-acknowledgement, stops the timer and records who acknowledged it and when. (#200)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "RFQ",
+        "trigger": "on-load",
+        "fields": [],
+        "evidence": "On page load, the Analyst Queue calls GET /api/v1/rfqs and shows a loading indicator until the response returns. (#201)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "analyst queue summary",
+        "trigger": "on-load",
+        "fields": [],
+        "evidence": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal. (#201)",
+        "confidence": "medium"
+      },
+      {
+        "effect": "read",
+        "entity": "unacknowledged AOG request",
+        "trigger": "on-load",
+        "fields": [],
+        "evidence": "Render one card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button. Open RFQ navigates to RFQ Detail with the card's rfqId. (#201)",
+        "confidence": "medium"
+      },
+      {
+        "effect": "read",
+        "entity": "extracted RFQ line",
+        "trigger": "on-load",
+        "fields": [
+          "Line",
+          "Part Number",
+          "Quantity",
+          "Confidence Score",
+          "Review Status"
+        ],
+        "evidence": "On opening an RFQ, the Extracted Lines table calls GET /api/v1/rfqs/{rfqId}/lines and shows a loading indicator until the response returns. (#202)",
+        "confidence": "high"
+      },
+      {
+        "effect": "update",
+        "entity": "RFQ line",
+        "trigger": "on-click",
+        "fields": [
+          "Part Number",
+          "Quantity",
+          "Review Status"
+        ],
+        "evidence": "Saving a line calls PUT /api/v1/rfqs/{rfqId}/lines/{lineId}, shows 'Line saved' and changes the line to Confirmed. (#202)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "availability and pricing",
+        "trigger": "on-load",
+        "fields": [
+          "warehouse",
+          "condition code",
+          "available quantity",
+          "lead time in days",
+          "Price Source",
+          "Unit prices",
+          "contract reference",
+          "Discount Status"
+        ],
+        "evidence": "On page load, the table calls GET /api/v1/rfqs/{rfqId}/availability-pricing and shows a loading indicator until the response returns. (#197)",
+        "confidence": "high"
+      },
+      {
+        "effect": "update",
+        "entity": "RFQ line",
+        "trigger": "on-click",
+        "fields": [],
+        "evidence": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+        "confidence": "high"
+      },
+      {
+        "effect": "create",
+        "entity": "RFQ",
+        "trigger": null,
+        "fields": [
+          "channel",
+          "body",
+          "attachments"
+        ],
+        "evidence": "When a message arrives in the shared mailbox, an RFQ record is created through POST /api/v1/rfqs with channel SharedMailbox and the body and every attachment linked. (#203)",
+        "confidence": "high"
+      },
+      {
+        "effect": "create",
+        "entity": "RFQ",
+        "trigger": null,
+        "fields": [
+          "channel"
+        ],
+        "evidence": "When an RFQ is submitted through the customer portal, an RFQ record is created with channel CustomerPortal and appears in the same analyst queue. (#203)",
+        "confidence": "high"
+      },
+      {
+        "effect": "read",
+        "entity": "RFQ",
+        "trigger": "on-load",
+        "fields": [
+          "channel",
+          "received time",
+          "sender",
+          "subject",
+          "body",
+          "status",
+          "attachments"
+        ],
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "confidence": "high"
+      }
+    ],
+    "forms": [
+      {
+        "name": "Decision Form",
+        "fields": [
+          "Decision Comment"
+        ],
+        "submitAction": "Approve or Reject",
+        "evidence": "Clicking Approve or Reject calls POST /api/v1/discount-approvals/{approvalId}/decision, records who decided and when, and shows 'Decision saved'. (#196)",
+        "confidence": "high"
+      },
+      {
+        "name": "Edit Line form",
+        "fields": [
+          "Part Number",
+          "Quantity",
+          "Review Status"
+        ],
+        "submitAction": "Save Line",
+        "evidence": "Clicking Edit on a row of the Extracted Lines Table fills the Edit Line form with that line's partNumber, quantity and reviewStatus. (#202)",
+        "confidence": "high"
+      }
+    ],
+    "validations": [
+      {
+        "field": "Decision Comment",
+        "kind": "maxLength",
+        "value": 500,
+        "message": null,
+        "evidence": "The decision comment is optional and limited to 500 characters. (#196)",
+        "confidence": "high"
+      },
+      {
+        "field": "Part Number",
+        "kind": "required",
+        "value": null,
+        "message": null,
+        "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "confidence": "high"
+      },
+      {
+        "field": "Part Number",
+        "kind": "maxLength",
+        "value": 40,
+        "message": null,
+        "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "confidence": "high"
+      },
+      {
+        "field": "Quantity",
+        "kind": "required",
+        "value": null,
+        "message": null,
+        "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "confidence": "high"
+      }
+    ],
+    "businessRules": [
+      {
+        "statement": "Only alternates approved for the customer's fleet are listed; alternates not approved for that fleet are never shown.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "Alternates not approved for the customer's fleet are never shown",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "Only alternates approved for the customer's fleet are listed; alternates not approved for that fleet are never shown. (#198)",
+        "confidence": "high"
+      },
+      {
+        "statement": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Requested Discount %",
+          "Contract Discount %"
+        ],
+        "operator": "gt",
+        "comparisonValue": null,
+        "relatedField": "Contract Discount %",
+        "outcome": "the line is held and a Pending discount approval is created",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)",
+        "confidence": "high"
+      },
+      {
+        "statement": "A held line is not released for quoting until a Sales Manager approves the discount.",
+        "ruleKind": "action-precondition",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "the line is not released for quoting",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "A held line is not released for quoting until a Sales Manager approves the discount. (#196)",
+        "confidence": "high"
+      },
+      {
+        "statement": "An approved discount releases the line; a rejected discount keeps the line held with the contract discount.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "approved releases the line; rejected keeps the line held with the contract discount",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "An approved discount releases the line; a rejected discount keeps the line held with the contract discount. (#196)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Only users with the Sales Manager role can see the Approve and Reject actions.",
+        "ruleKind": "conditional-visibility",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "Approve and Reject actions are visible only to Sales Manager role users",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "Only users with the Sales Manager role can see the Approve and Reject actions. (#196)",
+        "confidence": "high"
+      },
+      {
+        "statement": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Match Status"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "shown as Matched with the catalogue description",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description. (#199)",
+        "confidence": "high"
+      },
+      {
+        "statement": "A line whose requested part is superseded is shown as Superseded, and the replacement part is shown as the quoted part number.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Match Status",
+          "quoted part number"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "shown as Superseded with the replacement part as the quoted part number",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "A line whose requested part is superseded is shown as Superseded, and the replacement part is shown as the quoted part number. (#199)",
+        "confidence": "high"
+      },
+      {
+        "statement": "A line with no catalogue match is shown as No Match and flagged for analyst review.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Match Status"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "shown as No Match and flagged for analyst review",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "A line with no catalogue match is shown as No Match and flagged for analyst review. (#199)",
+        "confidence": "high"
+      },
+      {
+        "statement": "When an RFQ is flagged as AOG, a 15-minute timer starts from the RFQ received time.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": "15 minutes",
+        "relatedField": null,
+        "outcome": "a 15-minute timer starts from the RFQ received time",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "When an RFQ is flagged as AOG, a 15-minute timer starts from the RFQ received time. (#200)",
+        "confidence": "high"
+      },
+      {
+        "statement": "An acknowledgement within 15 minutes is recorded as Within target.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": "15 minutes",
+        "relatedField": null,
+        "outcome": "recorded as Within target",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "An acknowledgement within 15 minutes is recorded as Within target. (#200)",
+        "confidence": "high"
+      },
+      {
+        "statement": "If 15 minutes pass without acknowledgement, the timer state changes to Breached and the banner and queue row are shown in the breach style.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "timer state"
+        ],
+        "operator": null,
+        "comparisonValue": "15 minutes",
+        "relatedField": null,
+        "outcome": "timer state changes to Breached and the banner and queue row are shown in the breach style",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "If 15 minutes pass without acknowledgement, the timer state changes to Breached and the banner and queue row are shown in the breach style. (#200)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Classification"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "classified as RFQ, Follow-up or Non-RFQ before appearing in the queue",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue. (#201)",
+        "confidence": "high"
+      },
+      {
+        "statement": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "subject",
+          "body"
+        ],
+        "operator": null,
+        "comparisonValue": "AOG or Aircraft on Ground",
+        "relatedField": null,
+        "outcome": "flagged as AOG and the detected indicator is shown",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown. (#201)",
+        "confidence": "high"
+      },
+      {
+        "statement": "AOG RFQs are always listed above routine RFQs; within each group, the oldest received RFQ is listed first.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "AOG RFQs listed above routine RFQs, oldest received first within each group",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "AOG RFQs are always listed above routine RFQs; within each group, the oldest received RFQ is listed first. (#201)",
+        "confidence": "high"
+      },
+      {
+        "statement": "An RFQ with no urgency indicator is not flagged as AOG and keeps its normal queue position.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "not flagged as AOG and keeps its normal queue position",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "An RFQ with no urgency indicator is not flagged as AOG and keeps its normal queue position. (#201)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Lines with a confidence score below the review threshold are marked Needs Review and highlighted.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Confidence Score"
+        ],
+        "operator": "lt",
+        "comparisonValue": "the review threshold",
+        "relatedField": null,
+        "outcome": "marked Needs Review and highlighted",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "Lines with a confidence score below the review threshold are marked Needs Review and highlighted. (#202)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Extraction works for email body, Excel, PDF and scanned RFQs.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "extraction works for email body, Excel, PDF and scanned RFQs",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "Extraction works for email body, Excel, PDF and scanned RFQs. (#202)",
+        "confidence": "high"
+      },
+      {
+        "statement": "When the customer has a contract price for the part, the contract price is applied and Price Source shows Contract with the contract reference.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Price Source",
+          "contract reference"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "contract price is applied and Price Source shows Contract with the contract reference",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "When the customer has a contract price for the part, the contract price is applied and Price Source shows Contract with the contract reference. (#197)",
+        "confidence": "high"
+      },
+      {
+        "statement": "When no contract price exists, the list price is applied and Price Source shows List.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Price Source"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "list price is applied and Price Source shows List",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "When no contract price exists, the list price is applied and Price Source shows List. (#197)",
+        "confidence": "high"
+      },
+      {
+        "statement": "When no stock is available, Available Quantity shows 0 and the lead time is still shown.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Available Quantity",
+          "lead time in days"
+        ],
+        "operator": null,
+        "comparisonValue": "0",
+        "relatedField": null,
+        "outcome": "Available Quantity shows 0 and the lead time is still shown",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "When no stock is available, Available Quantity shows 0 and the lead time is still shown. (#197)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Unit prices are shown in the RFQ currency with two decimals.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Unit prices"
+        ],
+        "operator": null,
+        "comparisonValue": "two decimals",
+        "relatedField": null,
+        "outcome": "shown in the RFQ currency with two decimals",
+        "scope": "frontend",
+        "trigger": null,
+        "evidence": "Unit prices are shown in the RFQ currency with two decimals. (#197)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Release Lines for Quoting releases only the ready lines after confirmation.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "only the ready lines are released, after confirmation",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Held lines are never released.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "held lines are never released",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "Release Lines for Quoting opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines in the dialog sends the request and Cancel closes it without saving. Held lines are never released. (#197)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "attachments"
+        ],
+        "operator": null,
+        "comparisonValue": ".xlsx, .xls, .pdf, .png, .jpg, .tif",
+        "relatedField": null,
+        "outcome": "those attachments are linked to the RFQ record",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record. (#203)",
+        "confidence": "high"
+      },
+      {
+        "statement": "If an attachment cannot be read, the RFQ record is still created and flagged for manual review.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "the RFQ record is still created and flagged for manual review",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "If an attachment cannot be read, the RFQ record is still created and flagged for manual review. (#203)",
+        "confidence": "high"
+      },
+      {
+        "statement": "The same message is never captured twice: a repeated externalMessageId returns the existing rfqId.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "the existing RFQ is returned instead of a duplicate being created",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "The same message is never captured twice: a repeated externalMessageId returns the existing rfqId. (#203)",
+        "confidence": "high"
+      },
+      {
+        "statement": "If capture fails, the message stays unprocessed for the next intake run and the error is logged.",
+        "ruleKind": "domain-validation",
+        "fields": [],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "the message stays unprocessed for the next intake run and the error is logged",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "If capture fails, the message stays unprocessed for the next intake run and the error is logged. (#203)",
+        "confidence": "high"
+      },
+      {
+        "statement": "An RFQ submitted through the customer portal appears in the same analyst queue.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "channel"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": null,
+        "outcome": "appears in the same analyst queue",
+        "scope": "backend",
+        "trigger": null,
+        "evidence": "When an RFQ is submitted through the customer portal, an RFQ record is created with channel CustomerPortal and appears in the same analyst queue. (#203)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Saving a line changes the line to Confirmed.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Review Status"
+        ],
+        "operator": null,
+        "comparisonValue": "Confirmed",
+        "relatedField": null,
+        "outcome": "the line changes to Confirmed",
+        "scope": "both",
+        "trigger": null,
+        "evidence": "Saving a line calls PUT /api/v1/rfqs/{rfqId}/lines/{lineId}, shows 'Line saved' and changes the line to Confirmed. (#202)",
+        "confidence": "high"
+      },
+      {
+        "statement": "Requested Discount % shows the difference from the contract discount in points.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "Requested Discount %",
+          "Contract Discount %"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": "Contract Discount %",
+        "outcome": "the difference from the contract discount is shown in points",
+        "scope": "frontend",
+        "trigger": null,
+        "evidence": "Requested Discount % shows the difference from the contract discount in points, for example '+6.5 pts'. (#196)",
+        "confidence": "high"
+      },
+      {
+        "statement": "The AOG timer banner is refreshed at least every 30 seconds.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "remaining time"
+        ],
+        "operator": null,
+        "comparisonValue": "every 30 seconds",
+        "relatedField": null,
+        "outcome": "the banner is refreshed at least every 30 seconds",
+        "scope": "frontend",
+        "trigger": null,
+        "evidence": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "confidence": "high"
+      },
+      {
+        "statement": "The requested part number stays visible next to the quoted replacement part.",
+        "ruleKind": "domain-validation",
+        "fields": [
+          "requested part number",
+          "quoted part number"
+        ],
+        "operator": null,
+        "comparisonValue": null,
+        "relatedField": "quoted part number",
+        "outcome": "the requested part number stays visible next to the quoted replacement part",
+        "scope": "frontend",
+        "trigger": null,
+        "evidence": "The requested part number stays visible next to the quoted replacement part. (#199)",
+        "confidence": "high"
+      }
+    ],
+    "actions": [
+      {
+        "label": "View Alternates",
+        "effect": "Shows the alternates approved for the customer's fleet for the resolved line",
+        "target": "Alternates panel",
+        "trigger": "on-click",
+        "evidence": "Clicking View Alternates on a resolved line calls GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates and shows a loading indicator. (#198)",
+        "confidence": "high"
+      },
+      {
+        "label": "Close",
+        "effect": "Closes the Alternates panel",
+        "target": "Alternates panel",
+        "trigger": "on-click",
+        "evidence": "Close closes the Alternates panel. (#198)",
+        "confidence": "high"
+      },
+      {
+        "label": "Approve",
+        "effect": "Records the decision, who decided and when",
+        "target": "discount approval",
+        "trigger": "on-click",
+        "evidence": "Clicking Approve or Reject calls POST /api/v1/discount-approvals/{approvalId}/decision, records who decided and when, and shows 'Decision saved'. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Reject",
+        "effect": "Records the decision, who decided and when",
+        "target": "discount approval",
+        "trigger": "on-click",
+        "evidence": "Clicking Approve or Reject calls POST /api/v1/discount-approvals/{approvalId}/decision, records who decided and when, and shows 'Decision saved'. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Cancel",
+        "effect": "Closes the dialog without saving",
+        "target": "Decision dialog",
+        "trigger": "on-click",
+        "evidence": "Approve sends decision Approved; Reject sends decision Rejected; Cancel closes the dialog without saving. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Retry",
+        "effect": "Allows the analyst to try loading or saving again",
+        "target": "Discount Approvals table",
+        "trigger": "on-click",
+        "evidence": "If loading or saving fails, an error message is shown, the comment is kept and a Retry option is offered. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Refresh",
+        "effect": "Reloads the summary chips and the Discount Approvals table, keeping the selected status filter",
+        "target": "summary chips and the Discount Approvals table",
+        "trigger": "on-click",
+        "evidence": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Dismiss",
+        "effect": "Hides the notice",
+        "target": "notice",
+        "trigger": "on-click",
+        "evidence": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)",
+        "confidence": "high"
+      },
+      {
+        "label": "Retry",
+        "effect": "Allows the analyst to try loading the resolved lines again",
+        "target": "Resolved Lines table",
+        "trigger": "on-click",
+        "evidence": "If the API fails, an error message and a Retry button are shown. (#199)",
+        "confidence": "high"
+      },
+      {
+        "label": "Acknowledge AOG",
+        "effect": "Stops the timer and records who acknowledged it and when",
+        "target": "AOG timer",
+        "trigger": "on-click",
+        "evidence": "Clicking Acknowledge AOG calls POST /api/v1/rfqs/{rfqId}/aog-acknowledgement, stops the timer and records who acknowledged it and when. (#200)",
+        "confidence": "high"
+      },
+      {
+        "label": "Retry",
+        "effect": "Allows the analyst to try acknowledging again",
+        "target": "Acknowledge AOG",
+        "trigger": "on-click",
+        "evidence": "If acknowledging fails, an error message is shown, the timer keeps running and the analyst can retry. (#200)",
+        "confidence": "high"
+      },
+      {
+        "label": "Retry",
+        "effect": "Allows the queue to be loaded again, keeping filter and sort selections",
+        "target": "Analyst Queue",
+        "trigger": "on-click",
+        "evidence": "If the API fails, an error message and a Retry button are shown and filter and sort selections are kept. (#201)",
+        "confidence": "high"
+      },
+      {
+        "label": "Open RFQ",
+        "effect": "Opens the RFQ Detail page for that RFQ",
+        "target": "RFQ Detail",
+        "trigger": "on-click",
+        "evidence": "Clicking a row or its Open RFQ button in the Analyst Queue opens the RFQ Detail page for that RFQ. (#201)",
+        "confidence": "high"
+      },
+      {
+        "label": "Save Line",
+        "effect": "Saves the line and changes it to Confirmed",
+        "target": "RFQ line",
+        "trigger": "on-click",
+        "evidence": "Saving a line calls PUT /api/v1/rfqs/{rfqId}/lines/{lineId}, shows 'Line saved' and changes the line to Confirmed. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "Edit",
+        "effect": "Fills the Edit Line form with that line's part number, quantity and review status",
+        "target": "Edit Line form",
+        "trigger": "on-click",
+        "evidence": "Clicking Edit on a row of the Extracted Lines Table fills the Edit Line form with that line's partNumber, quantity and reviewStatus. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "Retry",
+        "effect": "Allows the analyst to try loading or saving the extracted lines again",
+        "target": "Extracted Lines table",
+        "trigger": "on-click",
+        "evidence": "If loading or saving fails, an error message is shown, the analyst's input is kept and a Retry option is offered. (#202)",
+        "confidence": "high"
+      },
+      {
+        "label": "View Discount Status",
+        "effect": "Opens Discount Approvals for that line",
+        "target": "Discount Approvals",
+        "trigger": "on-click",
+        "evidence": "Back returns to the Part Resolution page. View Discount Status on a held line opens Discount Approvals for that line. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Release Lines for Quoting",
+        "effect": "Releases only the ready lines after confirmation",
+        "target": "RFQ line",
+        "trigger": "on-click",
+        "evidence": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Release N Lines",
+        "effect": "Sends the release request",
+        "target": "RFQ line",
+        "trigger": "on-click",
+        "evidence": "Release Lines for Quoting opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines in the dialog sends the request and Cancel closes it without saving. Held lines are never released. (#197)",
+        "confidence": "high"
+      },
+      {
+        "label": "Cancel",
+        "effect": "Closes the confirmation dialog without saving",
+        "target": "confirmation dialog",
+        "trigger": "on-click",
+        "evidence": "Release Lines for Quoting opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines in the dialog sends the request and Cancel closes it without saving. Held lines are never released. (#197)",
+        "confidence": "high"
+      }
+    ],
+    "conditionalBehaviors": [
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "no approved alternates exist",
+        "operator": "empty",
+        "value": null,
+        "outcome": "show",
+        "target": "'No approved alternates for this fleet' message in the panel",
+        "targetRef": null,
+        "evidence": "When no approved alternates exist, the panel shows 'No approved alternates for this fleet'. (#198)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the API fails",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "error message on the Alternates panel",
+        "targetRef": null,
+        "evidence": "If the API fails, an error message is shown and the analyst can retry. (#198)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the user has the Sales Manager role",
+        "operator": null,
+        "value": "Sales Manager",
+        "outcome": "show",
+        "target": "Approve and Reject actions",
+        "targetRef": null,
+        "evidence": "Only users with the Sales Manager role can see the Approve and Reject actions. (#196)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "loading or saving fails",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "error message and Retry option on the Discount Approvals page",
+        "targetRef": null,
+        "evidence": "If loading or saving fails, an error message is shown, the comment is kept and a Retry option is offered. (#196)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the page is opened from Availability & Pricing with an rfqId",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "notice 'Showing approvals for first — opened from Availability & Pricing.'",
+        "targetRef": null,
+        "evidence": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "action-transition",
+        "triggerAction": "Dismiss",
+        "initialState": null,
+        "condition": "",
+        "operator": null,
+        "value": null,
+        "outcome": "hide",
+        "target": "notice 'Showing approvals for first — opened from Availability & Pricing.'",
+        "targetRef": null,
+        "evidence": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the API fails",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "error message and Retry button on the Resolved Lines table",
+        "targetRef": null,
+        "evidence": "If the API fails, an error message and a Retry button are shown. (#199)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the RFQ is flagged as AOG",
+        "operator": null,
+        "value": "AOG",
+        "outcome": "show",
+        "target": "Acknowledge AOG",
+        "targetRef": null,
+        "evidence": "Acknowledge AOG is shown only for RFQs flagged as AOG. (#200)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "acknowledging fails",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "error message on the AOG timer banner",
+        "targetRef": null,
+        "evidence": "If acknowledging fails, an error message is shown, the timer keeps running and the analyst can retry. (#200)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the API fails",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "error message and Retry button on the Analyst Queue",
+        "targetRef": null,
+        "evidence": "If the API fails, an error message and a Retry button are shown and filter and sort selections are kept. (#201)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "Part Number and Quantity are not valid",
+        "operator": null,
+        "value": null,
+        "outcome": "disable",
+        "target": "Save Line",
+        "targetRef": null,
+        "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "loading or saving fails",
+        "operator": null,
+        "value": null,
+        "outcome": "show",
+        "target": "error message and Retry option on the Extracted Lines page",
+        "targetRef": null,
+        "evidence": "If loading or saving fails, an error message is shown, the analyst's input is kept and a Retry option is offered. (#202)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "the line is held",
+        "operator": null,
+        "value": "Held",
+        "outcome": "show",
+        "target": "View Discount Status button",
+        "targetRef": null,
+        "evidence": "A held line shows Discount Status Held and a View Discount Status button; other lines show —. (#197)",
+        "confidence": "high"
+      },
+      {
+        "behaviorType": "state-predicate",
+        "triggerAction": null,
+        "initialState": null,
+        "condition": "canDecideDiscounts is true",
+        "operator": "isTrue",
+        "value": null,
+        "outcome": "show",
+        "target": "Approve and Reject",
+        "targetRef": null,
+        "evidence": "Show Approve and Reject only when canDecideDiscounts is true. (#196)",
+        "confidence": "high"
+      }
+    ],
+    "navigation": [
+      {
+        "from": "Alternates panel",
+        "to": "Part Resolution",
+        "trigger": "on-click",
+        "evidence": "Close closes the Alternates panel and returns to the Part Resolution page. (#198)",
+        "confidence": "high"
+      },
+      {
+        "from": "Discount Approvals",
+        "to": "Availability and Pricing",
+        "trigger": "on-click",
+        "evidence": "Back to Availability & Pricing on the Discount Approvals page navigates to Availability and Pricing with the rfqId of the selected approval. (#196)",
+        "confidence": "high"
+      },
+      {
+        "from": "Discount Approvals",
+        "to": "Decision dialog",
+        "trigger": "on-click",
+        "evidence": "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)",
+        "confidence": "high"
+      },
+      {
+        "from": "Part Resolution",
+        "to": "Extracted Lines",
+        "trigger": "on-click",
+        "evidence": "Back to Extracted Lines navigates to Extracted Lines with the current rfqId. (#199)",
+        "confidence": "high"
+      },
+      {
+        "from": "Part Resolution",
+        "to": "Availability and Pricing",
+        "trigger": "on-click",
+        "evidence": "Availability & Pricing navigates to Availability and Pricing with the current rfqId. (#199)",
+        "confidence": "high"
+      },
+      {
+        "from": "Analyst Queue",
+        "to": "RFQ Detail",
+        "trigger": "on-click",
+        "evidence": "Clicking a row opens the RFQ Detail page for that RFQ. (#201)",
+        "confidence": "high"
+      },
+      {
+        "from": null,
+        "to": "Analyst Queue",
+        "trigger": "on-click",
+        "evidence": "Analyst Queue (left menu) navigates to Analyst Queue. (#201)",
+        "confidence": "high"
+      },
+      {
+        "from": null,
+        "to": "Discount Approvals",
+        "trigger": "on-click",
+        "evidence": "Discount Approvals (left menu) navigates to Discount Approvals. (#201)",
+        "confidence": "high"
+      },
+      {
+        "from": "Extracted Lines",
+        "to": "RFQ Detail",
+        "trigger": "on-click",
+        "evidence": "Back to RFQ Detail navigates to RFQ Detail with the current rfqId. (#202)",
+        "confidence": "high"
+      },
+      {
+        "from": "Extracted Lines",
+        "to": "Part Resolution",
+        "trigger": "on-click",
+        "evidence": "Part Resolution navigates to Part Resolution with the current rfqId. (#202)",
+        "confidence": "high"
+      },
+      {
+        "from": "Availability and Pricing",
+        "to": "Part Resolution",
+        "trigger": "on-click",
+        "evidence": "Back navigates to Part Resolution with the current rfqId. (#197)",
+        "confidence": "high"
+      },
+      {
+        "from": "Availability and Pricing",
+        "to": "Discount Approvals",
+        "trigger": "on-click",
+        "evidence": "View Discount Status navigates to Discount Approvals with the selected rfqId and lineId. (#197)",
+        "confidence": "high"
+      },
+      {
+        "from": "RFQ Detail",
+        "to": "Extracted Lines",
+        "trigger": "on-click",
+        "evidence": "Extracted Lines navigates to Extracted Lines with the current rfqId. (#203)",
+        "confidence": "high"
+      }
+    ],
+    "unresolved": [
+      {
+        "evidence": "Clicking View Alternates on a resolved line calls GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates and shows a loading indicator. (#198)",
+        "reason": "A loading indicator while alternates are retrieved is stated behaviour, but no supported category expresses a loading state that is not tied to a control being disabled.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "On page load, the Discount Approvals table calls GET /api/v1/discount-approvals with status Pending and shows a loading indicator. (#196)",
+        "reason": "A loading indicator while the table loads is stated behaviour with no supported category to hold it.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter. (#196)",
+        "reason": "Keeping the selected status filter across a reload is a stated consequence that no supported category expresses.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)",
+        "reason": "Ordering the opened RFQ's approvals first and highlighting them is a context-dependent ordering the collection's sorting shape cannot express.",
+        "candidateCategory": "collections",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Show the confirmation 'Decision saved' and refresh the table. (#196)",
+        "reason": "Re-reading the table after a successful decision is a stated success consequence with no supported category.",
+        "candidateCategory": "operations",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "If loading or saving fails, an error message is shown, the comment is kept and a Retry option is offered. (#196)",
+        "reason": "Keeping the comment on failure is stated recovery behaviour that no supported category expresses.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "On page load, the Resolved Lines table calls GET /api/v1/rfqs/{rfqId}/part-resolution and shows a loading indicator until the response returns. (#199)",
+        "reason": "A loading indicator shown until the response returns is stated behaviour with no supported category.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "reason": "A periodic refresh interval is stated behaviour that no supported trigger value or category expresses.",
+        "candidateCategory": "operations",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "If acknowledging fails, an error message is shown, the timer keeps running and the analyst can retry. (#200)",
+        "reason": "The timer continuing to run on failure is stated recovery behaviour that no supported category expresses.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "If the API fails, an error message and a Retry button are shown and filter and sort selections are kept. (#201)",
+        "reason": "Keeping filter and sort selections after a failure is stated recovery behaviour with no supported category.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "The Classification filter offers All, RFQ, Follow-up and Non-RFQ, defaults to RFQ, and re-queries the API on change. (#201)",
+        "reason": "Re-querying on filter change is a stated retrieval trigger tied to a filter, which the collection's filtering shape does not express.",
+        "candidateCategory": "operations",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Server-side pagination shows 25 rows per page and uses totalCount for the page count. (#201)",
+        "reason": "Deriving the page count from the returned total is stated behaviour that the pagination shape does not express, and the story names a response key rather than a business concept.",
+        "candidateCategory": "collections",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "If loading or saving fails, an error message is shown, the analyst's input is kept and a Retry option is offered. (#202)",
+        "reason": "Keeping the analyst's input on failure is stated recovery behaviour with no supported category.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+        "reason": "Counts of ready and held lines shown in the action bar are displayed data whose owning set and field labels are not stated separately.",
+        "candidateCategory": "fields",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "A held line shows Discount Status Held and a View Discount Status button; other lines show —. (#197)",
+        "reason": "Showing '—' for lines that are not held is a stated display outcome that no supported outcome value expresses.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Show 'Lines released' with the released and held counts, and show the released lines as Released. (#197)",
+        "reason": "The success consequence after release — a confirmation with counts and the lines shown as Released — has no supported category.",
+        "candidateCategory": "operations",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Interval: every 5 minutes (#203)",
+        "reason": "A scheduled intake interval is stated but no supported trigger value or category expresses a scheduled retrieval.",
+        "candidateCategory": "operations",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "reason": "The loading indicator shown until the RFQ data returns is stated behaviour with no supported category.",
+        "candidateCategory": "conditionalBehaviors",
+        "confidence": "high"
+      },
+      {
+        "evidence": "Add the RFQ to the analyst queue. (#203)",
+        "reason": "Adding the captured RFQ to the analyst queue is a stated success consequence that no supported category expresses.",
+        "candidateCategory": "operations",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal. (#201)",
+        "reason": "These summary counts are displayed values, but the story does not give each a field label distinct from its description, so individual fields cannot be stated safely.",
+        "candidateCategory": "fields",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "Render the routine RFQs by received time; AOG requests are shown as cards above the table. (#201)",
+        "reason": "The queue shows routine RFQs in a table and AOG requests as cards above it; which set each ordering and display rule applies to cannot be resolved against the single Analyst Queue collection.",
+        "candidateCategory": "collections",
+        "confidence": "medium"
+      },
+      {
+        "evidence": "rfqId and lineId are optional; when given, the table shows only that line's approvals. (#196)",
+        "reason": "Narrowing the approvals to one line when opened with that context is stated, but the concepts narrowed by are given only as identifiers, not business labels.",
+        "candidateCategory": "collections",
+        "confidence": "medium"
+      }
+    ]
+  }
+}

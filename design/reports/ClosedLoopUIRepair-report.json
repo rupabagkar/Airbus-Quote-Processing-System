@@ -1,0 +1,1628 @@
+{
+  "agent": "ClosedLoopUIRepair",
+  "success": true,
+  "qualityFindingsReported": true,
+  "message": "Closed-loop UI repair: 179 issue(s) remain after repair (warn mode)",
+  "gates": [
+    {
+      "id": "closed-loop-ui-repair-summary",
+      "description": "Bounded detect->repair->re-detect cycle over the V33-V41 chain, classified via the formal blocking/advisory taxonomy",
+      "status": "warn",
+      "message": "stalled — 179 unresolved blocking issue(s)",
+      "data": [
+        {
+          "deltaType": "FlowPositionedComponentDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": "128:2",
+          "severity": "major",
+          "evidence": "01 · Analyst Queue (page shell): no pixel- or percentage-based left/top/w/h token found for the drifted dimension(s) (likely flow/flex-positioned with no explicit Tailwind arbitrary-value class, or an inline style) [reclassified: no absolute-position token exists — flow/flex-positioned; routed to the LLM chain's flow-position-drift-correction resolver]",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "FlowPositionedComponentDelta",
+          "category": "A",
+          "route": "/discount-approvals",
+          "nodeId": "180:142",
+          "severity": "major",
+          "evidence": "06 · Discount Approvals (page shell): no pixel- or percentage-based left/top/w/h token found for the drifted dimension(s) (likely flow/flex-positioned with no explicit Tailwind arbitrary-value class, or an inline style) [reclassified: no absolute-position token exists — flow/flex-positioned; routed to the LLM chain's flow-position-drift-correction resolver]",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RowVariantMismatchDelta",
+          "category": "C",
+          "route": "/alternates-panel",
+          "nodeId": "139:1115",
+          "severity": "major",
+          "evidence": "BackgroundFillMismatch: Figma authors a real fill (rgb 249,251,252) but the rendered row has no background color at all",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RowVariantMismatchDelta",
+          "category": "C",
+          "route": "/alternates-panel",
+          "nodeId": "139:1115",
+          "severity": "major",
+          "evidence": "RowHeightMismatch: Figma-expected height 607.0px vs rendered 58px — 90% drift exceeds the 15% floor",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/analyst-queue",
+          "nodeId": "128:617",
+          "severity": "major",
+          "evidence": "Pagination node 128:617 (owned by table 128:372) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/analyst-queue",
+          "nodeId": "128:617",
+          "severity": "major",
+          "evidence": "Table 128:372 has 2 real, evidenced pagination candidates nearby (128:617, 128:621) — only 128:617 was selected as the real owner. The other 1 candidate(s) (128:621) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/extracted-lines",
+          "nodeId": "135:457",
+          "severity": "major",
+          "evidence": "Pagination node 135:457 (owned by table 135:211) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/edit-line",
+          "nodeId": "135:804",
+          "severity": "major",
+          "evidence": "Pagination node 135:804 (owned by table 135:630) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/part-resolution",
+          "nodeId": "139:667",
+          "severity": "major",
+          "evidence": "Pagination node 139:667 (owned by table 139:366) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/part-resolution",
+          "nodeId": "139:667",
+          "severity": "major",
+          "evidence": "Table 139:366 has 2 real, evidenced pagination candidates nearby (139:667, 139:669) — only 139:667 was selected as the real owner. The other 1 candidate(s) (139:669) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/alternates-panel",
+          "nodeId": "139:1061",
+          "severity": "major",
+          "evidence": "Pagination node 139:1061 (owned by table 139:840) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/alternates-panel",
+          "nodeId": "139:1061",
+          "severity": "major",
+          "evidence": "Table 139:840 has 2 real, evidenced pagination candidates nearby (139:1061, 139:1063) — only 139:1061 was selected as the real owner. The other 1 candidate(s) (139:1063) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/availability-pricing",
+          "nodeId": "176:1362",
+          "severity": "major",
+          "evidence": "Pagination node 176:1362 (owned by table 176:1151) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/availability-pricing",
+          "nodeId": "176:1362",
+          "severity": "major",
+          "evidence": "Table 176:1151 has 2 real, evidenced pagination candidates nearby (176:1362, 176:1364) — only 176:1362 was selected as the real owner. The other 1 candidate(s) (176:1364) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/discount-approvals",
+          "nodeId": "180:610",
+          "severity": "major",
+          "evidence": "Pagination node 180:610 (owned by table 180:291) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "PaginationDuplicationDelta",
+          "category": "C",
+          "route": "/decision",
+          "nodeId": "180:953",
+          "severity": "major",
+          "evidence": "Pagination node 180:953 (owned by table 180:697) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "medium",
+          "evidence": "Real click failed on \"Go to page null\": locator.click: Timeout 5000ms exceeded.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/rfq-detail",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "/rfq-detail moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/extracted-lines",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "/extracted-lines moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:503;174:24908",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I135:503;174:24908) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:503;174:24912",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I135:503;174:24912) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:503;174:24921",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I135:503;174:24921) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:503;174:25655",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I135:503;174:25655) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:505;174:25928",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I135:505;174:25928) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:505;179:178",
+          "severity": "low",
+          "evidence": "button (tag=IMG, nodeId=I135:505;179:178) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "I135:505;179:184",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I135:505;179:184) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:508",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:508) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:510",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:510) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:512",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:512) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:516",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:516) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:527",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:527) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:567",
+          "severity": "low",
+          "evidence": "button (tag=IMG, nodeId=135:567) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:595",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=135:595) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:598",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=135:598) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:600",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=135:600) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:631",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:631) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:648",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:648) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:666",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:666) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:683",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:683) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:700",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:700) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:718",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:718) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:735",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:735) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:752",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:752) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:770",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:770) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:787",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=135:787) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:647",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:810",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:810) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:811",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:811) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:812",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:812) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": "135:813",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=135:813) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "Real (non-forced) click on a real, non-active tab failed: locator.click: Timeout 3000ms exceeded.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "/part-resolution moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:703;174:24908",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I139:703;174:24908) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:703;174:24912",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I139:703;174:24912) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:703;174:24921",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I139:703;174:24921) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:703;174:25655",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I139:703;174:25655) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:705;174:25928",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I139:705;174:25928) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:705;179:178",
+          "severity": "low",
+          "evidence": "button (tag=IMG, nodeId=I139:705;179:178) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:705;179:184",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=I139:705;179:184) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:708",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:708) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:710",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:710) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:712",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:712) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:716",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:716) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:757",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:757) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:767",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:767) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:777",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:777) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:797",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=139:797) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:801",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=139:801) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:805",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=139:805) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:809",
+          "severity": "low",
+          "evidence": "tab (tag=BUTTON, nodeId=139:809) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "I139:814;127:721",
+          "severity": "low",
+          "evidence": "text-input (tag=INPUT, nodeId=I139:814;127:721) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "null",
+          "severity": "low",
+          "evidence": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:841",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=139:841) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:860",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:861",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=139:861) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:860",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:883",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=139:883) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:860",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:903",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=139:903) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:860",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:930",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=139:930) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:860",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:952",
+          "severity": "low",
+          "evidence": "generic-interactive (tag=TR, nodeId=139:952) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:860",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:1065",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:1065) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:1067",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:1067) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:1069",
+          "severity": "low",
+          "evidence": "button (tag=IMG, nodeId=139:1069) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:1072",
+          "severity": "low",
+          "evidence": "button (tag=IMG, nodeId=139:1072) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": "139:1080",
+          "severity": "low",
+          "evidence": "button (tag=BUTTON, nodeId=139:1080) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "medium",
+          "evidence": "Real click failed on \"Go to page 2\": locator.click: Timeout 5000ms exceeded.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "Real (non-forced) click on a real, non-active tab failed: locator.click: Timeout 3000ms exceeded.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/availability-pricing",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "/availability-pricing moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "InteractionReadinessDelta",
+          "category": "D",
+          "route": "/decision",
+          "nodeId": null,
+          "severity": "low",
+          "evidence": "/decision moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "ContainerSizingIntentDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": "128:2",
+          "severity": "major",
+          "evidence": "01 · Analyst Queue: min-h-[900px] is not the active height constraint — real rendered height (958px) does not match the token's own value (within 3px), so editing this token would not reliably change the real rendered height; the actual driver is this row's own padding/content sizing, out of Family B's authorized scope",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/edit-line",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "WIDTH_COLLAPSE_CONFLICT: element already has min-w-0 (a deliberate allow-shrink/wrap decision from generation) — adding a min-width floor would silently defeat it via a cascade conflict, not fix the collapse",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/analyst-queue",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "LayoutRelationshipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "SINGLE_ROW_WRAPPED: no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/rfq-detail",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"131:253\" of region region:SECTION_STACK:131:250:727 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/rfq-detail",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"131:256\" of region region:SECTION_STACK:131:250:727 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/rfq-detail",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"131:259\" of region region:SECTION_STACK:131:250:727 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:344\" of region region:ICON_TEXT_ROW:139:343:900 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:345\" of region region:ICON_TEXT_ROW:139:343:900 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:348\" of region region:ICON_TEXT_ROW:139:347:901 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:349\" of region region:ICON_TEXT_ROW:139:347:901 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:353\" of region region:ICON_TEXT_ROW:139:352:902 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:354\" of region region:ICON_TEXT_ROW:139:352:902 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:361\" of region region:ICON_TEXT_ROW:139:360:903 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:362\" of region region:ICON_TEXT_ROW:139:360:903 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1125\" of region region:SECTION_STACK:139:1124:926 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1126\" of region region:SECTION_STACK:139:1124:926 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1131\" of region region:SECTION_STACK:139:1130:927 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1132\" of region region:SECTION_STACK:139:1130:927 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1134\" of region region:SECTION_STACK:139:1133:928 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1135\" of region region:SECTION_STACK:139:1133:928 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1136\" of region region:ICON_TEXT_ROW:139:1135:929 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1138\" of region region:ICON_TEXT_ROW:139:1135:929 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1140\" of region region:ICON_TEXT_ROW:139:1139:930 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1142\" of region region:ICON_TEXT_ROW:139:1139:930 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1146\" of region region:SECTION_STACK:139:1145:931 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1147\" of region region:SECTION_STACK:139:1145:931 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1152\" of region region:SECTION_STACK:139:1151:932 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1153\" of region region:SECTION_STACK:139:1151:932 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1155\" of region region:SECTION_STACK:139:1154:933 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1156\" of region region:SECTION_STACK:139:1154:933 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1157\" of region region:ICON_TEXT_ROW:139:1156:934 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1159\" of region region:ICON_TEXT_ROW:139:1156:934 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1161\" of region region:ICON_TEXT_ROW:139:1160:935 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1163\" of region region:ICON_TEXT_ROW:139:1160:935 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1167\" of region region:SECTION_STACK:139:1166:936 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1168\" of region region:SECTION_STACK:139:1166:936 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1173\" of region region:SECTION_STACK:139:1172:937 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1174\" of region region:SECTION_STACK:139:1172:937 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1176\" of region region:SECTION_STACK:139:1175:938 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1177\" of region region:SECTION_STACK:139:1175:938 (SECTION_STACK) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1178\" of region region:ICON_TEXT_ROW:139:1177:939 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1180\" of region region:ICON_TEXT_ROW:139:1177:939 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1182\" of region region:ICON_TEXT_ROW:139:1181:940 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:1184\" of region region:ICON_TEXT_ROW:139:1181:940 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:821\" of region region:ICON_TEXT_ROW:139:820:975 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:822\" of region region:ICON_TEXT_ROW:139:820:975 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:825\" of region region:ICON_TEXT_ROW:139:824:976 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:826\" of region region:ICON_TEXT_ROW:139:824:976 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:829\" of region region:ICON_TEXT_ROW:139:828:977 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:830\" of region region:ICON_TEXT_ROW:139:828:977 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:836\" of region region:ICON_TEXT_ROW:139:835:978 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Declared member \"139:837\" of region region:ICON_TEXT_ROW:139:835:978 (ICON_TEXT_ROW) has no [data-node-id] element anywhere in the rendered DOM.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "RegionOwnershipDelta",
+          "category": "A",
+          "route": "/alternates-panel",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "Region region:FIELD_GROUP:139:1078:1007 (FIELD_GROUP) declared order does not match the members' actual relative DOM order, even after accounting for Figma-authored geometry and excluding absolutely-positioned members.",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "ExtraComponentDelta",
+          "category": "A",
+          "route": "/rfq-detail",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "159 rendered node(s) not declared in this route's own Figma hierarchyTree",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "ExtraComponentDelta",
+          "category": "A",
+          "route": "/extracted-lines",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "159 rendered node(s) not declared in this route's own Figma hierarchyTree",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "ExtraComponentDelta",
+          "category": "A",
+          "route": "/part-resolution",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "159 rendered node(s) not declared in this route's own Figma hierarchyTree",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "ExtraComponentDelta",
+          "category": "A",
+          "route": "/availability-pricing",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "159 rendered node(s) not declared in this route's own Figma hierarchyTree",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        },
+        {
+          "deltaType": "ExtraComponentDelta",
+          "category": "A",
+          "route": "/decision",
+          "nodeId": null,
+          "severity": "major",
+          "evidence": "159 rendered node(s) not declared in this route's own Figma hierarchyTree",
+          "reason": "the last repair pass applied no accepted fix that reduced the real blocking-issue count — further iteration would not converge"
+        }
+      ]
+    }
+  ],
+  "version": "3.0.0"
+}

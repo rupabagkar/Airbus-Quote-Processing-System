@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-12-10T16:07:06.430Z",
+  "ready": true,
+  "checks": [
+    {
+      "id": "node-version",
+      "description": "Node.js >= 18",
+      "status": "pass",
+      "detail": "Found v24.22.3"
+    },
+    {
+      "id": "scaffold-conflicts",
+      "description": "No conflicting scaffold directories",
+      "status": "pass",
+      "detail": "Output directories are clear for scaffolding"
+    },
+    {
+      "id": "git-available",
+      "description": "Git repository detected",
+      "status": "pass",
+      "detail": ".git directory present"
+    },
+    {
+      "id": "git-clean",
+      "description": "Working tree is clean",
+      "status": "pass",
+      "detail": "Clean"
+    },
+    {
+      "id": "write-permission",
+      "description": "Workspace is writable",
+      "status": "pass",
+      "detail": "Write access confirmed"
+    },
+    {
+      "id": "package-json",
+      "description": "package.json present",
+      "status": "pass",
+      "detail": "Found"
+    },
+    {
+      "id": "node-modules",
+      "description": "node_modules installed",
+      "status": "warn",
+      "detail": "package.json found but node_modules missing — consider running npm install"
+    },
+    {
+      "id": "design-dir",
+      "description": "design/ directory accessible",
+      "status": "pass",
+      "detail": "Already exists"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "node_modules not found — agents may fail to resolve dependencies"
+  ]
+}

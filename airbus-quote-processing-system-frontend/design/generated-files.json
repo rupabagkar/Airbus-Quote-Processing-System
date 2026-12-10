@@ -1,0 +1,985 @@
+{
+  "version": 1,
+  "files": {
+    "src/services/apiClient.ts": {
+      "hash": "77df411bdd5cc6f6a0aba1d6ab52bcf9258f6e184445cbe5cd0b87b52b95dcaf",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.697Z"
+    },
+    "src/services/alternateService.ts": {
+      "hash": "2994baa12a78ffdffeafa5aae9bb5dab5acc54abbe26c0b2ff14648f0cfeae24",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.698Z"
+    },
+    "src/services/discountApprovalService.ts": {
+      "hash": "e9840173e2c1636f1f85f55154882bfaf7fd15b79f438ac5112964daf72470e0",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.698Z"
+    },
+    "src/services/decisionService.ts": {
+      "hash": "6bde64ef51ff30465c369babb02909fce9af058d6e7db40ff4dccb3f1f10f67c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.698Z"
+    },
+    "src/services/partResolutionService.ts": {
+      "hash": "b7dde3d3e226cd04634c9b36abad9d56899f331308d89e8433d16afca46ce806",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.698Z"
+    },
+    "src/services/aogAcknowledgementService.ts": {
+      "hash": "1fc6c3d2cb0ad90fd52bfddc70fded1388d38eb334dc1318c358f28d32660e05",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.699Z"
+    },
+    "src/services/rfqService.ts": {
+      "hash": "ae58333cce3511913a4355d7b58f3e62f6833fa6e847b15599b5278105c50451",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.699Z"
+    },
+    "src/services/lineService.ts": {
+      "hash": "9d4c20ecc7e36dda1ba93b4a2289f519ba97fdd0ecddc5cfa0c728b423596545",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.699Z"
+    },
+    "src/services/availabilityPricingService.ts": {
+      "hash": "86462da7bb18154c4972ec5710613224cebb2819f3d07248babadfd72d8c3e3c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.700Z"
+    },
+    "src/services/releaseService.ts": {
+      "hash": "eba8b1628aa568d4bc9686afea12e1e5240f7a14b96c8295eec5c11ed625d68f",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.700Z"
+    },
+    "src/services/permissionService.ts": {
+      "hash": "d848e837f838be0e2257269c49ab7ea5ba5638a186471d564279529ad14b6c0c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.700Z"
+    },
+    "src/services/summaryService.ts": {
+      "hash": "fe1130d2a324ef46e50e0ee856c692663f52a072f4d90666d0bb6f45e978ce55",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.700Z"
+    },
+    "src/services/aogTimerService.ts": {
+      "hash": "2c5267c47de42a763788cc9b09081aef62fd12c7de3db09401996b9ffe5851a9",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.701Z"
+    },
+    "src/services/aogPendingService.ts": {
+      "hash": "cc32c1c215ef9a97b3c942767f6ecd073f31b3a16ec4be7d15b33b370ca8ea6c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.701Z"
+    },
+    "src/components/types.ts": {
+      "hash": "5096ea16d69b8f35015b20406c7b9513fcb6fba22a73809fbed4b333497bfeb4",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.701Z"
+    },
+    "src/styles/tokens.css": {
+      "hash": "8d4bca16950baa9c5b63e6b35f9b8eef66e740d1641245b291b1a0e121f15fa7",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.701Z"
+    },
+    "src/components/layout/Layout.tsx": {
+      "hash": "e70d6091223fa774237addb758359c9330269e833e5ccfbed22370f35c585d25",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.702Z"
+    },
+    "src/components/PillEarlier.tsx": {
+      "hash": "a1e5ce4b4e4a993e9ec2f2ec276cb9c948805974be244dc97cec4b1021259a02",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.702Z"
+    },
+    "src/components/IconFile.tsx": {
+      "hash": "e29a69d09f29b37561c1d1f2561b3381636d3d2683012548a45c1eb643569e89",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.702Z"
+    },
+    "src/components/IconList.tsx": {
+      "hash": "91b7ca3c6b6de0f9aa49983492a9848d3662d6481d477fa855df0d64564fd34c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.702Z"
+    },
+    "src/components/IconClock.tsx": {
+      "hash": "c6f021a395250254c46c4658662b610bdf9681f9edb5d0206f962d88fe4d57be",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.703Z"
+    },
+    "src/components/IconChevronDown.tsx": {
+      "hash": "1e206ca0059d39a0e3234e8fe11daee60f886f1d45e0659c3fe9975cbc94605b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.703Z"
+    },
+    "src/components/IconSearch.tsx": {
+      "hash": "967cbb52d6aa6fffd6c1cc11f0779807f9e6be83a7e1de6e2dc678c5ad7243a8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.703Z"
+    },
+    "src/components/HoverSegmentNonRfq.tsx": {
+      "hash": "b4c57bb9aae3db33b465ec60441bd1f548b1ad0096ca15b2375f5a10a16724ce",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.703Z"
+    },
+    "src/components/HoverSegmentFollowUp.tsx": {
+      "hash": "879134ee697f59a483159fee10ec4ffcb23978492f3193cf662b21a3bffc4247",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.703Z"
+    },
+    "src/components/AppShellSatairQuoteDeskSidebarHeader.tsx": {
+      "hash": "2c8f82b536edb58a75652d710567b1136b0535fe1a16c68b10d2f5f05f44f0c1",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.704Z"
+    },
+    "src/components/AppShellSatairQuoteDeskSidebar.tsx": {
+      "hash": "819d77f2cea27ebc7f52c19d91b7ebde39e7c2e9b3a24e3b469276a7cfc3c502",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.704Z"
+    },
+    "src/components/Screen01AnalystQueue.tsx": {
+      "hash": "d6d2fc634fc6ebaad20d42d4bcb786c81ad696ca668de20dc9f1f988cebf265c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.704Z"
+    },
+    "src/components/HoverOpen.tsx": {
+      "hash": "fd7cb555e8f96741ec01ddb7b5976fc29bdc89cff779631f89ae4bdbf711e1bf",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.704Z"
+    },
+    "src/components/IconTag.tsx": {
+      "hash": "d90c5ef5c95e8b974de8d747238f847766a235303532bee88ee7a66c55e2796d",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.705Z"
+    },
+    "src/components/IconMail.tsx": {
+      "hash": "9eafa10fe20465f298529978736e27764cb6756e5c2b4fc59a18fcaf2784ca4b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.705Z"
+    },
+    "src/components/HoverAcknowledgeAog.tsx": {
+      "hash": "ea45205dc954989b59cbacb8c736a0e4fd58dbf5637dc63dd9e26479d6f1d9b1",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.705Z"
+    },
+    "src/components/IconRefresh.tsx": {
+      "hash": "01036d6a7edd07f0bafd8b27b496bc5c33edad08e8c7d72a627c78665a15e2ab",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.705Z"
+    },
+    "src/components/IconChevronRight.tsx": {
+      "hash": "5e2f1f7cf95dff80bc7f711893a123692d13ef5a8ac98f67549a54b09f4f80a3",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.706Z"
+    },
+    "src/components/Screen02RfqDetail.tsx": {
+      "hash": "4313ebfc17b1fd5ffb70b4b13f86b5a9d289c37694f79a3223919c1bfe89c373",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.706Z"
+    },
+    "src/components/IconInfo.tsx": {
+      "hash": "ea80443aa74f5e7e34fbd51a4de36fab6305c2b04568e2ce1f09508c4164e32c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.706Z"
+    },
+    "src/components/HoverSegmentNeedsReview.tsx": {
+      "hash": "7c4067b7d866f2fbf630393c54302a95cc185bf1d017a37eab6ee80bd275b43b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.706Z"
+    },
+    "src/components/Screen03ExtractedLines.tsx": {
+      "hash": "b139f36387e277756a4c4dabb266773d70bc82b99f40af8d0a6dc66f1496f450",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.706Z"
+    },
+    "src/components/Screen03EditLine.tsx": {
+      "hash": "125a63e068e16cb65514ea38994c3758edf3822904eb30025cce550bd45b65c4",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.706Z"
+    },
+    "src/components/HoverColumn.tsx": {
+      "hash": "10722f09b3fdab6c3e0be0241a52bed80c5740cfc442ddd58e560a65d71b6559",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.707Z"
+    },
+    "src/components/HoverNoMatchChip.tsx": {
+      "hash": "e47ffbf4d32e5c0ec0a26c1d2e1a03ab18ea1598833d1ee3556886219755bfeb",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.707Z"
+    },
+    "src/components/HoverRow.tsx": {
+      "hash": "aa7448960a4bab5a734e13304d8b52457dd75e9cb454e7da9ec2f35bf26dbbfc",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.707Z"
+    },
+    "src/components/Screen04PartResolution.tsx": {
+      "hash": "b8cca42a5356451459b534be2e000b4d19f7bb8c1d52d058cae3f57664d3ebad",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.707Z"
+    },
+    "src/components/HoverActionBar.tsx": {
+      "hash": "d4d6020d4e083e90ce55e2abf4f6deadf414ac6f46ccfd85b54f721d8a16b2c3",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.707Z"
+    },
+    "src/components/Screen05AvailabilityPricing.tsx": {
+      "hash": "6847d9b737d39f16d8fead7aaccc2e8a4ce0e3a3cd0e9f5587ed7ccb43a65678",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.707Z"
+    },
+    "src/components/Screen06DiscountApprovals.tsx": {
+      "hash": "1a4dee7db19852597df0bdb1a78cabfa85df48ffd8a32498e8023081b90b38b6",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.708Z"
+    },
+    "src/components/Screen06Decision.tsx": {
+      "hash": "39703ee1b031eb17b7ea351e3b6fa05a6204d197c8cc0af6eb70673dbee148fd",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.708Z"
+    },
+    "src/pages/AnalystQueuePage.tsx": {
+      "hash": "43a2ddeef5c763ea247ee27097a0dc969eecc6fbd52cd3c96a0b1b93ca6daed8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.708Z"
+    },
+    "src/pages/RfqDetailPage.tsx": {
+      "hash": "b63f8d4fdf4f10d47c2355e0881260b4adc6e51d326d79d1ba58333b0c3f870e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.709Z"
+    },
+    "src/pages/ExtractedLinesPage.tsx": {
+      "hash": "74c945d57b6efd43b61096b7841eed5062e71d6bbe2c0048fe55a284c4aa5e0c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.709Z"
+    },
+    "src/pages/EditLinePage.tsx": {
+      "hash": "35e0db123d0e80d751f74d21959c4284c177e290148f6ab16587076163411a11",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.710Z"
+    },
+    "src/pages/PartResolutionPage.tsx": {
+      "hash": "445fc06f5996755642e17830aed42fa961a4213d7451d86a5f059142af5b9f4c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.710Z"
+    },
+    "src/pages/AlternatesPanelPage.tsx": {
+      "hash": "4937a001abd9ab9d17334d96365cdc00837b6fb71664a94dcf88242bfcd5a60f",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.711Z"
+    },
+    "src/pages/AvailabilityPricingPage.tsx": {
+      "hash": "c7083b083bd6f5a5ee9661b40e42d2f5b2ec027c08f06e90dc68f8420382a5fc",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.712Z"
+    },
+    "src/pages/DiscountApprovalsPage.tsx": {
+      "hash": "d93121960ea5001a082ebfb1a1f043ca17a444e8e7993614365c6ae97bc92a9a",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.713Z"
+    },
+    "src/pages/DecisionPage.tsx": {
+      "hash": "420a01e4da045f445f089af7158b45f6ea013c6c5e69e4744540ca504e19d147",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.713Z"
+    },
+    "src/lib/dialogOverlay.tsx": {
+      "hash": "1c37180efe165c49a4cef4539f64844682105ad3a1f5713e035094e57faac96c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.714Z"
+    },
+    "src/lib/outcome.ts": {
+      "hash": "ff83ecae24f0203b0034c12a3aab3983480e11d0a6b31799a429b15ee46551e2",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.714Z"
+    },
+    "src/components/IconFallbacks.tsx": {
+      "hash": "1b76da5af445ba012d68a106c10c702f7c4cc7091f747e4cbb02efd475bca2f2",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.714Z"
+    },
+    "src/hooks/useFocusTrap.ts": {
+      "hash": "55ae22d70817115410d09083d735cb014bf2942fbd60eded96d93679a35d8c0e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.714Z"
+    },
+    "src/generated/componentRegistry.ts": {
+      "hash": "c346d2dcf6690a647b5a1b477a81910f46549d48dfed582b4789a9cf25df47fc",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.715Z"
+    },
+    "src/components/layout/LayoutNormalizer.tsx": {
+      "hash": "688beaf0fd81de56f2e7b2cf0c2f6d07616ce1913bfc34e611e8b2be97552518",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.715Z"
+    },
+    "src/components/PillEarlier.test.tsx": {
+      "hash": "02528597302587dde317b330993a31e89881bcb83689f38688f7e7417f261a87",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.715Z"
+    },
+    "src/components/IconFile.test.tsx": {
+      "hash": "b844c544d9f27a439868fb26d74ce22ed9f493bb1fbd3f714f29da904b5fc568",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.715Z"
+    },
+    "src/components/IconList.test.tsx": {
+      "hash": "d9a3244608e4fdd64eb478fa4cfeda058dfc3ce9a21e80306d3a9eeef467a8b2",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.715Z"
+    },
+    "src/components/IconClock.test.tsx": {
+      "hash": "79b0785bba5f7221f1e090b13ba612f5f95e7047381e43eddc3100389109cbb5",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.716Z"
+    },
+    "src/components/IconChevronDown.test.tsx": {
+      "hash": "8d3c2f05d786c602fde08ccb0d656217a13939dc7ae6a01b3230e4211c91892c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.716Z"
+    },
+    "src/components/IconSearch.test.tsx": {
+      "hash": "db0dfc5b0c78dfe457577f91615f52bc23fffd94af7d1235a003cc18a95b4e54",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.716Z"
+    },
+    "src/components/HoverSegmentNonRfq.test.tsx": {
+      "hash": "e0474ad96c8a4820f532b52bed789bbe544d886569fbe19d94eb87318dc66d13",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.716Z"
+    },
+    "src/components/HoverSegmentFollowUp.test.tsx": {
+      "hash": "e5f45e7ffc4736f1ff4a4e544825e6bbd289e97beb5023e94b52f3c01a49ea2b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.717Z"
+    },
+    "src/components/AppShellSatairQuoteDeskSidebarHeader.test.tsx": {
+      "hash": "1f686d86d16ca2381b9a3a726c93484a1066b07eb27e44a9e54901417b935278",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.717Z"
+    },
+    "src/components/AppShellSatairQuoteDeskSidebar.test.tsx": {
+      "hash": "3b3b6f8c0608c899279de2388a9fff2f1e152145f31d4723fc8108352fbf4957",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.717Z"
+    },
+    "src/components/Screen01AnalystQueue.test.tsx": {
+      "hash": "6e5910bc9670546f6eaa24297c8ae8d78cdc56238e65bcf4dee93fbeb2a8c004",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.717Z"
+    },
+    "src/components/HoverOpen.test.tsx": {
+      "hash": "17f1009670e7e31c648eb6583cc57da4f5e3ef454683b5739273258cd47ee3ab",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.718Z"
+    },
+    "src/components/IconTag.test.tsx": {
+      "hash": "012a8d5c64f6261c1d300dea6d88a5754ef03e83979309321a5c8e74d9f180b9",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.718Z"
+    },
+    "src/components/IconMail.test.tsx": {
+      "hash": "27525606e9eb982f908d2e1132532b232b689f846a2a63919ca63b4f721e1562",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.718Z"
+    },
+    "src/components/HoverAcknowledgeAog.test.tsx": {
+      "hash": "ff1f16ea8b92de3042c79fd6aecf37214aa44ef99ac53d179b9a90c165edff97",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.718Z"
+    },
+    "src/components/IconRefresh.test.tsx": {
+      "hash": "d9d18338d06e08c63ac2fdb518f7863811d8e22401b2f9954732d64c4995ca1c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.718Z"
+    },
+    "src/components/IconChevronRight.test.tsx": {
+      "hash": "629e4e2c203682cda50e63082e6f23f84d587940e81b199e5f68cc476ec4df4f",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.718Z"
+    },
+    "src/components/Screen02RfqDetail.test.tsx": {
+      "hash": "b6845b13fd4ce200dee803efb721d812edf5fa9abdfae7e1c2c03f36b4ed25ff",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.719Z"
+    },
+    "src/components/IconInfo.test.tsx": {
+      "hash": "d3633a4eb4ab7726064757065dcf39c6fbff3aaa79229c9acbc76ffa8f77fb10",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.719Z"
+    },
+    "src/components/HoverSegmentNeedsReview.test.tsx": {
+      "hash": "56be28cf5493462962e5b57af288d14a7fe91aaa36ee034a42ea6c68a12cde84",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.719Z"
+    },
+    "src/components/Screen03ExtractedLines.test.tsx": {
+      "hash": "75e874968b1e9505cbbb3e06f1717af63cbec17ff538687c8628ec317b6cbd29",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.720Z"
+    },
+    "src/components/Screen03EditLine.test.tsx": {
+      "hash": "4c48e2c8a16999ec6a31ed36b3e64294ef6e95e3bcb3a9563d54c084f01bfb5e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.720Z"
+    },
+    "src/components/HoverColumn.test.tsx": {
+      "hash": "c2e633ffd8cea66e72f6703baefac86c8805c52220085e0bf20766696eeb5f22",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.720Z"
+    },
+    "src/components/HoverNoMatchChip.test.tsx": {
+      "hash": "1730a8e12cd6927378fb37d14c173e03a88be653cc14312874fe5b563587614c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.721Z"
+    },
+    "src/components/HoverRow.test.tsx": {
+      "hash": "5ca20071590e66a9d9f4d85fa333fac48102e9131200851e6b1492ffb4a2ba9e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.721Z"
+    },
+    "src/components/Screen04PartResolution.test.tsx": {
+      "hash": "f9c71fe11bafc7b2055f8c0adfd9a37cf6ff922ad7be5bdf40b4b017f8a52409",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.722Z"
+    },
+    "src/components/HoverActionBar.test.tsx": {
+      "hash": "e82eb70d4a1e665ca830c8b9143dcc1116c451dc0a750ac8e6cd36ba94933e39",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.722Z"
+    },
+    "src/components/Screen05AvailabilityPricing.test.tsx": {
+      "hash": "a461deb7a064529cf1abd250579f0e65bfb83a5f55d8bc8b7eb9bd7b24a40d19",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.722Z"
+    },
+    "src/components/Screen06DiscountApprovals.test.tsx": {
+      "hash": "8f4ebf57b782909427469faaaf2e3240c7f663a9fbe078ba1c76391ec01fdca6",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.723Z"
+    },
+    "src/components/Screen06Decision.test.tsx": {
+      "hash": "ef301d2764aa9e57f50f8805fe48c19a23c157f0b35255593940c63c93487a07",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.723Z"
+    },
+    "src/pages/AnalystQueuePage.test.tsx": {
+      "hash": "5cbbd6d110e3aac69d464dc623682dca6fc8b16e8cac18469167a566096cd00f",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.723Z"
+    },
+    "src/pages/RfqDetailPage.test.tsx": {
+      "hash": "69fc5da0d7a9248338351837d79ebc32ee199428fec801b60964b1fea9a48edd",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.724Z"
+    },
+    "src/pages/ExtractedLinesPage.test.tsx": {
+      "hash": "d465f46a20e549fd9f3aa0e85ac410b29a5a2e035023527f976ea821c4f65456",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.724Z"
+    },
+    "src/pages/EditLinePage.test.tsx": {
+      "hash": "cf3cd3b62d640d63823c5d58fbcbb1d0853ed09a0df827b7946400e76c7cdaef",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.724Z"
+    },
+    "src/pages/PartResolutionPage.test.tsx": {
+      "hash": "05621fe8018dafac1768337c5f90eb2d5c1b09aa3fab588448946fdc2dec4b6f",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.725Z"
+    },
+    "src/pages/AlternatesPanelPage.test.tsx": {
+      "hash": "3cd9cfdfaf451be24dcfef70876437931e23ed27b6d5765789ca1dc35ec8d6c3",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.725Z"
+    },
+    "src/pages/AvailabilityPricingPage.test.tsx": {
+      "hash": "ab2de400cb8c8afea577952ed8bcedba08e3dafeee98524d898147feacc51e22",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.725Z"
+    },
+    "src/pages/DiscountApprovalsPage.test.tsx": {
+      "hash": "c1598e8af2e71233159a8ff8650b344bfb48da6b57893e49fd18161a1f2c710e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.725Z"
+    },
+    "src/pages/DecisionPage.test.tsx": {
+      "hash": "fbdf65988d2169ad9d2aaa77c4decfe951b8266a6b9eb76097030cd7a1b3bc9c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.726Z"
+    },
+    "security-report.json": {
+      "hash": "38c88598047a53f8b28ccfec14c74286e505002f1af4e44e4ffed6b6c63f24bf",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.726Z"
+    },
+    "src/i18n/index.ts": {
+      "hash": "03eb5ac807b1ba6d57bd9d4386f7a05142b197bed31474055909e70220792809",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.726Z"
+    },
+    ".env.example": {
+      "hash": "a822a1d16a081fae0e52ae6dedf184152bac48b9c9651f0dccf9d220fc50394e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.726Z"
+    },
+    "src/config/env.ts": {
+      "hash": "6f38de5b93cc13def99318913765a63f499ad737566cd4f21d61f02c90a0b3ab",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.727Z"
+    },
+    "src/styles/figma-arbitrary-values.css": {
+      "hash": "85f43df592ac993a12a7100953c66b50455735ccbbeccfcd8932c710c1ed03c5",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.727Z"
+    },
+    "src/components/analyst-queue-page/AogGroupSection.tsx": {
+      "hash": "a7de876746ac7f90815623755dcdcc4cd9c18db0411d645160aa0ffd140a77ea",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.727Z"
+    },
+    "src/components/analyst-queue-page/AppHeaderSection.tsx": {
+      "hash": "28a47e16c81f1df1ba9e555451b94be49de7009e0c3bccbe0cb34efa3eb6039c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.728Z"
+    },
+    "src/components/analyst-queue-page/AppShellSection.tsx": {
+      "hash": "3c7c8991aee1a2d8e2638b292a1b0d4704ded5dd2913388e0ac58db92b2bf0db",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.728Z"
+    },
+    "src/components/analyst-queue-page/PageHeaderSection.tsx": {
+      "hash": "41ea3dba637ba1ee77dc4aa46cccf63f6e34d0df112af93a763d8374db478aad",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.729Z"
+    },
+    "src/components/analyst-queue-page/PaginationSection.tsx": {
+      "hash": "2b5a2def4f5395d926f7a58f01e09854649ae5defd5870dab2d0285c9dc3ad26",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.729Z"
+    },
+    "src/components/analyst-queue-page/PartSection.tsx": {
+      "hash": "e310b73cbff01e0c081ce1bd1a7cf8d22ff2094699579d9cd2996a180cf40f53",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.729Z"
+    },
+    "src/components/analyst-queue-page/ToolbarSection.tsx": {
+      "hash": "f7c0347d30be3c743ce6c0348d122c94d864a034ba8d966a0882ef59ef5f6be8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.730Z"
+    },
+    "src/components/AppShellSatairQuoteDeskSidebar.module.css": {
+      "hash": "d67f0814b760e2bc6f7ab8c1aceb83b2d5b9aa9c37f7cd0b5c4cff1bfb8853ed",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.730Z"
+    },
+    "src/components/AppShellSatairQuoteDeskSidebarHeader.module.css": {
+      "hash": "aba4a34dac71a4a95bc415af60a62ba69c71622715203e0641c37c4e2841f80d",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.730Z"
+    },
+    "src/components/availability-pricing-page/AppHeaderSection.tsx": {
+      "hash": "f8cf5e0c7777e1d6ac1edef3cf3ad72ce1b7ea216a90690d7821df51cc97de0d",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.731Z"
+    },
+    "src/components/availability-pricing-page/AppShellSection.tsx": {
+      "hash": "87e61bcdc815a185bc20dcc38ec523207cae72b972d350e2bb3b992fa4826495",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.731Z"
+    },
+    "src/components/availability-pricing-page/BreadcrumbRowSection.tsx": {
+      "hash": "e967381fc143b70ba73c6422a354cf0f83ef66652a1ff03242fbcdc604c75314",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.731Z"
+    },
+    "src/components/availability-pricing-page/HoverActionBarSection.tsx": {
+      "hash": "cc054c0d9ff04a22ed27b9e8976a5984097ae7a5932f00b5fec26abd89c078a9",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.732Z"
+    },
+    "src/components/availability-pricing-page/PaginationSection.tsx": {
+      "hash": "88786bfafd7ba9549cda028e5eb35db5a3502937573e10cde04f83ad9637a94a",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.732Z"
+    },
+    "src/components/availability-pricing-page/PartSection.tsx": {
+      "hash": "690789836371f8b5ceaf031da687f6ee41a5ba66c2e706dadf648b9426dc0bd1",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.732Z"
+    },
+    "src/components/availability-pricing-page/RfqSummaryCardSection.tsx": {
+      "hash": "d5ce01e7badb1957a8822f5eb600672b5e37c6fdb1e7bf0b2d582115d1a4af83",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.733Z"
+    },
+    "src/components/availability-pricing-page/TableToolbarSection.tsx": {
+      "hash": "c2ec1963ea9ee8634bac033258a6fd7ade159536271b56dd629eae2daae71fcb",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.733Z"
+    },
+    "src/components/decision-page/AcAc5DecisionSection.tsx": {
+      "hash": "921b31e1f474dec84bfff2e4ad8cfbce40f9a74017690b2778f4b7f98a80ce4b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.733Z"
+    },
+    "src/components/decision-page/AppHeaderSection.tsx": {
+      "hash": "ff98d33e3e6b046d16866ba2b512705d465a20fc125297445581607d9e2b8d39",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.733Z"
+    },
+    "src/components/decision-page/AppShellSection.tsx": {
+      "hash": "f44f6046b25e8d919dd711e98e8e339f70562e6686d956e021f52a3c931a0c3b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.734Z"
+    },
+    "src/components/decision-page/ContextRowSection.tsx": {
+      "hash": "5ccafe90d919cad3ef4e97bafd0bf2998ad6f6128ccd82599b882f28715e8943",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.747Z"
+    },
+    "src/components/decision-page/DialogHeaderSection.tsx": {
+      "hash": "5736ba13bfd2a0f1a551ea4f062366f6e888cc8c96a41d062452f3b630bec356",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.748Z"
+    },
+    "src/components/decision-page/PaginationSection.tsx": {
+      "hash": "218d2996caedc64ffdded939a6bef7a71e1ff69826a23ba4d1ba11f7756e2f59",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.748Z"
+    },
+    "src/components/decision-page/PartSection.tsx": {
+      "hash": "7c9c85e874da7500a8c2cb5eea63edff1572dd58cbffc690e86836a09ca8086b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.749Z"
+    },
+    "src/components/discount-approvals-page/AppHeaderSection.tsx": {
+      "hash": "4ec7876de378389c83c213924abb5d86c8c95a1c51cb3dcfbce7fd41e7acb74b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.749Z"
+    },
+    "src/components/discount-approvals-page/AppShellSection.tsx": {
+      "hash": "52f994b94c5554109c924512adc85552b878a5c976b8ea34c96f5fc37a8755ed",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.749Z"
+    },
+    "src/components/discount-approvals-page/ContextRowSection.tsx": {
+      "hash": "c080ba7ff9dea27136132e6e9569000df76f91719d123b007feb2b55081f3c23",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.749Z"
+    },
+    "src/components/discount-approvals-page/PaginationSection.tsx": {
+      "hash": "e5a5c8e3bc0c89b502847c034bf3ad8702329e232b7b96fffcf01938bfd00c21",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.750Z"
+    },
+    "src/components/discount-approvals-page/PartSection.tsx": {
+      "hash": "d7eed85b833971405b7648e470a555da9a40f53461d2d8aaf6c7c10a16930ee2",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.750Z"
+    },
+    "src/components/discount-approvals-page/ToolbarSection.tsx": {
+      "hash": "4a0e455bfc3f7bd07a8f91cb47c555c3e23f907e99bfbddd4097575d380f166b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.750Z"
+    },
+    "src/components/extracted-lines-page/AppHeaderSection.tsx": {
+      "hash": "93172cbe5a3d8a424113354dec5c5b3f99c42cb9cdf16bb928a8ae6d44ba4714",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.756Z"
+    },
+    "src/components/extracted-lines-page/AppShellSection.tsx": {
+      "hash": "d900add91d92df9b64ae4b11b994ca880f6d8db4c4ac5e4d43bd609d9f6d8e94",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.756Z"
+    },
+    "src/components/extracted-lines-page/BreadcrumbSection.tsx": {
+      "hash": "86dc2e80cbd13dea9a49bf704494bac6021fea734d9991de50a218a00a6676ec",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.757Z"
+    },
+    "src/components/extracted-lines-page/CustomerAndSummarySection.tsx": {
+      "hash": "77c0791fa087de63392aa0cac71df1c751bca1ce6e63485da1410e36a4fb88dd",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.757Z"
+    },
+    "src/components/extracted-lines-page/PaginationSection.tsx": {
+      "hash": "34011ec4a7666b1709097e6f270c3565ccca4ff1df7c61ec462fdce304c6d3fb",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.758Z"
+    },
+    "src/components/extracted-lines-page/PartSection.tsx": {
+      "hash": "0d2b297bfd1f6a87c1130005b9839d81ce5e9f4dbfa6f10256b68c5e07e9225c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.758Z"
+    },
+    "src/components/extracted-lines-page/ToolbarSection.tsx": {
+      "hash": "bd759a5f46d6ce69501d5c49547de3cb7b2b95efcea5160bfb5c6ab4707ab15b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.763Z"
+    },
+    "src/components/HoverAcknowledgeAog.module.css": {
+      "hash": "b65b0cb4805f65b95deee3ad9ba3b139ebce87b30e0248c44c8771cda46fc2a7",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.767Z"
+    },
+    "src/components/HoverActionBar.module.css": {
+      "hash": "9118ba21f5bab0bcd10ebb9502569464421ea33be7fba0c2c4a0cdf3b1dfc321",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.767Z"
+    },
+    "src/components/HoverColumn.module.css": {
+      "hash": "787dfbb2a2976f70089b52e901d9a34dcf3e2a07fb099ae2a762b727d515231b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.768Z"
+    },
+    "src/components/HoverNoMatchChip.module.css": {
+      "hash": "8c409b212b44d3781e43079a2fefbd45c2784eb1b2be93d2aff594dd7a36c509",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.768Z"
+    },
+    "src/components/HoverOpen.module.css": {
+      "hash": "7face4691b7a6e090352f12a018adff42de2b869465601360f52b282f5eecd40",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.768Z"
+    },
+    "src/components/HoverRow.module.css": {
+      "hash": "f642a87d1cefd79bee441e82ee97ec2bf317dbcefbd470460f9bdac9778a055f",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.769Z"
+    },
+    "src/components/HoverSegmentFollowUp.module.css": {
+      "hash": "f7f7013c6ab422ba425757998754603829addc94d259331d6c6d8b0596088008",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.769Z"
+    },
+    "src/components/HoverSegmentNeedsReview.module.css": {
+      "hash": "967f8c9d94691a2d184944c7610e062da1cf19d938a5eba6d9482985f2783384",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.769Z"
+    },
+    "src/components/HoverSegmentNonRfq.module.css": {
+      "hash": "2c44c9bad20335aae288501958fde2465f3caf246d3b209a9212a512616080ff",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.769Z"
+    },
+    "src/components/IconChevronDown.module.css": {
+      "hash": "4e15efa4117b63302b2f7a27831c1f2bab30e8fec1d128482cd715408741f561",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.770Z"
+    },
+    "src/components/IconChevronRight.module.css": {
+      "hash": "309ac5742b86620cd7b55fe917a1b3f50fe4999cde62cb6cb7757ed377e45ae9",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.770Z"
+    },
+    "src/components/IconClock.module.css": {
+      "hash": "f4b9a10920ad65d4aad5c2ab4e42fa869732557f941c9fa396e5c50753d0e383",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.770Z"
+    },
+    "src/components/IconFile.module.css": {
+      "hash": "0e75092ae3a7a419b80ba2de42e4fb03ceeb29a6c563e1b32fd4c12c73fef595",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.770Z"
+    },
+    "src/components/IconInfo.module.css": {
+      "hash": "c91dacd6a1d6329e3ab0e96d4f5ea70565157df64891ae394fdc79d76d7b25b3",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.771Z"
+    },
+    "src/components/IconList.module.css": {
+      "hash": "f9cae2aa3b6608557af50cd189a33d38b9effc8bca8d106cad4aca7640c74c6b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.771Z"
+    },
+    "src/components/IconMail.module.css": {
+      "hash": "ed0b9e7282bcb4c2299a17eba62da8b16bf47a4b215de0423d82ba2f4587c9a8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.771Z"
+    },
+    "src/components/IconRefresh.module.css": {
+      "hash": "69521c76f1623c5713cf2aaf8599dfa01a4da63c871abc7140a18a24b21a518d",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.771Z"
+    },
+    "src/components/IconTag.module.css": {
+      "hash": "e61094eb6fab7e05cd52ac38bef9dab2482b9acf657c4cc1658948a21753b7bf",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.772Z"
+    },
+    "src/components/layout/LayoutNormalizer.module.css": {
+      "hash": "af995e7a2b33d537ad5e046d7df316d3ad74604452e78b2b4debd58b3dd04db8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.772Z"
+    },
+    "src/components/part-resolution-page/ActionBarSection.tsx": {
+      "hash": "dd99498f1f275587330df5f8c0b44fd4818402f07004155c4f6c3d5d0949b058",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.772Z"
+    },
+    "src/components/part-resolution-page/AppHeaderSection.tsx": {
+      "hash": "d47c690904cf01b8a7107bfbe8cdf566ffc403239e43599847e26d19c48a6faf",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.773Z"
+    },
+    "src/components/part-resolution-page/AppShellSection.tsx": {
+      "hash": "ef0a62d2176d9758f4a4a0b83a2402e46231589898c2538cd62565adc445d930",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.774Z"
+    },
+    "src/components/part-resolution-page/BreadcrumbSection.tsx": {
+      "hash": "312d6aeae0dfd275e1e911366f20d10450ec9c68b90fda349189b97edb1d2377",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.774Z"
+    },
+    "src/components/part-resolution-page/MatchSummarySection.tsx": {
+      "hash": "79f6d44bb29d37b26ae2442e32018fbb527cab5d0935b0f5fdb395496d87a761",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.775Z"
+    },
+    "src/components/part-resolution-page/PaginationSection.tsx": {
+      "hash": "9e065b9bdfc56468b55d0fa62a282262f96b0f9c463a2d867d6b97d83cf73664",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.775Z"
+    },
+    "src/components/part-resolution-page/PartSection.tsx": {
+      "hash": "e7b3528b7ef710cfec4b840bb4e57e3a31d22ab3e28218682986ee005f4770e5",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.775Z"
+    },
+    "src/components/part-resolution-page/TableToolbarSection.tsx": {
+      "hash": "17826455bb4c3d2ab7cadbe5dc1caabdb731bfe570c09dbc5bfff6c78031cca3",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.776Z"
+    },
+    "src/components/PillEarlier.module.css": {
+      "hash": "e535eab883908ac0fd706060e22f48937a175cbd25520aeea4f453ca63db3084",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.776Z"
+    },
+    "src/components/rfq-detail-page/AcAc10SourceSection.tsx": {
+      "hash": "1f4b77110a732e4c535a98a1732ed9d08c44c71b29060c26c1abc8d78db28804",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.776Z"
+    },
+    "src/components/rfq-detail-page/AogTimerBannerSection.tsx": {
+      "hash": "060b97c9fc7792787fca2d9e06c90ea5c016cf04c07c6e5c9c825bf8ad4a42f4",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.777Z"
+    },
+    "src/components/rfq-detail-page/AppHeaderSection.tsx": {
+      "hash": "72b52ad3102e4b012f765e916ab0183891eb43338c78aceeef02b6072064a41c",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.777Z"
+    },
+    "src/components/rfq-detail-page/AppShellSection.tsx": {
+      "hash": "606dbe9b425610495f46fa83a8fb936014da287c6573a2e567ae4b162121e9c5",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.777Z"
+    },
+    "src/components/rfq-detail-page/BreadcrumbRowSection.tsx": {
+      "hash": "b6948c4d2e64c5f113137652a6e4ba7571a5f9c523f8e191f75b6e0e6df632e9",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.778Z"
+    },
+    "src/components/rfq-detail-page/EmailBodyCardSection.tsx": {
+      "hash": "3ed31c32cf10d5d04ed9a8eeef9d2a735ed38c93e6cf6f38ff58fce23871fc0a",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.778Z"
+    },
+    "src/hooks/useAnalystQueuePageState.tsx": {
+      "hash": "63cc04d95154ffc5aa888a4256994ebc788556571e430bd4bbe9ea4f01cfb758",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.779Z"
+    },
+    "src/hooks/useAvailabilityPricingPageState.tsx": {
+      "hash": "2af7d795bbe8941ca6516bcb06c7262d3909ca84edf0aeb1f50bce7a4a78ce46",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.780Z"
+    },
+    "src/hooks/useDecisionPageState.tsx": {
+      "hash": "aea02f9844a2828dfeea30e629448b132371613214856ace12cc59ce3197c1fe",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.780Z"
+    },
+    "src/hooks/useDiscountApprovalsPageState.tsx": {
+      "hash": "3e43e9f89a06f11beaa1330be99ecd6f0ae0cbc696bf5bc3a3be8cea16d97642",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.781Z"
+    },
+    "src/hooks/useExtractedLinesPageState.tsx": {
+      "hash": "a801f8cebd775cf2b8e14c3cdce59c3fd5b763cedf0fb4c48c2d6d8d751981ae",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.781Z"
+    },
+    "src/hooks/usePartResolutionPageState.tsx": {
+      "hash": "585966eb848db00ee13012c79445e3dd5465e75d9f18b280740f992b049bf9b8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.782Z"
+    },
+    "src/hooks/useRfqDetailPageState.tsx": {
+      "hash": "2fa940f3e7a14f9674b701504d538b3914fc1aeb7ec9724a3ad53b10851dd899",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.782Z"
+    },
+    "src/lib/designImage.ts": {
+      "hash": "a140cb3edafb6116e11ca53ec3a774a1a9b29f04543110951a4f81f994b07288",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.782Z"
+    },
+    "src/lib/notice.ts": {
+      "hash": "8ad5176fc64b1bcb7f83f9390ebb4bc8424b0e4d10c6590e0f534f4822d0b08d",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.782Z"
+    },
+    "src/lib/tableData.ts": {
+      "hash": "44625e4e71879aedf89f4c04ffe99b56835fa7ae844876dcb29ed6bd644f81e6",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.783Z"
+    },
+    "src/pages/AlternatesPanelPage.module.css": {
+      "hash": "0b7298835be90663f2c88e44bd346eeb7e8e42826c51b2cdcacacfa3f5af1765",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.783Z"
+    },
+    "src/pages/AnalystQueuePage.module.css": {
+      "hash": "fa3d160035a48b98a288a338ead3c1891ab40008aaa70c4f865b225f01b521aa",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.783Z"
+    },
+    "src/pages/AvailabilityPricingPage.module.css": {
+      "hash": "e6412729f44a3702134ddb280a89e3337a0942d980e23fb10dd38358e1b52b77",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.783Z"
+    },
+    "src/pages/DecisionPage.module.css": {
+      "hash": "b50a72f03dc3debf0a5365d7cf46e1305a3106b5a59d07701da1280d93ad6be8",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.783Z"
+    },
+    "src/pages/DiscountApprovalsPage.module.css": {
+      "hash": "affc77b5468c7ef8f4c23ba2e14ef6dcdf825a97f888700fc10aa49bc84ba95e",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.784Z"
+    },
+    "src/pages/EditLinePage.module.css": {
+      "hash": "6c3541f788bf8f62e40793e30f40f16ba1dc769d48b92ee02d21649c8953fd1b",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.784Z"
+    },
+    "src/pages/ExtractedLinesPage.module.css": {
+      "hash": "d4eef8f9cafed2c518bc5ede469021b28f3773ad0beaf0db509be82d295a7059",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.784Z"
+    },
+    "src/pages/PartResolutionPage.module.css": {
+      "hash": "a065bd92fa56f111daae467d955be8b3725cd0f43d57ef58877790465c4c9777",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.784Z"
+    },
+    "src/pages/RfqDetailPage.module.css": {
+      "hash": "aaa82b8fe8fa99323047bd82f30370e5d7ac8ca2ad9b22b039b1c83ebe3c74c1",
+      "story": "key:#206",
+      "recordedAt": "2026-12-10T17:03:31.784Z"
+    }
+  }
+}

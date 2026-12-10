@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-10T16:34:12.362Z",
+  "screens": [
+    {
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "findings": [],
+      "alignmentFindings": [
+        {
+          "parentNodeId": "I128:3;174:24485",
+          "parentName": "Logo",
+          "iconNodeId": "I128:3;174:24486",
+          "textNodeId": "I128:3;174:24492",
+          "parentDisplay": "block",
+          "parentAlignItems": "normal",
+          "parentFlexDirection": "row",
+          "hasFlexAlignment": false,
+          "visualCenterOffsetPx": 0,
+          "severity": "moderate",
+          "confidence": "medium",
+          "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+        },
+        {
+          "parentNodeId": "128:92",
+          "parentName": "Row",
+          "iconNodeId": "128:94",
+          "textNodeId": "128:93",
+          "parentDisplay": "flex",
+          "parentAlignItems": "flex-end",
+          "parentFlexDirection": "row",
+          "hasFlexAlignment": true,
+          "visualCenterOffsetPx": 4,
+          "severity": "moderate",
+          "confidence": "medium",
+          "evidence": "parent \"Row\" has a real flex/align mechanism and the real measured icon-center-to-label-visual-center offset is 4.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+        }
+      ]
+    },
+    {
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "findings": [],
+      "alignmentFindings": [
+        {
+          "parentNodeId": "I135:503;174:24485",
+          "parentName": "Logo",
+          "iconNodeId": "I135:503;174:24486",
+          "textNodeId": "I135:503;174:24492",
+          "parentDisplay": "block",
+          "parentAlignItems": "normal",
+          "parentFlexDirection": "row",
+          "hasFlexAlignment": false,
+          "visualCenterOffsetPx": 0,
+          "severity": "moderate",
+          "confidence": "medium",
+          "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+        }
+      ]
+    },
+    {
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "findings": [],
+      "alignmentFindings": [
+        {
+          "parentNodeId": "I139:703;174:24485",
+          "parentName": "Logo",
+          "iconNodeId": "I139:703;174:24486",
+          "textNodeId": "I139:703;174:24492",
+          "parentDisplay": "block",
+          "parentAlignItems": "normal",
+          "parentFlexDirection": "row",
+          "hasFlexAlignment": false,
+          "visualCenterOffsetPx": 0,
+          "severity": "moderate",
+          "confidence": "medium",
+          "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+        }
+      ]
+    },
+    {
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "findings": [],
+      "alignmentFindings": [
+        {
+          "parentNodeId": "I180:143;174:24485",
+          "parentName": "Logo",
+          "iconNodeId": "I180:143;174:24486",
+          "textNodeId": "I180:143;174:24492",
+          "parentDisplay": "block",
+          "parentAlignItems": "normal",
+          "parentFlexDirection": "row",
+          "hasFlexAlignment": false,
+          "visualCenterOffsetPx": 0,
+          "severity": "moderate",
+          "confidence": "medium",
+          "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+        }
+      ]
+    }
+  ],
+  "skipped": false,
+  "skipReason": null
+}

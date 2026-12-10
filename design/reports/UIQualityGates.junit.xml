@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="22" failures="0" skipped="0" time="NaN">
+  <testsuite name="UIQualityGates" tests="22" failures="0" skipped="0">
+    <testcase name="V-IRV" classname="UIQualityGates.V-IRV">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-CONTROLS" classname="UIQualityGates.V-CONTROLS">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-TABS" classname="UIQualityGates.V-TABS">
+    </testcase>
+    <testcase name="V-RADIO" classname="UIQualityGates.V-RADIO">
+    </testcase>
+    <testcase name="V-LABEL" classname="UIQualityGates.V-LABEL">
+    </testcase>
+    <testcase name="V-RESPONSIVE" classname="UIQualityGates.V-RESPONSIVE">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-COMPONENT" classname="UIQualityGates.V-COMPONENT">
+      <system-out>WARNING: PASS_WITH_WARNINGS</system-out>
+    </testcase>
+    <testcase name="V-TABLE" classname="UIQualityGates.V-TABLE">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-SCROLL" classname="UIQualityGates.V-SCROLL">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-ROUTES" classname="UIQualityGates.V-ROUTES">
+    </testcase>
+    <testcase name="V-TYPOGRAPHY" classname="UIQualityGates.V-TYPOGRAPHY">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-TABLET" classname="UIQualityGates.V-TABLET">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-TABLECELL" classname="UIQualityGates.V-TABLECELL">
+      <system-out>WARNING: PASS_WITH_WARNINGS</system-out>
+    </testcase>
+    <testcase name="V-VISIBILITY" classname="UIQualityGates.V-VISIBILITY">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-STYLEDRIFT" classname="UIQualityGates.V-STYLEDRIFT">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-HEADERFOOTER" classname="UIQualityGates.V-HEADERFOOTER">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-B9" classname="UIQualityGates.V-B9">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+    <testcase name="V-STATEFIDELITY" classname="UIQualityGates.V-STATEFIDELITY">
+    </testcase>
+    <testcase name="V-SHELLUNIQ" classname="UIQualityGates.V-SHELLUNIQ">
+      <system-out>WARNING: PASS_WITH_WARNINGS</system-out>
+    </testcase>
+    <testcase name="V-SCALEVALID" classname="UIQualityGates.V-SCALEVALID">
+    </testcase>
+    <testcase name="V-STRUCTCOMPLETE" classname="UIQualityGates.V-STRUCTCOMPLETE">
+    </testcase>
+    <testcase name="V-WHITESPACE" classname="UIQualityGates.V-WHITESPACE">
+      <system-out>WARNING: NOT_RUN (inconclusive: validator-not-executed)</system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

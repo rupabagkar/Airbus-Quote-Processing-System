@@ -1,0 +1,938 @@
+{
+  "nodes": {
+    "component:Pill-Earlier": {
+      "type": "component",
+      "name": "Pill-Earlier"
+    },
+    "component:Icon-File": {
+      "type": "component",
+      "name": "Icon-File"
+    },
+    "component:Icon-List": {
+      "type": "component",
+      "name": "Icon-List"
+    },
+    "component:Icon-Clock": {
+      "type": "component",
+      "name": "Icon-Clock"
+    },
+    "component:Icon-Chevron-Down": {
+      "type": "component",
+      "name": "Icon-Chevron-Down"
+    },
+    "component:Icon-Search": {
+      "type": "component",
+      "name": "Icon-Search"
+    },
+    "component:Hover-Segment-Non-Rfq": {
+      "type": "component",
+      "name": "Hover-Segment-Non-Rfq"
+    },
+    "component:Hover-Segment-Follow-Up": {
+      "type": "component",
+      "name": "Hover-Segment-Follow-Up"
+    },
+    "component:App-Shell-Satair-Quote-Desk-Sidebar-Header": {
+      "type": "component",
+      "name": "App-Shell-Satair-Quote-Desk-Sidebar-Header"
+    },
+    "component:App-Shell-Satair-Quote-Desk-Sidebar": {
+      "type": "component",
+      "name": "App-Shell-Satair-Quote-Desk-Sidebar"
+    },
+    "component:01Analyst-Queue": {
+      "type": "component",
+      "name": "01Analyst-Queue"
+    },
+    "component:Hover-Open": {
+      "type": "component",
+      "name": "Hover-Open"
+    },
+    "component:Icon-Tag": {
+      "type": "component",
+      "name": "Icon-Tag"
+    },
+    "component:Icon-Mail": {
+      "type": "component",
+      "name": "Icon-Mail"
+    },
+    "component:Hover-Acknowledge-Aog": {
+      "type": "component",
+      "name": "Hover-Acknowledge-Aog"
+    },
+    "component:Icon-Refresh": {
+      "type": "component",
+      "name": "Icon-Refresh"
+    },
+    "component:Icon-Chevron-Right": {
+      "type": "component",
+      "name": "Icon-Chevron-Right"
+    },
+    "component:02Rfq-Detail": {
+      "type": "component",
+      "name": "02Rfq-Detail"
+    },
+    "component:Icon-Info": {
+      "type": "component",
+      "name": "Icon-Info"
+    },
+    "component:Hover-Segment-Needs-Review": {
+      "type": "component",
+      "name": "Hover-Segment-Needs-Review"
+    },
+    "component:03Extracted-Lines": {
+      "type": "component",
+      "name": "03Extracted-Lines"
+    },
+    "component:03Edit-Line": {
+      "type": "component",
+      "name": "03Edit-Line"
+    },
+    "component:Hover-Column": {
+      "type": "component",
+      "name": "Hover-Column"
+    },
+    "component:Hover-No-Match-Chip": {
+      "type": "component",
+      "name": "Hover-No-Match-Chip"
+    },
+    "component:Hover-Row": {
+      "type": "component",
+      "name": "Hover-Row"
+    },
+    "component:04Part-Resolution": {
+      "type": "component",
+      "name": "04Part-Resolution"
+    },
+    "component:Hover-Action-Bar": {
+      "type": "component",
+      "name": "Hover-Action-Bar"
+    },
+    "component:05Availability-Pricing": {
+      "type": "component",
+      "name": "05Availability-Pricing"
+    },
+    "component:06Discount-Approvals": {
+      "type": "component",
+      "name": "06Discount-Approvals"
+    },
+    "component:06Decision": {
+      "type": "component",
+      "name": "06Decision"
+    },
+    "screen:01 · Analyst Queue": {
+      "type": "screen",
+      "name": "01 · Analyst Queue",
+      "route": "/analyst-queue"
+    },
+    "screen:02 · RFQ Detail": {
+      "type": "screen",
+      "name": "02 · RFQ Detail",
+      "route": "/rfq-detail"
+    },
+    "screen:03 · Extracted Lines": {
+      "type": "screen",
+      "name": "03 · Extracted Lines",
+      "route": "/extracted-lines"
+    },
+    "screen:03 · Edit Line": {
+      "type": "screen",
+      "name": "03 · Edit Line",
+      "route": "/edit-line"
+    },
+    "screen:04 · Part Resolution": {
+      "type": "screen",
+      "name": "04 · Part Resolution",
+      "route": "/part-resolution"
+    },
+    "screen:04 · Alternates Panel": {
+      "type": "screen",
+      "name": "04 · Alternates Panel",
+      "route": "/alternates-panel"
+    },
+    "screen:05 · Availability & Pricing": {
+      "type": "screen",
+      "name": "05 · Availability & Pricing",
+      "route": "/availability-pricing"
+    },
+    "screen:06 · Discount Approvals": {
+      "type": "screen",
+      "name": "06 · Discount Approvals",
+      "route": "/discount-approvals"
+    },
+    "screen:06 · Decision": {
+      "type": "screen",
+      "name": "06 · Decision",
+      "route": "/decision"
+    },
+    "api:/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+      "method": "GET"
+    },
+    "api:/api/v1/discount-approvals": {
+      "type": "api",
+      "endpoint": "/api/v1/discount-approvals",
+      "method": "GET"
+    },
+    "api:/api/v1/discount-approvals/{approvalId}/decision": {
+      "type": "api",
+      "endpoint": "/api/v1/discount-approvals/{approvalId}/decision",
+      "method": "POST"
+    },
+    "api:/api/v1/rfqs/{rfqId}/part-resolution": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/part-resolution",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/{rfqId}/aog-acknowledgement": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "method": "POST"
+    },
+    "api:/api/v1/rfqs": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs",
+      "method": "POST"
+    },
+    "api:/api/v1/rfqs/{rfqId}/lines": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/lines",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/{rfqId}/lines/{lineId}": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "method": "PUT"
+    },
+    "api:/api/v1/rfqs/{rfqId}/availability-pricing": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/availability-pricing",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/{rfqId}/release": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/release",
+      "method": "POST"
+    },
+    "api:/api/v1/users/me/permissions": {
+      "type": "api",
+      "endpoint": "/api/v1/users/me/permissions",
+      "method": "GET"
+    },
+    "api:/api/v1/discount-approvals/summary": {
+      "type": "api",
+      "endpoint": "/api/v1/discount-approvals/summary",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/{rfqId}/part-resolution/summary": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/{rfqId}/aog-timer": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}/aog-timer",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/summary": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/summary",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/aog-pending": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/aog-pending",
+      "method": "GET"
+    },
+    "api:/api/v1/rfqs/{rfqId}": {
+      "type": "api",
+      "endpoint": "/api/v1/rfqs/{rfqId}",
+      "method": "GET"
+    }
+  },
+  "edges": [
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:IconFile",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:IconList",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:IconClock",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:IconSearch",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:HoverSegmentNonRfq",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:HoverSegmentFollowUp",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:01 · Analyst Queue",
+      "to": "component:AppShellSatairQuoteDeskSidebar",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:HoverOpen",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconFile",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconTag",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconClock",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconMail",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:HoverAcknowledgeAog",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconRefresh",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconList",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:02 · RFQ Detail",
+      "to": "component:AppShellSatairQuoteDeskSidebar",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:IconInfo",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:HoverSegmentNeedsReview",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:IconMail",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Extracted Lines",
+      "to": "component:AppShellSatairQuoteDeskSidebar",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Edit Line",
+      "to": "component:IconInfo",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Edit Line",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Edit Line",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Edit Line",
+      "to": "component:IconMail",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Edit Line",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:03 · Edit Line",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:HoverColumn",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:HoverNoMatchChip",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:IconSearch",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:HoverSegmentNonRfq",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:HoverSegmentFollowUp",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:HoverRow",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:IconMail",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:04 · Part Resolution",
+      "to": "component:AppShellSatairQuoteDeskSidebar",
+      "type": "uses"
+    },
+    {
+      "from": "screen:05 · Availability & Pricing",
+      "to": "component:HoverActionBar",
+      "type": "uses"
+    },
+    {
+      "from": "screen:05 · Availability & Pricing",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:05 · Availability & Pricing",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:05 · Availability & Pricing",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:05 · Availability & Pricing",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:05 · Availability & Pricing",
+      "to": "component:AppShellSatairQuoteDeskSidebar",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Discount Approvals",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Discount Approvals",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Discount Approvals",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Discount Approvals",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Decision",
+      "to": "component:PillEarlier",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Decision",
+      "to": "component:IconChevronDown",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Decision",
+      "to": "component:IconChevronRight",
+      "type": "uses"
+    },
+    {
+      "from": "screen:06 · Decision",
+      "to": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "type": "uses"
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconFile",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconList",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconClock",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconSearch",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverSegmentNonRfq",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverSegmentFollowUp",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebar",
+      "to": "screen:01 · Analyst Queue",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverOpen",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconFile",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconTag",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconClock",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconMail",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverAcknowledgeAog",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconRefresh",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconList",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebar",
+      "to": "screen:02 · RFQ Detail",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconInfo",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverSegmentNeedsReview",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconMail",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebar",
+      "to": "screen:03 · Extracted Lines",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconInfo",
+      "to": "screen:03 · Edit Line",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:03 · Edit Line",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:03 · Edit Line",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconMail",
+      "to": "screen:03 · Edit Line",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:03 · Edit Line",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:03 · Edit Line",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverColumn",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverNoMatchChip",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconSearch",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverSegmentNonRfq",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverSegmentFollowUp",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverRow",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconMail",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebar",
+      "to": "screen:04 · Part Resolution",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:HoverActionBar",
+      "to": "screen:05 · Availability & Pricing",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:05 · Availability & Pricing",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:05 · Availability & Pricing",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:05 · Availability & Pricing",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:05 · Availability & Pricing",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebar",
+      "to": "screen:05 · Availability & Pricing",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:06 · Discount Approvals",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:06 · Discount Approvals",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:06 · Discount Approvals",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:06 · Discount Approvals",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:PillEarlier",
+      "to": "screen:06 · Decision",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronDown",
+      "to": "screen:06 · Decision",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:IconChevronRight",
+      "to": "screen:06 · Decision",
+      "type": "dependedby",
+      "optional": true
+    },
+    {
+      "from": "component:AppShellSatairQuoteDeskSidebarHeader",
+      "to": "screen:06 · Decision",
+      "type": "dependedby",
+      "optional": true
+    }
+  ]
+}

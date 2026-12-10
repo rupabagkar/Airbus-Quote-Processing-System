@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="7" failures="0" skipped="0" time="49.15">
+  <testsuite name="SecurityAuditor" tests="7" failures="0" skipped="0">
+    <testcase name="config-present" classname="SecurityAuditor.config-present">
+    </testcase>
+    <testcase name="patches-present" classname="SecurityAuditor.patches-present">
+    </testcase>
+    <testcase name="security-audit-complete" classname="SecurityAuditor.security-audit-complete">
+    </testcase>
+    <testcase name="dependency-audit" classname="SecurityAuditor.dependency-audit">
+    </testcase>
+    <testcase name="no-blocking-security-findings" classname="SecurityAuditor.no-blocking-security-findings">
+    </testcase>
+    <testcase name="verify-context-warnings" classname="SecurityAuditor.verify-context-warnings">
+    </testcase>
+    <testcase name="verify-context-validations" classname="SecurityAuditor.verify-context-validations">
+    </testcase>
+  </testsuite>
+</testsuites>

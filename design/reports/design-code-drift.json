@@ -1,0 +1,2477 @@
+{
+  "summary": {
+    "status": "completed",
+    "analyzedAt": "2026-12-10T16:35:59.778Z",
+    "irComponents": 39,
+    "sourceFiles": 98,
+    "totalDrifts": 352,
+    "unimplemented": 7,
+    "undocumented": 345
+  },
+  "drifts": [
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "01 · Analyst Queue",
+      "irPath": "01 · Analyst Queue",
+      "message": "Component \"01 · Analyst Queue\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "02 · RFQ Detail",
+      "irPath": "02 · RFQ Detail",
+      "message": "Component \"02 · RFQ Detail\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "03 · Edit Line",
+      "irPath": "03 · Edit Line",
+      "message": "Component \"03 · Edit Line\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "04 · Part Resolution",
+      "irPath": "04 · Part Resolution",
+      "message": "Component \"04 · Part Resolution\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "04 · Alternates Panel",
+      "irPath": "04 · Alternates Panel",
+      "message": "Component \"04 · Alternates Panel\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "05 · Availability & Pricing",
+      "irPath": "05 · Availability & Pricing",
+      "message": "Component \"05 · Availability & Pricing\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "unimplemented",
+      "severity": "warning",
+      "component": "06 · Decision",
+      "irPath": "06 · Decision",
+      "message": "Component \"06 · Decision\" exists in Design IR but has no matching source file"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "buildFilterParams",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\filtering.ts",
+      "message": "Component \"buildFilterParams\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "buildSearchParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\filtering.ts",
+      "message": "Component \"buildSearchParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "buildSortParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\filtering.ts",
+      "message": "Component \"buildSortParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "createPaginationParams",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\pagination.ts",
+      "message": "Component \"createPaginationParams\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "calculateTotalPages",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\pagination.ts",
+      "message": "Component \"calculateTotalPages\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "getPageNumbers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\pagination.ts",
+      "message": "Component \"getPageNumbers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "hasNextPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\pagination.ts",
+      "message": "Component \"hasNextPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "hasPreviousPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\api\\utils\\pagination.ts",
+      "message": "Component \"hasPreviousPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "Button",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\Button\\Button.tsx",
+      "message": "Component \"Button\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ErrorBoundary",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\ErrorBoundary.tsx",
+      "message": "Component \"ErrorBoundary\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "FileUpload",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\FileUpload.tsx",
+      "message": "Component \"FileUpload\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "detectIconType",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\IconFallbacks.tsx",
+      "message": "Component \"detectIconType\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "safeInjectSVG",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\IconFallbacks.tsx",
+      "message": "Component \"safeInjectSVG\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "IconFallbacks",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\IconFallbacks.tsx",
+      "message": "Component \"IconFallbacks\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "SEO",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\SEO.tsx",
+      "message": "Component \"SEO\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "CardSkeleton",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\skeletons\\CardSkeleton.tsx",
+      "message": "Component \"CardSkeleton\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "FormSkeleton",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\skeletons\\FormSkeleton.tsx",
+      "message": "Component \"FormSkeleton\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ListSkeleton",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\skeletons\\ListSkeleton.tsx",
+      "message": "Component \"ListSkeleton\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "PageSkeleton",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\skeletons\\PageSkeleton.tsx",
+      "message": "Component \"PageSkeleton\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "TableSkeleton",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\skeletons\\TableSkeleton.tsx",
+      "message": "Component \"TableSkeleton\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "Spinner",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\Spinner.tsx",
+      "message": "Component \"Spinner\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "useTheme",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\ThemeProvider.tsx",
+      "message": "Component \"useTheme\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ThemeToggle",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\components\\ThemeToggle.tsx",
+      "message": "Component \"ThemeToggle\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "useToast",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\contexts\\ToastContext.tsx",
+      "message": "Component \"useToast\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "isRegistered",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\generated\\componentRegistry.ts",
+      "message": "Component \"isRegistered\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "getImportPath",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\generated\\componentRegistry.ts",
+      "message": "Component \"getImportPath\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "useFocusTrap",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\hooks\\useFocusTrap.ts",
+      "message": "Component \"useFocusTrap\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "getFocusable",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\hooks\\useFocusTrap.ts",
+      "message": "Component \"getFocusable\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\hooks\\useFocusTrap.ts",
+      "message": "Component \"handleKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "useSocket",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\hooks\\useSocket.ts",
+      "message": "Component \"useSocket\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "closeDialog",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"closeDialog\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "markDialogSaved",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"markDialogSaved\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "useDialogBackground",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"useDialogBackground\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "DialogOverlay",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"DialogOverlay\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "onSaved",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"onSaved\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "onKey",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"onKey\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "onClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\dialogOverlay.tsx",
+      "message": "Component \"onClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "closeOutcome",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\outcome.ts",
+      "message": "Component \"closeOutcome\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "showOutcome",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\outcome.ts",
+      "message": "Component \"showOutcome\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fill",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\outcome.ts",
+      "message": "Component \"fill\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "errorText",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\outcome.ts",
+      "message": "Component \"errorText\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "reportWebVitals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\lib\\web-vitals.ts",
+      "message": "Component \"reportWebVitals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "AlternatesPanelPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"AlternatesPanelPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc7Ac8Ac9Ac10ResolvedRowsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"acAc7Ac8Ac9Ac10ResolvedRowsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc7Ac8Ac9Ac10ResolvedRowsLook",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"acAc7Ac8Ac9Ac10ResolvedRowsLook\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCloseIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCloseIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCloseIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCloseIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconArrowRightIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleIconArrowRightIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconArrowRightIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleIconArrowRightIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCopyPartNoIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCopyPartNoIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCopyPartNoIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCopyPartNoIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCopyPartNoIconAction2",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCopyPartNoIconAction2\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCopyPartNoIconAction2KeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCopyPartNoIconAction2KeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCopyPartNoIconAction3",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCopyPartNoIconAction3\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCopyPartNoIconAction3KeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleCopyPartNoIconAction3KeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClose",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleClose\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAnalystQueue",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAnalystQueue\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRFQ202604817",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleRFQ202604817\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handlePartResolution",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handlePartResolution\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBackToExtractedLines",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleBackToExtractedLines\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleSummaryMatched",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleSummaryMatched\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleSummarySuperseded",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleSummarySuperseded\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleSummaryNoMatch",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleSummaryNoMatch\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsSearchChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsSearchChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsPageChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsPageChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileFlagIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleIconTileFlagIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileFlagIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleIconTileFlagIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvailabilityPricing",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"handleAvailabilityPricing\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AlternatesPanelPage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "AnalystQueuePage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"AnalystQueuePage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "routineGroupUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"routineGroupUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "routineGroupLook",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"routineGroupLook\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "routineGroupEmptyMessage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"routineGroupEmptyMessage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleKPIOpenRfqs",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleKPIOpenRfqs\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleKPIFollowUps",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleKPIFollowUps\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonClearFilters",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleButtonClearFilters\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupSearchChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupSearchChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupSearchEnter",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupSearchEnter\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupViewReset",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupViewReset\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRoutineGroupPageChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleRoutineGroupPageChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleChannelChip",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleChannelChip\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc10CustomerportalChip",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleAcAc10CustomerportalChip\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleOpenRfq",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"handleOpenRfq\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "envelope",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"envelope\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shows",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"shows\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "linesOf",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"linesOf\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fits",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"fits\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AnalystQueuePage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "APIDocsPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\api-docs.tsx",
+      "message": "Component \"APIDocsPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "AvailabilityPricingPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"AvailabilityPricingPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleReleaseButtonAskConfirm",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleReleaseButtonAskConfirm\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleReleaseButtonConfirmCount",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleReleaseButtonConfirmCount\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "has",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"has\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc4Ac5Ac6Ac7Ac9Ac11TableRowsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"acAc4Ac5Ac6Ac7Ac9Ac11TableRowsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc4Ac5Ac6Ac7Ac9Ac11TableRowsLook",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"acAc4Ac5Ac6Ac7Ac9Ac11TableRowsLook\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc4Ac5Ac6Ac7Ac9Ac11TableRowsEmptyMessage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"acAc4Ac5Ac6Ac7Ac9Ac11TableRowsEmptyMessage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBack",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleBack\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBreadcrumb",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleBreadcrumb\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBreadcrumbKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleBreadcrumbKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleViewDiscountStatus",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleViewDiscountStatus\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsPageChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleAcAc4Ac5Ac6Ac7Ac9Ac11TableRowsPageChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleHydraulicFilterElement",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleHydraulicFilterElement\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClick5LinesReady",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleClick5LinesReady\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClick1LineHeld",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleClick1LineHeld\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBack2",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"handleBack2\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shows",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"shows\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "linesOf",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"linesOf\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fits",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"fits\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\AvailabilityPricingPage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "DecisionPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"DecisionPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc2TableColumnsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"acAc2TableColumnsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "showStoryDate",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"showStoryDate\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCloseIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleCloseIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCloseIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleCloseIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleContractDiscount",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleContractDiscount\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconArrowRightIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleIconArrowRightIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconArrowRightIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleIconArrowRightIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRequestedDiscount",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleRequestedDiscount\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonCancel",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleButtonCancel\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBackToAvailabilityPricing",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleBackToAvailabilityPricing\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAnalystQueue",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAnalystQueue\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRFQ202604817",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleRFQ202604817\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvailabilityPricing",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAvailabilityPricing\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonRefresh",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleButtonRefresh\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonDismiss",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleButtonDismiss\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsPageChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsPageChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsRefresh",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsRefresh\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "envelope",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"envelope\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shows",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"shows\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "linesOf",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"linesOf\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fits",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"fits\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DecisionPage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "DiscountApprovalsPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"DiscountApprovalsPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc2TableColumnsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"acAc2TableColumnsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "showStoryDate",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"showStoryDate\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBackToAvailabilityPricing",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleBackToAvailabilityPricing\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBreadcrumb",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleBreadcrumb\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBreadcrumbKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleBreadcrumbKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonRefresh",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleButtonRefresh\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonDismiss",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleButtonDismiss\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsPageChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsPageChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc2TableColumnsRefresh",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"handleAcAc2TableColumnsRefresh\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "envelope",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"envelope\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shows",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"shows\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "linesOf",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"linesOf\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fits",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"fits\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\DiscountApprovalsPage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "EditLinePage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"EditLinePage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc3Ac4LineRowsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"acAc3Ac4LineRowsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc3Ac4LineRowsLook",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"acAc3Ac4LineRowsLook\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCloseIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleCloseIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleCloseIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleCloseIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonCancel",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleButtonCancel\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAnalystQueue",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleAnalystQueue\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRFQ202604817",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleRFQ202604817\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleExtractedLines",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleExtractedLines\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBackToRfqDetail",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleBackToRfqDetail\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handlePartResolution",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handlePartResolution\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileAlertIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleIconTileAlertIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileAlertIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleIconTileAlertIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc3Ac4LineRowsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleAcAc3Ac4LineRowsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc3Ac4LineRowsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleAcAc3Ac4LineRowsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc3Ac4LineRowsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleAcAc3Ac4LineRowsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonPrevious",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleButtonPrevious\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButton1",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleButton1\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButton2",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleButton2\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonNext",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"handleButtonNext\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "openEditLine",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"openEditLine\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"shown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "looksFor",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\EditLinePage.tsx",
+      "message": "Component \"looksFor\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ExtractedLinesPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"ExtractedLinesPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc3Ac4LineRowsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"acAc3Ac4LineRowsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc3Ac4LineRowsLook",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"acAc3Ac4LineRowsLook\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc3Ac4LineRowsEmptyMessage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"acAc3Ac4LineRowsEmptyMessage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAnalystQueue",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleAnalystQueue\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRFQ202604817",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleRFQ202604817\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleExtractedLines",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleExtractedLines\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBackToRfqDetail",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleBackToRfqDetail\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handlePartResolution",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handlePartResolution\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileAlertIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleIconTileAlertIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileAlertIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleIconTileAlertIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc3Ac4LineRowsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleAcAc3Ac4LineRowsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc3Ac4LineRowsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleAcAc3Ac4LineRowsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc3Ac4LineRowsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleAcAc3Ac4LineRowsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleEdit",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleEdit\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonPrevious",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleButtonPrevious\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButton1",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleButton1\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButton2",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleButton2\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonNext",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"handleButtonNext\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shows",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"shows\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "linesOf",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"linesOf\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fits",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"fits\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\ExtractedLinesPage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "PartResolutionPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"PartResolutionPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc7Ac8Ac9Ac10ResolvedRowsUrlParam",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"acAc7Ac8Ac9Ac10ResolvedRowsUrlParam\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc7Ac8Ac9Ac10ResolvedRowsLook",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"acAc7Ac8Ac9Ac10ResolvedRowsLook\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "acAc7Ac8Ac9Ac10ResolvedRowsEmptyMessage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"acAc7Ac8Ac9Ac10ResolvedRowsEmptyMessage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAnalystQueue",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAnalystQueue\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRFQ202604817",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleRFQ202604817\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handlePartResolution",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handlePartResolution\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleBackToExtractedLines",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleBackToExtractedLines\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleSummaryMatched",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleSummaryMatched\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleSummarySuperseded",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleSummarySuperseded\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleSummaryNoMatch",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleSummaryNoMatch\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsSort",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsSort\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsStoryFilterChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsStoryFilterChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsSearchChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsSearchChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc7Ac8Ac9Ac10ResolvedRowsPageChange",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAcAc7Ac8Ac9Ac10ResolvedRowsPageChange\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleOverlay04AlternatesPanel",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleOverlay04AlternatesPanel\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileFlagIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleIconTileFlagIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileFlagIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleIconTileFlagIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvailabilityPricing",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"handleAvailabilityPricing\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "shows",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"shows\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "linesOf",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"linesOf\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "fits",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"fits\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "put",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\PartResolutionPage.tsx",
+      "message": "Component \"put\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "RfqDetailPage",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"RfqDetailPage\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__handedRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"__handedRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "__recordValuePart",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"__recordValuePart\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavDiscountApprovals",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleNavDiscountApprovals\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavCustomers",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleNavCustomers\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavReports",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleNavReports\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleNavSettings",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleNavSettings\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleRow\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleActionBellIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleActionBellIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleActionBellIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAvatarMetteSRensen",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleAvatarMetteSRensen\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleExtractedLines",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleExtractedLines\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonMoreHorizontalIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleButtonMoreHorizontalIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonMoreHorizontalIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleButtonMoreHorizontalIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleRow2",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleRow2\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClick1014Received",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleClick1014Received\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClick35OfThe15MinuteWindowElapsed",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleClick35OfThe15MinuteWindowElapsed\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleClick1029Due",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleClick1029Due\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleButtonCopy",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleButtonCopy\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleEmailTextRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleEmailTextRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc8LinkedAttachmentsRowClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleAcAc8LinkedAttachmentsRowClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleAcAc8LinkedAttachmentsActionClick",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleAcAc8LinkedAttachmentsActionClick\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileAlertIconAction",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleIconTileAlertIconAction\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "handleIconTileAlertIconActionKeyDown",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\pages\\RfqDetailPage.tsx",
+      "message": "Component \"handleIconTileAlertIconActionKeyDown\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "setSessionToken",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\services\\apiClient.ts",
+      "message": "Component \"setSessionToken\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "ApiError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\services\\apiClient.ts",
+      "message": "Component \"ApiError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "viteEnv",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\services\\apiClient.ts",
+      "message": "Component \"viteEnv\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "isDevelopment",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\services\\apiClient.ts",
+      "message": "Component \"isDevelopment\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "formatAPIError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"formatAPIError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "formatValidationErrors",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"formatValidationErrors\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "isNetworkError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"isNetworkError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "isAuthError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"isAuthError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "isPermissionError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"isPermissionError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "getErrorCode",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"getErrorCode\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "logError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"logError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "asErrorLike",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorFormatter.ts",
+      "message": "Component \"asErrorLike\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "initErrorLogging",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorLogger.ts",
+      "message": "Component \"initErrorLogging\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "logError",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorLogger.ts",
+      "message": "Component \"logError\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "logWarning",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\utils\\errorLogger.ts",
+      "message": "Component \"logWarning\" exists in code but not in Design IR"
+    },
+    {
+      "type": "undocumented",
+      "severity": "info",
+      "component": "renderWithProviders",
+      "filePath": "airbus-quote-processing-system-frontend\\src\\__tests__\\utils\\testUtils.tsx",
+      "message": "Component \"renderWithProviders\" exists in code but not in Design IR"
+    }
+  ]
+}

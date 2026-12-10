@@ -1,0 +1,572 @@
+.sc-app-shell, .sc-app-shell * {
+  box-sizing: border-box;
+}
+
+.sc-app-shell__n0 {
+  background-color: #f9fbfc;
+  border-right: 1px solid #d9e3ea;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-start;
+  padding: 20px 12px 16px 12px;
+  width: 248px;
+  max-width: 100%;
+  opacity: 0;
+}
+
+.sc-app-shell__n1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4px 8px 20px 8px;
+  width: 220px;
+}
+
+.sc-app-shell__n2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+}
+
+.sc-app-shell__n3 {
+  overflow: hidden;
+  width: 69px;
+  flex-shrink: 0;
+  height: 56px;
+  position: relative;
+}
+
+.sc-app-shell__n4 {
+  position: absolute;
+  left: 6.7px;
+  top: 17.32px;
+  width: 42px;
+  height: 33px;
+}
+
+.sc-app-shell__n5 {
+  position: absolute;
+  left: 36.7px;
+  top: 41.32px;
+  width: 30px;
+  height: 13px;
+}
+
+.sc-app-shell__n6 {
+  background-color: #06254a;
+  position: absolute;
+  left: 14.7px;
+  top: 27.32px;
+  width: 42px;
+  height: 20px;
+}
+
+.sc-app-shell__n7 {
+  position: absolute;
+  left: 16.7px;
+  top: 29.32px;
+  width: 38px;
+  height: 16px;
+}
+
+.sc-app-shell__n8 {
+  background-color: #f8fcff;
+  position: absolute;
+  left: 22.7px;
+  top: 31.32px;
+  width: 23px;
+  height: 14px;
+}
+
+.sc-app-shell__n9 {
+  background-color: #9bd3f5;
+  position: absolute;
+  left: 41.7px;
+  top: 31.32px;
+  width: 4px;
+  height: 4px;
+}
+
+.sc-app-shell__n10 {
+  color: #06254a;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 1.31px;
+  font-weight: 700;
+  line-height: 1.58px;
+  position: absolute;
+  left: 26.7px;
+  top: 33.32px;
+  width: 12px;
+}
+
+.sc-app-shell__n11 {
+  border: 0.28px solid #7f9db5;
+  position: absolute;
+  left: 26.7px;
+  top: 37.32px;
+  width: 13px;
+  height: 4px;
+}
+
+.sc-app-shell__n12 {
+  background-color: #087f76;
+  border: 0.28px solid #f8fcff;
+  position: absolute;
+  left: 39.7px;
+  top: 38.32px;
+  width: 7px;
+  height: 7px;
+}
+
+.sc-app-shell__n13 {
+  border: 0.28px solid #ffffff;
+  position: absolute;
+  left: 41.7px;
+  top: 40.32px;
+  width: 3px;
+  height: 2px;
+}
+
+.sc-app-shell__n14 {
+  background-color: #06254a;
+  position: absolute;
+  left: 10.7px;
+  top: 47.32px;
+  width: 47px;
+  height: 3px;
+}
+
+.sc-app-shell__n15 {
+  background-color: #06254a;
+  position: absolute;
+  left: 35px;
+  top: 7px;
+  width: 31px;
+  height: 16px;
+}
+
+.sc-app-shell__n16 {
+  color: #00205b;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.8px;
+  width: 119px;
+  flex-shrink: 0;
+}
+
+.sc-app-shell__n17 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px 12px 6px 12px;
+  align-self: stretch;
+}
+
+.sc-app-shell__n18 {
+  color: #49454f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sc-app-shell__n19 {
+  background-color: #edf5f9;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px 10px 12px;
+  align-self: stretch;
+  position: relative;
+}
+
+.sc-app-shell__n20 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-app-shell__n21 {
+  color: #09151f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 17px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.sc-app-shell__n22 {
+  background-color: #002f85;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 1px 8px 1px 8px;
+}
+
+.sc-app-shell__n23 {
+  color: #ffffff;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.sc-app-shell__n24 {
+  background-color: #34c1e6;
+  border-radius: 2px;
+  position: absolute;
+  left: 0px;
+  top: 10px;
+  width: 3px;
+  height: 20px;
+  display: none;
+  flex-shrink: 0;
+}
+
+.sc-app-shell__n25 {
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px 10px 12px;
+  align-self: stretch;
+  position: relative;
+}
+
+.sc-app-shell__n26 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-app-shell__n27 {
+  color: #09151f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 17px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.sc-app-shell__n28 {
+  background-color: #34c1e6;
+  border-radius: 2px;
+  position: absolute;
+  left: 0px;
+  top: 9px;
+  width: 3px;
+  height: 20px;
+  display: none;
+  flex-shrink: 0;
+}
+
+.sc-app-shell__n29 {
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px 10px 12px;
+  align-self: stretch;
+  position: relative;
+}
+
+.sc-app-shell__n30 {
+  width: 18px;
+  flex-shrink: 0;
+  height: 18px;
+  position: relative;
+}
+
+.sc-app-shell__n31 {
+  color: #1c1b1f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.sc-app-shell__n32 {
+  background-color: #6750a4;
+  border-radius: 2px;
+  position: absolute;
+  left: 0px;
+  top: 10px;
+  width: 3px;
+  height: 20px;
+  display: none;
+  flex-shrink: 0;
+}
+
+.sc-app-shell__n33 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px 12px 6px 12px;
+  align-self: stretch;
+}
+
+.sc-app-shell__n34 {
+  color: #49454f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sc-app-shell__n35 {
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px 10px 12px;
+  align-self: stretch;
+  position: relative;
+}
+
+.sc-app-shell__n36 {
+  width: 18px;
+  flex-shrink: 0;
+  height: 18px;
+  position: relative;
+}
+
+.sc-app-shell__n37 {
+  color: #1c1b1f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.sc-app-shell__n38 {
+  background-color: #6750a4;
+  border-radius: 2px;
+  position: absolute;
+  left: 0px;
+  top: 10px;
+  width: 3px;
+  height: 20px;
+  display: none;
+  flex-shrink: 0;
+}
+
+.sc-app-shell__n39 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.sc-app-shell__n40 {
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px 10px 12px;
+  align-self: stretch;
+  position: relative;
+}
+
+.sc-app-shell__n41 {
+  width: 18px;
+  flex-shrink: 0;
+  height: 18px;
+  position: relative;
+}
+
+.sc-app-shell__n42 {
+  color: #1c1b1f;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.sc-app-shell__n43 {
+  background-color: #6750a4;
+  border-radius: 2px;
+  position: absolute;
+  left: 0px;
+  top: 10px;
+  width: 3px;
+  height: 20px;
+  display: none;
+  flex-shrink: 0;
+}
+
+.sc-app-shell__v1n0 {
+  background-color: #f9fbfc;
+  border-bottom: 1px solid #d9e3ea;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+  padding: 0px 32px 0px 32px;
+  min-height: 64px;
+  opacity: 0;
+}
+
+.sc-app-shell__v1n1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 0;
+  min-width: 0;
+  align-self: stretch;
+}
+
+.sc-app-shell__v1n2 {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+}
+
+.sc-app-shell__v1n3 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-app-shell__v1n4 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+  white-space: nowrap;
+}
+
+.sc-app-shell__v1n5 {
+  background-color: #f9fbfc;
+  border: 1px solid #d9e3ea;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 6px 6px 6px;
+}
+
+.sc-app-shell__v1n6 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-app-shell__v1n7 {
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  flex-shrink: 0;
+  height: 36px;
+  position: relative;
+}
+
+.sc-app-shell__v1n8 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-app-shell__v1n9 {
+  background-color: #c71c1c;
+  position: absolute;
+  left: 22px;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.sc-app-shell__v1n10 {
+  background-color: #d9e3ea;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 1px;
+  flex-shrink: 0;
+  height: 24px;
+}
+
+.sc-app-shell__v1n11 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.sc-app-shell__v1n12 {
+  background-color: #e0eef9;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  flex-shrink: 0;
+  height: 32px;
+}
+
+.sc-app-shell__v1n13 {
+  color: #0072ce;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 14px;
+  white-space: nowrap;
+}
+
+.sc-app-shell__v1n14 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sc-app-shell__v1n15 {
+  color: #09151f;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.sc-app-shell__v1n16 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 17px;
+  white-space: nowrap;
+}

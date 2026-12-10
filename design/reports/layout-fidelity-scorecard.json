@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-10T16:45:14.547Z",
+  "layoutIntentScore": 0,
+  "regionOwnershipScore": 0.6666666666666666,
+  "constraintPreservationScore": null,
+  "zoomStabilityScore": 0.5555555555555556,
+  "visualDriftScore": 0.9238,
+  "overallLayoutFidelityScore": 0.5365055555555556,
+  "componentsWithData": [
+    "layoutIntentScore",
+    "regionOwnershipScore",
+    "zoomStabilityScore",
+    "visualDriftScore"
+  ],
+  "componentsMissingData": [
+    "constraintPreservationScore"
+  ]
+}

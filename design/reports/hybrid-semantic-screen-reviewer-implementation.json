@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-10T17:03:32.477Z",
+  "generationMode": "hybrid-advisory",
+  "llmAvailable": false,
+  "routes": [
+    {
+      "route": "/analyst-queue",
+      "screenName": "01 · Analyst Queue",
+      "visualScore": 0.9062,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/rfq-detail",
+      "screenName": "02 · RFQ Detail",
+      "visualScore": null,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/extracted-lines",
+      "screenName": "03 · Extracted Lines",
+      "visualScore": null,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/edit-line",
+      "screenName": "03 · Edit Line",
+      "visualScore": 0.9636,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/part-resolution",
+      "screenName": "04 · Part Resolution",
+      "visualScore": null,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/alternates-panel",
+      "screenName": "04 · Alternates Panel",
+      "visualScore": 0.9622,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/availability-pricing",
+      "screenName": "05 · Availability & Pricing",
+      "visualScore": null,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/discount-approvals",
+      "screenName": "06 · Discount Approvals",
+      "visualScore": 0.8631,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "route": "/decision",
+      "screenName": "06 · Decision",
+      "visualScore": null,
+      "status": "skipped",
+      "llmAvailable": false,
+      "screenType": null,
+      "defectCounts": null,
+      "recommendedOutcome": null,
+      "acceptedDefects": [],
+      "rejectedDefects": [],
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    }
+  ],
+  "summary": {
+    "totalRoutes": 9,
+    "reviewed": 0,
+    "skipped": 9,
+    "failed": 0,
+    "totalAcceptedDefects": 0,
+    "totalRejectedDefects": 0
+  }
+}

@@ -1,0 +1,929 @@
+{
+  "spec": {
+    "version": 1,
+    "screens": [
+      {
+        "id": "availability-pricing",
+        "name": "Availability & Pricing",
+        "kind": "page",
+        "designNodeId": "176:941"
+      },
+      {
+        "id": "decision",
+        "name": "Decision",
+        "kind": "page",
+        "designNodeId": "180:631"
+      },
+      {
+        "id": "rfq-detail",
+        "name": "RFQ Detail",
+        "kind": "page",
+        "designNodeId": "131:2"
+      },
+      {
+        "id": "discount-approvals",
+        "name": "Discount Approvals",
+        "kind": "page"
+      },
+      {
+        "id": "extracted-lines",
+        "name": "Extracted Lines",
+        "kind": "page"
+      },
+      {
+        "id": "analyst-queue",
+        "name": "Analyst Queue",
+        "kind": "page"
+      },
+      {
+        "id": "part-resolution",
+        "name": "Part Resolution",
+        "kind": "page"
+      },
+      {
+        "id": "rfq-detail-with-the-card-s-rfqid",
+        "name": "RFQ Detail with the card's rfqId",
+        "kind": "page"
+      }
+    ],
+    "apis": [
+      {
+        "id": "get-fleet-approved-alternates",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+        "response": {
+          "partNumber": "string",
+          "description": "string",
+          "approvalReference": "string",
+          "approvedForFleet": "string"
+        },
+        "collectionKey": "alternates"
+      },
+      {
+        "id": "get-discount-approvals",
+        "method": "GET",
+        "path": "/api/v1/discount-approvals",
+        "query": {
+          "status": "string",
+          "rfqId": "string",
+          "lineId": "string",
+          "sortBy": "string",
+          "sortOrder": "string",
+          "page": "integer",
+          "pageSize": "integer"
+        },
+        "response": {
+          "approvalId": "string",
+          "rfqId": "string",
+          "lineId": "string",
+          "customerName": "string",
+          "partNumber": "string",
+          "contractDiscountPercent": "string",
+          "discountPercent": "string",
+          "requestedBy": "string",
+          "requestedAt": "string",
+          "status": "string"
+        },
+        "collectionKey": "items"
+      },
+      {
+        "id": "decide-discount-approval",
+        "method": "POST",
+        "path": "/api/v1/discount-approvals/{approvalId}/decision",
+        "request": {
+          "decision": "string",
+          "comment": "string"
+        },
+        "response": {
+          "approvalId": "string",
+          "status": "string",
+          "decidedBy": "string",
+          "decidedAt": "string",
+          "lineReleased": "string"
+        }
+      },
+      {
+        "id": "get-my-permissions",
+        "method": "GET",
+        "path": "/api/v1/users/me/permissions",
+        "response": {
+          "canDecideDiscounts": "string"
+        }
+      },
+      {
+        "id": "get-discount-approval-summary",
+        "method": "GET",
+        "path": "/api/v1/discount-approvals/summary",
+        "response": {
+          "pendingCount": "string",
+          "oldestWaitingMinutes": "string",
+          "approvedTodayCount": "string",
+          "rejectedTodayCount": "string"
+        }
+      },
+      {
+        "id": "get-resolved-rfq-lines",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+        "response": {
+          "lineId": "string",
+          "lineNumber": "string",
+          "requestedPartNumber": "string",
+          "quotedPartNumber": "string",
+          "description": "string",
+          "matchStatus": "string",
+          "supersededBy": "string"
+        },
+        "collectionKey": "lines"
+      },
+      {
+        "id": "get-part-resolution-summary",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+        "response": {
+          "rfqId": "string",
+          "totalLines": "string",
+          "matchedCount": "string",
+          "supersededCount": "string",
+          "noMatchCount": "string"
+        }
+      },
+      {
+        "id": "get-aog-timer",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/aog-timer",
+        "response": {
+          "rfqId": "string",
+          "timerStartedAt": "string",
+          "dueAt": "string",
+          "remainingSeconds": "string",
+          "state": "string",
+          "acknowledgedAt": "string",
+          "acknowledgedBy": "string"
+        }
+      },
+      {
+        "id": "acknowledge-aog-request",
+        "method": "POST",
+        "path": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+        "request": {
+          "acknowledgedBy": "string",
+          "priorityHandlingStarted": "string"
+        },
+        "response": {
+          "rfqId": "string",
+          "state": "string",
+          "acknowledgedAt": "string",
+          "acknowledgedBy": "string",
+          "withinTarget": "string"
+        }
+      },
+      {
+        "id": "get-analyst-queue",
+        "method": "GET",
+        "path": "/api/v1/rfqs",
+        "query": {
+          "classification": "string",
+          "search": "string",
+          "sortBy": "string",
+          "sortOrder": "string",
+          "priority": "string",
+          "page": "integer",
+          "pageSize": "integer"
+        },
+        "response": {
+          "rfqId": "string",
+          "priority": "string",
+          "aogIndicator": "string",
+          "classification": "string",
+          "customerName": "string",
+          "subject": "string",
+          "channel": "string",
+          "receivedAt": "string",
+          "status": "string"
+        },
+        "collectionKey": "items"
+      },
+      {
+        "id": "get-analyst-queue-summary",
+        "method": "GET",
+        "path": "/api/v1/rfqs/summary",
+        "response": {
+          "aogAwaitingCount": "string",
+          "oldestAogDueInSeconds": "string",
+          "openRfqCount": "string",
+          "followUpCount": "string",
+          "followUpsWaitingOver2h": "string",
+          "receivedTodayCount": "string",
+          "receivedTodayMailbox": "string",
+          "receivedTodayPortal": "string"
+        }
+      },
+      {
+        "id": "get-unacknowledged-aog-requests",
+        "method": "GET",
+        "path": "/api/v1/rfqs/aog-pending",
+        "response": {
+          "rfqId": "string",
+          "subject": "string",
+          "customerName": "string",
+          "partNumber": "string",
+          "status": "string",
+          "remainingSeconds": "string"
+        },
+        "collectionKey": "items"
+      },
+      {
+        "id": "get-extracted-rfq-lines",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/lines",
+        "response": {
+          "lineId": "string",
+          "lineNumber": "string",
+          "partNumber": "string",
+          "quantity": "string",
+          "confidenceScore": "string",
+          "reviewStatus": "string"
+        },
+        "collectionKey": "lines"
+      },
+      {
+        "id": "update-extracted-rfq-line",
+        "method": "PUT",
+        "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+        "request": {
+          "partNumber": "string",
+          "quantity": "string",
+          "reviewStatus": "string"
+        },
+        "response": {
+          "lineId": "string",
+          "partNumber": "string",
+          "quantity": "string",
+          "confidenceScore": "string",
+          "reviewStatus": "string",
+          "updatedBy": "string",
+          "updatedAt": "string"
+        }
+      },
+      {
+        "id": "get-availability-and-pricing",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+        "response": {
+          "lineId": "string",
+          "lineNumber": "string",
+          "quotedPartNumber": "string",
+          "warehouse": "string",
+          "conditionCode": "string",
+          "availableQuantity": "string",
+          "leadTimeDays": "string",
+          "priceSource": "string",
+          "contractReference": "string",
+          "unitPrice": "string",
+          "discountStatus": "string"
+        },
+        "collectionKey": "lines"
+      },
+      {
+        "id": "release-lines-for-quoting",
+        "method": "POST",
+        "path": "/api/v1/rfqs/{rfqId}/release",
+        "request": {
+          "releasedBy": "string"
+        },
+        "response": {
+          "rfqId": "string",
+          "releasedCount": "string",
+          "heldCount": "string",
+          "releasedAt": "string"
+        }
+      },
+      {
+        "id": "capture-rfq",
+        "method": "POST",
+        "path": "/api/v1/rfqs",
+        "request": {
+          "channel": "string",
+          "externalMessageId": "string",
+          "receivedAt": "string",
+          "senderEmail": "string",
+          "subject": "string",
+          "body": "string",
+          "attachments": "string"
+        },
+        "response": {
+          "rfqId": "string",
+          "status": "string",
+          "channel": "string",
+          "attachmentCount": "string",
+          "createdAt": "string"
+        }
+      },
+      {
+        "id": "get-rfq-detail",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}",
+        "response": {
+          "rfqId": "string",
+          "channel": "string",
+          "receivedAt": "string",
+          "senderEmail": "string",
+          "subject": "string",
+          "body": "string",
+          "status": "string",
+          "readableAttachments": "string",
+          "attachments": "string"
+        }
+      }
+    ],
+    "lists": [
+      {
+        "id": "discount-approvals-table",
+        "screen": "discount-approvals",
+        "api": "get-discount-approvals",
+        "columns": [
+          {
+            "key": "rfqId",
+            "label": "Rfq Id"
+          },
+          {
+            "key": "customerName",
+            "label": "Customer Name"
+          },
+          {
+            "key": "partNumber",
+            "label": "Part Number"
+          },
+          {
+            "key": "contractDiscountPercent",
+            "label": "Contract Discount Percent"
+          },
+          {
+            "key": "discountPercent",
+            "label": "Discount Percent"
+          },
+          {
+            "key": "requestedBy",
+            "label": "Requested By"
+          },
+          {
+            "key": "requestedAt",
+            "label": "Requested At"
+          },
+          {
+            "key": "status",
+            "label": "Status"
+          }
+        ],
+        "sort": {
+          "mode": "server",
+          "columns": [
+            "requestedAt",
+            "customerName",
+            "discountPercent",
+            "contractDiscountPercent",
+            "status"
+          ],
+          "default": {
+            "key": "requestedAt",
+            "dir": "asc"
+          },
+          "param": "sortBy",
+          "dirParam": "sortOrder"
+        },
+        "filters": [
+          {
+            "field": "status",
+            "label": "status",
+            "values": [
+              "Pending",
+              "Approved",
+              "Rejected"
+            ],
+            "mode": "server",
+            "param": "status",
+            "default": "Pending"
+          }
+        ],
+        "paging": {
+          "mode": "server",
+          "pageSize": 10,
+          "param": "page",
+          "sizeParam": "pageSize"
+        }
+      },
+      {
+        "id": "analyst-queue-table",
+        "screen": "analyst-queue",
+        "api": "get-analyst-queue",
+        "columns": [
+          {
+            "key": "priority",
+            "label": "Priority"
+          },
+          {
+            "key": "rfqId",
+            "label": "Rfq Id"
+          },
+          {
+            "key": "customerName",
+            "label": "Customer Name"
+          },
+          {
+            "key": "subject",
+            "label": "Subject"
+          },
+          {
+            "key": "aogIndicator",
+            "label": "Aog Indicator"
+          },
+          {
+            "key": "channel",
+            "label": "Channel"
+          },
+          {
+            "key": "receivedAt",
+            "label": "Received At"
+          },
+          {
+            "key": "status",
+            "label": "Status"
+          }
+        ],
+        "sort": {
+          "mode": "server",
+          "columns": [
+            "priority",
+            "receivedAt",
+            "customerName",
+            "channel",
+            "status"
+          ],
+          "default": {
+            "key": "priority",
+            "dir": "desc"
+          },
+          "param": "sortBy",
+          "dirParam": "sortOrder"
+        },
+        "filters": [
+          {
+            "field": "classification",
+            "label": "classification",
+            "values": [
+              "All",
+              "RFQ",
+              "Follow-up",
+              "Non-RFQ"
+            ],
+            "mode": "server",
+            "param": "classification",
+            "default": "RFQ"
+          }
+        ],
+        "search": {
+          "mode": "server",
+          "param": "search",
+          "fields": [
+            "rfqId",
+            "customerName",
+            "subject"
+          ]
+        },
+        "paging": {
+          "mode": "server",
+          "pageSize": 25,
+          "param": "page",
+          "sizeParam": "pageSize"
+        }
+      },
+      {
+        "id": "extracted-lines-table",
+        "screen": "extracted-lines",
+        "api": "get-extracted-rfq-lines",
+        "columns": [
+          {
+            "key": "lineNumber",
+            "label": "Line Number"
+          },
+          {
+            "key": "partNumber",
+            "label": "Part Number"
+          },
+          {
+            "key": "quantity",
+            "label": "Quantity"
+          },
+          {
+            "key": "confidenceScore",
+            "label": "Confidence Score"
+          },
+          {
+            "key": "reviewStatus",
+            "label": "Review Status"
+          }
+        ],
+        "sort": {
+          "mode": "client",
+          "columns": [
+            "lineNumber",
+            "partNumber",
+            "quantity",
+            "confidenceScore",
+            "reviewStatus"
+          ],
+          "default": {
+            "key": "lineNumber",
+            "dir": "asc"
+          }
+        },
+        "filters": [
+          {
+            "field": "reviewStatus",
+            "label": "reviewStatus",
+            "values": [
+              "All",
+              "Needs Review",
+              "Confirmed"
+            ],
+            "mode": "client",
+            "default": "All"
+          }
+        ]
+      },
+      {
+        "id": "availability-and-pricing-table",
+        "screen": "availability-pricing",
+        "api": "get-availability-and-pricing",
+        "columns": [
+          {
+            "key": "lineNumber",
+            "label": "Line Number"
+          },
+          {
+            "key": "quotedPartNumber",
+            "label": "Quoted Part Number"
+          },
+          {
+            "key": "warehouse",
+            "label": "Warehouse"
+          },
+          {
+            "key": "conditionCode",
+            "label": "Condition Code"
+          },
+          {
+            "key": "availableQuantity",
+            "label": "Available Quantity"
+          },
+          {
+            "key": "leadTimeDays",
+            "label": "Lead Time Days"
+          },
+          {
+            "key": "unitPrice",
+            "label": "Unit Price"
+          },
+          {
+            "key": "contractReference",
+            "label": "Contract Reference"
+          },
+          {
+            "key": "discountStatus",
+            "label": "Discount Status"
+          }
+        ],
+        "sort": {
+          "mode": "client",
+          "columns": [
+            "lineNumber",
+            "quotedPartNumber",
+            "warehouse",
+            "conditionCode",
+            "availableQuantity",
+            "leadTimeDays",
+            "unitPrice"
+          ],
+          "default": {
+            "key": "lineNumber",
+            "dir": "asc"
+          }
+        },
+        "filters": [
+          {
+            "field": "pricesource",
+            "label": "priceSource",
+            "values": [
+              "All",
+              "Contract",
+              "List"
+            ],
+            "mode": "client",
+            "default": "All"
+          }
+        ],
+        "paging": {
+          "mode": "client",
+          "pageSize": 6
+        }
+      }
+    ],
+    "forms": [
+      {
+        "id": "extracted-lines-save-line-form",
+        "screen": "extracted-lines",
+        "api": "update-extracted-rfq-line",
+        "fields": [
+          {
+            "key": "partNumber",
+            "label": "Part Number",
+            "type": "string",
+            "required": true,
+            "rules": [
+              {
+                "type": "required"
+              },
+              {
+                "type": "maxLength",
+                "value": 40
+              }
+            ]
+          },
+          {
+            "key": "quantity",
+            "label": "Quantity",
+            "type": "string",
+            "required": true,
+            "rules": [
+              {
+                "type": "required"
+              }
+            ]
+          }
+        ],
+        "submit": {
+          "control": "Save Line",
+          "success": {
+            "message": "Line saved",
+            "refresh": true
+          }
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "rfq-detail-acknowledge-aog",
+        "screen": "rfq-detail",
+        "control": "Acknowledge AOG",
+        "api": "acknowledge-aog-request"
+      },
+      {
+        "id": "extracted-lines-save-line",
+        "screen": "extracted-lines",
+        "control": "Save Line",
+        "api": "update-extracted-rfq-line",
+        "success": {
+          "message": "Line saved",
+          "refresh": true
+        }
+      },
+      {
+        "id": "availability-pricing-release-lines-for-quoting",
+        "screen": "availability-pricing",
+        "control": "Release Lines for Quoting",
+        "api": "release-lines-for-quoting"
+      }
+    ],
+    "navigation": [
+      {
+        "id": "discount-approvals-to-availability-pricing-back-to-availability-pricing",
+        "from": "discount-approvals",
+        "control": "Back to Availability & Pricing",
+        "to": "availability-pricing"
+      }
+    ],
+    "loads": [
+      {
+        "id": "discount-approvals-get-discount-approvals",
+        "screen": "discount-approvals",
+        "api": "get-discount-approvals",
+        "failure": {
+          "message": "Unable to load discount approvals. Please try again."
+        }
+      },
+      {
+        "id": "discount-approvals-get-my-permissions",
+        "screen": "discount-approvals",
+        "api": "get-my-permissions"
+      },
+      {
+        "id": "analyst-queue-get-analyst-queue",
+        "screen": "analyst-queue",
+        "api": "get-analyst-queue",
+        "failure": {
+          "message": "Unable to load the queue. Please try again."
+        }
+      },
+      {
+        "id": "extracted-lines-get-extracted-rfq-lines",
+        "screen": "extracted-lines",
+        "api": "get-extracted-rfq-lines",
+        "failure": {
+          "message": "Unable to load extracted lines. Please try again."
+        }
+      },
+      {
+        "id": "availability-pricing-get-availability-and-pricing",
+        "screen": "availability-pricing",
+        "api": "get-availability-and-pricing",
+        "failure": {
+          "message": "Unable to load availability and pricing. Please try again."
+        }
+      }
+    ],
+    "access": [],
+    "jobs": [
+      {
+        "id": "rfq-intake-job-capture-rfq",
+        "name": "RFQ Intake Job",
+        "schedule": "every 5 minutes",
+        "api": "capture-rfq",
+        "order": 1
+      }
+    ],
+    "questions": [
+      {
+        "id": "q-1",
+        "about": "story",
+        "text": "Which screen shows the list \"Alternates Panel\" (GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-2",
+        "about": "story",
+        "text": "Which screen shows the list \"Summary chips\" (GET /api/v1/discount-approvals/summary)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-3",
+        "about": "story",
+        "text": "Which screen shows the list \"Resolved Lines Table\" (GET /api/v1/rfqs/{rfqId}/part-resolution)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-4",
+        "about": "story",
+        "text": "Which screen shows the list \"Match summary\" (GET /api/v1/rfqs/{rfqId}/part-resolution/summary)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-5",
+        "about": "story",
+        "text": "Which screen shows the list \"AOG Timer Banner\" (GET /api/v1/rfqs/{rfqId}/aog-timer)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-6",
+        "about": "story",
+        "text": "Which screen shows the list \"KPIs\" (GET /api/v1/rfqs/summary)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-7",
+        "about": "story",
+        "text": "Which screen shows the list \"AOG cards\" (GET /api/v1/rfqs/aog-pending)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-8",
+        "about": "story",
+        "text": "On which screen is the \"View Alternates\" control (GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-9",
+        "about": "story",
+        "text": "On which screen is the \"Approve\" control (POST /api/v1/discount-approvals/{approvalId}/decision)?",
+        "options": [
+          "Availability & Pricing",
+          "Decision",
+          "RFQ Detail",
+          "Discount Approvals",
+          "Extracted Lines",
+          "Analyst Queue",
+          "Part Resolution",
+          "RFQ Detail with the card's rfqId"
+        ]
+      },
+      {
+        "id": "q-10",
+        "about": "story",
+        "text": "Which record does \"Extracted Lines\" show: where does \"rfqId\" of GET /api/v1/rfqs/{rfqId}/lines come from?"
+      },
+      {
+        "id": "q-11",
+        "about": "story",
+        "text": "Which record does \"Availability & Pricing\" show: where does \"rfqId\" of GET /api/v1/rfqs/{rfqId}/availability-pricing come from?"
+      }
+    ]
+  },
+  "source": "rules",
+  "notes": [
+    "list \"Alternates Panel\": no screen of the story matches it",
+    "GET /api/v1/users/me/permissions (Discount Approvals Table): no columns, so it is not a list",
+    "list \"Summary chips\": no screen of the story matches it",
+    "list \"Resolved Lines Table\": no screen of the story matches it",
+    "list \"Match summary\": no screen of the story matches it",
+    "list \"AOG Timer Banner\": no screen of the story matches it",
+    "list \"KPIs\": no screen of the story matches it",
+    "list \"AOG cards\": no screen of the story matches it",
+    "list \"extracted-lines-table\": its story part states no paging, so the paging another part states was left out",
+    "GET /api/v1/rfqs/{rfqId} reads one record, so it is not a list: its list settings were left out",
+    "action \"View Alternates\" (GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates): on no screen of the story",
+    "action \"Approve\" (POST /api/v1/discount-approvals/{approvalId}/decision): on no screen of the story",
+    "GET /api/v1/discount-approvals/summary (Summary chips): loaded on no screen of the story",
+    "GET /api/v1/rfqs/{rfqId}/part-resolution (Resolved Lines Table): loaded on no screen of the story",
+    "GET /api/v1/rfqs/{rfqId}/part-resolution/summary (Match summary): loaded on no screen of the story",
+    "GET /api/v1/rfqs/{rfqId}/aog-timer (AOG Timer Banner): loaded on no screen of the story",
+    "GET /api/v1/rfqs/summary (KPIs): loaded on no screen of the story",
+    "GET /api/v1/rfqs/aog-pending (AOG cards): loaded on no screen of the story",
+    "load \"extracted-lines\" (GET /api/v1/rfqs/{rfqId}/lines): no route of the screen gives \"rfqId\"",
+    "load \"availability-pricing\" (GET /api/v1/rfqs/{rfqId}/availability-pricing): no route of the screen gives \"rfqId\"",
+    "GET /api/v1/rfqs/{rfqId} (RFQ Source Panel): loaded on no screen of the story"
+  ],
+  "problems": [],
+  "writtenAt": "2026-12-10T16:11:31.305Z"
+}

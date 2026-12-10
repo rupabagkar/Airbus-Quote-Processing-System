@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "hash": "33c9066c4683409220bc6f4737061b22d22caaa470128d29792e1774137d8e95",
+  "ticketId": "#206",
+  "generatedAt": "2026-12-10T16:11:30.810Z",
+  "replies": [
+    {
+      "reference": "Availability and Pricing",
+      "frameId": "176:941",
+      "evidence": "Availability & Pricing navigates to Availability and Pricing with the current rfqId. (#199)",
+      "confidence": "high"
+    },
+    {
+      "reference": "Decision dialog",
+      "frameId": "180:631",
+      "evidence": "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)",
+      "confidence": "high"
+    },
+    {
+      "reference": "RFQ Detail with the card's rfqId",
+      "frameId": "131:2",
+      "evidence": "Open RFQ navigates to RFQ Detail with the card's rfqId. (#201)",
+      "confidence": "high"
+    }
+  ]
+}

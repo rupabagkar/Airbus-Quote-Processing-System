@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-10T17:03:31.815Z",
+  "llmProcessingApproach": "hybrid",
+  "generationMode": null,
+  "resolvedMode": "hybrid-advisory",
+  "hybridAdvisoryEnabled": true,
+  "runningInsideVSCodeExtensionHost": false,
+  "vscodeLanguageModelApiAvailable": false,
+  "copilotModelAvailable": false,
+  "configuredHttpProviderAvailable": false,
+  "azureOpenAIProviderAvailable": false,
+  "anthropicProviderAvailable": false,
+  "openAIProviderAvailable": false,
+  "ollamaProviderAvailable": false,
+  "llmAvailable": false,
+  "fallbackUsed": true,
+  "reasonIfUnavailable": "Copilot proxy not configured or no live session token; no explicit visionProvider with a resolved key; Azure OpenAI env vars not fully set (AZURE_OPENAI_API_KEY / AZURE_OPENAI_ENDPOINT / AZURE_OPENAI_DEPLOYMENT); no Anthropic API key configured; no OpenAI API key configured; Ollama not reachable at its configured endpoint; VS Code Language Model API not reachable from this detached Node process — no extension-host bridge implemented"
+}

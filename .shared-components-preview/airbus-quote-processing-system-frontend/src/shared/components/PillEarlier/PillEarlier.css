@@ -1,0 +1,67 @@
+.sc-pill-earlier, .sc-pill-earlier * {
+  box-sizing: border-box;
+}
+
+.sc-pill-earlier__n0 {
+  background-color: #e0eef9;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  padding: 3px 10px 3px 10px;
+}
+
+.sc-pill-earlier__n1 {
+  background-color: #0072ce;
+  width: 6px;
+  flex-shrink: 0;
+  height: 6px;
+  display: block;
+  border-radius: 50%;
+}
+
+.sc-pill-earlier__n2 {
+  color: #09151f;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.sc-pill-earlier[data-tone="Warning"] {
+  background-color: #fcf0e0;
+}
+
+.sc-pill-earlier[data-tone="Warning"] .sc-pill-earlier__n1 {
+  background-color: #e37e00;
+}
+
+.sc-pill-earlier[data-tone="Neutral"] {
+  background-color: #edf5f9;
+}
+
+.sc-pill-earlier[data-tone="Neutral"] .sc-pill-earlier__n2 {
+  color: #546979;
+}
+
+.sc-pill-earlier[data-tone="Info"] {
+  background-color: #e0f6fb;
+}
+
+.sc-pill-earlier[data-tone="Info"] .sc-pill-earlier__n1 {
+  background-color: #00b8e0;
+}
+
+.sc-pill-earlier[data-tone="Success"] {
+  background-color: #e1efe8;
+}
+
+.sc-pill-earlier[data-tone="Success"] .sc-pill-earlier__n1 {
+  background-color: #077840;
+}
+
+.sc-pill-earlier[data-tone="Success"] .sc-pill-earlier__n2 {
+  color: #077840;
+}

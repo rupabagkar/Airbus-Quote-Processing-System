@@ -1,0 +1,10 @@
+{
+  "gate": "V8_TYPESCRIPT_COMPILE_REPAIR",
+  "attempted": false,
+  "anyChanged": false,
+  "matchedErrorCount": 0,
+  "fileRepairs": [],
+  "errorCountBeforeRepair": 0,
+  "errorCountAfterRepair": null,
+  "recompiled": false
+}

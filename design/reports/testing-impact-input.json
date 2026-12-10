@@ -1,0 +1,212 @@
+{
+  "timestamp": "2026-12-10T16:29:03.068Z",
+  "scope": "greenfield",
+  "irEntities": {
+    "components": [
+      {
+        "name": "Pill-Earlier"
+      },
+      {
+        "name": "Icon-File"
+      },
+      {
+        "name": "Icon-List"
+      },
+      {
+        "name": "Icon-Clock"
+      },
+      {
+        "name": "Icon-Chevron-Down"
+      },
+      {
+        "name": "Icon-Search"
+      },
+      {
+        "name": "Hover-Segment-Non-Rfq"
+      },
+      {
+        "name": "Hover-Segment-Follow-Up"
+      },
+      {
+        "name": "App-Shell-Satair-Quote-Desk-Sidebar-Header"
+      },
+      {
+        "name": "App-Shell-Satair-Quote-Desk-Sidebar"
+      },
+      {
+        "name": "01Analyst-Queue"
+      },
+      {
+        "name": "Hover-Open"
+      },
+      {
+        "name": "Icon-Tag"
+      },
+      {
+        "name": "Icon-Mail"
+      },
+      {
+        "name": "Hover-Acknowledge-Aog"
+      },
+      {
+        "name": "Icon-Refresh"
+      },
+      {
+        "name": "Icon-Chevron-Right"
+      },
+      {
+        "name": "02Rfq-Detail"
+      },
+      {
+        "name": "Icon-Info"
+      },
+      {
+        "name": "Hover-Segment-Needs-Review"
+      },
+      {
+        "name": "03Extracted-Lines"
+      },
+      {
+        "name": "03Edit-Line"
+      },
+      {
+        "name": "Hover-Column"
+      },
+      {
+        "name": "Hover-No-Match-Chip"
+      },
+      {
+        "name": "Hover-Row"
+      },
+      {
+        "name": "04Part-Resolution"
+      },
+      {
+        "name": "Hover-Action-Bar"
+      },
+      {
+        "name": "05Availability-Pricing"
+      },
+      {
+        "name": "06Discount-Approvals"
+      },
+      {
+        "name": "06Decision"
+      }
+    ],
+    "screens": [
+      {
+        "name": "01 · Analyst Queue",
+        "route": "/analyst-queue"
+      },
+      {
+        "name": "02 · RFQ Detail",
+        "route": "/rfq-detail"
+      },
+      {
+        "name": "03 · Extracted Lines",
+        "route": "/extracted-lines"
+      },
+      {
+        "name": "03 · Edit Line",
+        "route": "/edit-line"
+      },
+      {
+        "name": "04 · Part Resolution",
+        "route": "/part-resolution"
+      },
+      {
+        "name": "04 · Alternates Panel",
+        "route": "/alternates-panel"
+      },
+      {
+        "name": "05 · Availability & Pricing",
+        "route": "/availability-pricing"
+      },
+      {
+        "name": "06 · Discount Approvals",
+        "route": "/discount-approvals"
+      },
+      {
+        "name": "06 · Decision",
+        "route": "/decision"
+      }
+    ],
+    "apiContracts": [
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/discount-approvals",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/discount-approvals/{approvalId}/decision",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/part-resolution",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/rfqs",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/lines",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+        "method": "PUT"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/availability-pricing",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/release",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/users/me/permissions",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/discount-approvals/summary",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}/aog-timer",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/summary",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/aog-pending",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/rfqs/{rfqId}",
+        "method": "GET"
+      }
+    ]
+  },
+  "gitDelta": [],
+  "workspaceDelta": []
+}

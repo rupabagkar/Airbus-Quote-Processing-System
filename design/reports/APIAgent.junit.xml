@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="12" failures="0" skipped="1" time="25.05">
+  <testsuite name="APIAgent" tests="12" failures="0" skipped="1">
+    <testcase name="design-ir-exists" classname="APIAgent.design-ir-exists">
+    </testcase>
+    <testcase name="has-api-contracts" classname="APIAgent.has-api-contracts">
+      <system-out>WARNING: No apiContracts in design.ir.json — will generate a placeholder API client</system-out>
+    </testcase>
+    <testcase name="backend-framework-valid" classname="APIAgent.backend-framework-valid">
+    </testcase>
+    <testcase name="database-config" classname="APIAgent.database-config">
+      <system-out>WARNING: </system-out>
+    </testcase>
+    <testcase name="backend-needs-upgrade" classname="APIAgent.backend-needs-upgrade">
+      <system-out>WARNING: </system-out>
+    </testcase>
+    <testcase name="spring-boot-scaffolded" classname="APIAgent.spring-boot-scaffolded">
+    </testcase>
+    <testcase name="backend-architecture" classname="APIAgent.backend-architecture">
+    </testcase>
+    <testcase name="backend-story-jobs" classname="APIAgent.backend-story-jobs">
+      <system-out>WARNING: </system-out>
+    </testcase>
+    <testcase name="backend-deps-installed" classname="APIAgent.backend-deps-installed">
+    </testcase>
+    <testcase name="api-map-created" classname="APIAgent.api-map-created">
+    </testcase>
+    <testcase name="manifest-written" classname="APIAgent.manifest-written">
+    </testcase>
+    <testcase name="manifest-exists" classname="APIAgent.manifest-exists">
+      <skipped message="Skipped" />
+    </testcase>
+  </testsuite>
+</testsuites>

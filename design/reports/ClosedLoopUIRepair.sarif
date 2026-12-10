@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/ClosedLoopUIRepair",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "closed-loop-ui-repair-summary",
+              "shortDescription": {
+                "text": "Bounded detect->repair->re-detect cycle over the V33-V41 chain, classified via the formal blocking/advisory taxonomy"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "closed-loop-ui-repair-summary",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "stalled — 179 unresolved blocking issue(s)"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ]
+    }
+  ]
+}

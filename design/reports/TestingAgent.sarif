@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/TestingAgent",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "tests-ran",
+              "shortDescription": {
+                "text": "Test run had failures: 177 passed, 0 failed"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "api-contract-checks",
+              "shortDescription": {
+                "text": "API contracts are covered by generated API surface/tests"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "mutation-lane",
+              "shortDescription": {
+                "text": "Optional mutation lane"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "tests-ran",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "Command failed: npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailu"
+          }
+        },
+        {
+          "ruleId": "api-contract-checks",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "0/18 matched; missing=18"
+          }
+        },
+        {
+          "ruleId": "mutation-lane",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "Disabled by config"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-12-10T16:29:02.214Z",
+          "endTimeUtc": "2026-12-10T16:30:17.774Z"
+        }
+      ]
+    }
+  ]
+}

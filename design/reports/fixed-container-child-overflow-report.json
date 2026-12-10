@@ -1,0 +1,7 @@
+{
+  "generatedAt": "2026-12-10T16:27:45.438Z",
+  "reportId": "phase-g6-fixed-container-child-overflow-report",
+  "scopeStatement": "Generic, geometry-driven detection (docs/SIZING_INTENT_PRESERVATION_FIX_PLAN.md, Phase G6.5) — no project/screen/route/node-ID-specific logic. A FIXED-sizing node whose own real children need more vertical room than Figma authored for it is reported here rather than silently clipped or silently grown.",
+  "totalFindings": 0,
+  "findings": []
+}

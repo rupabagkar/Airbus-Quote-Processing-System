@@ -1,0 +1,5322 @@
+{
+  "runId": "fad8c06a-1504-40e3-aac2-567601e9b66e",
+  "executionId": "5c737bd659c456f27c41b1a8288a7f4d",
+  "projectEvidenceId": "Airbus-Quote-Processing-System",
+  "framework": "React",
+  "generatedAt": "2026-12-10T17:03:33.191Z",
+  "rawFindingCount": 40,
+  "filterDecisionCount": 40,
+  "excludedFindingCount": 1,
+  "actionableFindingCount": 39,
+  "canonicalClusterCount": 3,
+  "clusterMemberCount": 39,
+  "ownerResolutionAttemptCount": 0,
+  "ownerResolvedCount": 0,
+  "ownerUnresolvedCount": 0,
+  "unsupportedGateCount": 0,
+  "rawFindings": [
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:557b748f",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "parentNodeId": "I128:3;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I128:3;174:24486",
+        "textNodeId": "I128:3;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "createdAt": "2026-12-10T17:03:33.187Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:f865068e",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "parentNodeId": "128:92",
+        "parentName": "Row",
+        "iconNodeId": "128:94",
+        "textNodeId": "128:93",
+        "parentDisplay": "flex",
+        "parentAlignItems": "flex-end",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": true,
+        "visualCenterOffsetPx": 4,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Row\" has a real flex/align mechanism and the real measured icon-center-to-label-visual-center offset is 4.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "createdAt": "2026-12-10T17:03:33.187Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:13b26995",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "rawPayload": {
+        "parentNodeId": "I135:503;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I135:503;174:24486",
+        "textNodeId": "I135:503;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:46e7c218",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "parentNodeId": "I139:703;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I139:703;174:24486",
+        "textNodeId": "I139:703;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:72f21c14",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "rawPayload": {
+        "parentNodeId": "I180:143;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I180:143;174:24486",
+        "textNodeId": "I180:143;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1f3cf9df",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:2",
+        "name": "01 · Analyst Queue",
+        "category": "page shell",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1161
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 958
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.1748492678725237,
+          "centerDriftPx": 102
+        },
+        "severity": "major",
+        "confidence": "medium",
+        "reason": "min-h-[900px] is a min-height floor on this screen's true page-root container (no real DOM-mapped ancestor exists above it) — real rendered height (958px) exceeding it reflects genuine, reachable page content beyond Figma's own single cropped canvas frame (900px), not a defect; the floor is behaving exactly as designed",
+        "disposition": "ROOT_MIN_HEIGHT_FLOOR_BEHAVING_AS_DESIGNED",
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:c320651c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:3",
+        "name": "App shell",
+        "category": "other",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 248,
+          "height": 1161
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 248,
+          "height": 958
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.1748492678725237,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:3bca25f9",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "I128:3;179:176",
+        "name": "Spacer",
+        "category": "other",
+        "expected": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 750
+        },
+        "actual": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 547
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.27066666666666667,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:86f3b093",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:40",
+        "name": "Main",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 0,
+          "width": 1192,
+          "height": 1161
+        },
+        "actual": {
+          "x": 248,
+          "y": 0,
+          "width": 1192,
+          "height": 958
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.1748492678725237,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:34a7d877",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:55",
+        "name": "Content",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 1097
+        },
+        "actual": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 894
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.18505013673655424,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:a833423c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:70",
+        "name": "KPIs",
+        "category": "cards",
+        "expected": {
+          "x": 272,
+          "y": 171,
+          "width": 1144,
+          "height": 129
+        },
+        "actual": {
+          "x": 272,
+          "y": 171,
+          "width": 1144,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:53639258",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:71",
+        "name": "ac:AC-3 AOG summary",
+        "category": "buttons",
+        "expected": {
+          "x": 272,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 272,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1206880a",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:72",
+        "name": "Frame",
+        "category": "other",
+        "expected": {
+          "x": 273,
+          "y": 172,
+          "width": 4,
+          "height": 127
+        },
+        "actual": {
+          "x": 273,
+          "y": 172,
+          "width": 4,
+          "height": 167
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31496062992125984,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:e2abc8c8",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:73",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 277,
+          "y": 172,
+          "width": 268,
+          "height": 127
+        },
+        "actual": {
+          "x": 277,
+          "y": 172,
+          "width": 268,
+          "height": 167
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31496062992125984,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1842f1df",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:85",
+        "name": "KPI · Open RFQs",
+        "category": "buttons",
+        "expected": {
+          "x": 562,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 562,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:4245fcfd",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:98",
+        "name": "KPI · Follow-ups",
+        "category": "buttons",
+        "expected": {
+          "x": 852,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 852,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ab494551",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:111",
+        "name": "KPI · Received today",
+        "category": "buttons",
+        "expected": {
+          "x": 1142,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 1142,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b55d8136",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:112",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 1143,
+          "y": 172,
+          "width": 272,
+          "height": 127
+        },
+        "actual": {
+          "x": 1143,
+          "y": 172,
+          "width": 272,
+          "height": 167
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31496062992125984,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ce7069fa",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:119",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 1159,
+          "y": 220,
+          "width": 240,
+          "height": 40
+        },
+        "actual": {
+          "x": 1159,
+          "y": 220,
+          "width": 240,
+          "height": 32
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.2,
+          "centerDriftPx": 4
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b570d162",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "rawPayload": {
+        "nodeId": "128:166",
+        "name": "Queue table",
+        "category": "table wrapper",
+        "expected": {
+          "x": 272,
+          "y": 393,
+          "width": 1144,
+          "height": 744
+        },
+        "actual": {
+          "x": 272,
+          "y": 433,
+          "width": 1144,
+          "height": 501
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 40,
+          "xDriftPct": 0,
+          "yDriftPct": 0.053763440860215055,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.32661290322580644,
+          "centerDriftPx": 82
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:666f9033",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "rawPayload": {
+        "nodeId": "135:559",
+        "name": "Row",
+        "category": "cards",
+        "expected": {
+          "x": 817,
+          "y": 284,
+          "width": 570,
+          "height": 43
+        },
+        "actual": {
+          "x": 817,
+          "y": 284,
+          "width": 570,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:e6e87060",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "rawPayload": {
+        "nodeId": "135:560",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 817,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 817,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f39d19ce",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "rawPayload": {
+        "nodeId": "135:566",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 964,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 963,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": -1,
+          "yDriftPx": 0,
+          "xDriftPct": 0.007633587786259542,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:3709a38b",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "rawPayload": {
+        "nodeId": "135:572",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 1110,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 1110,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:45f21c59",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "rawPayload": {
+        "nodeId": "135:578",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 1257,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 1257,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b5da333b",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1092",
+        "name": "Line context",
+        "category": "other",
+        "expected": {
+          "x": 944,
+          "y": 114,
+          "width": 472,
+          "height": 101
+        },
+        "actual": {
+          "x": 944,
+          "y": 114,
+          "width": 472,
+          "height": 80
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.2079207920792079,
+          "centerDriftPx": 11
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ab7e1c5c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1093",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 961,
+          "y": 131,
+          "width": 438,
+          "height": 40
+        },
+        "actual": {
+          "x": 961,
+          "y": 131,
+          "width": 438,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 11
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:180183b3",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1094",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 961,
+          "y": 131,
+          "width": 75,
+          "height": 40
+        },
+        "actual": {
+          "x": 961,
+          "y": 131,
+          "width": 60,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0.2,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 13
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:084f8a78",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1099",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 1076,
+          "y": 131,
+          "width": 77,
+          "height": 40
+        },
+        "actual": {
+          "x": 1057,
+          "y": 131,
+          "width": 77,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": -19,
+          "yDriftPx": 0,
+          "xDriftPct": 0.24675324675324675,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 22
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ecc11ee5",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1102",
+        "name": "Spacer",
+        "category": "other",
+        "expected": {
+          "x": 1165,
+          "y": 131,
+          "width": 75,
+          "height": 40
+        },
+        "actual": {
+          "x": 1146,
+          "y": 131,
+          "width": 94,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": -19,
+          "yDriftPx": 0,
+          "xDriftPct": 0.25333333333333335,
+          "yDriftPct": 0,
+          "widthDriftPct": 0.25333333333333335,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 14
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1930eb36",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1103",
+        "name": "Pill/Superseded",
+        "category": "other",
+        "expected": {
+          "x": 1252,
+          "y": 140,
+          "width": 103,
+          "height": 22
+        },
+        "actual": {
+          "x": 1253,
+          "y": 135,
+          "width": 103,
+          "height": 12
+        },
+        "drift": {
+          "xDriftPx": 1,
+          "yDriftPx": -5,
+          "xDriftPct": 0.009708737864077669,
+          "yDriftPct": 0.22727272727272727,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.45454545454545453,
+          "centerDriftPx": 10
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:a6cdb63c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1115",
+        "name": "Alternates list",
+        "category": "other",
+        "expected": {
+          "x": 944,
+          "y": 332,
+          "width": 472,
+          "height": 607
+        },
+        "actual": {
+          "x": 944,
+          "y": 311,
+          "width": 472,
+          "height": 58
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -21,
+          "xDriftPct": 0,
+          "yDriftPct": 0.03459637561779242,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.9044481054365733,
+          "centerDriftPx": 296
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:7d38ec0a",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:1121",
+        "name": "ac:AC-2,AC-3 Alternate cards",
+        "category": "cards",
+        "expected": {
+          "x": 944,
+          "y": 366,
+          "width": 472,
+          "height": 573
+        },
+        "actual": {
+          "x": 944,
+          "y": 345,
+          "width": 472,
+          "height": 24
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -21,
+          "xDriftPct": 0,
+          "yDriftPct": 0.03664921465968586,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.9581151832460733,
+          "centerDriftPx": 296
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:68d26223",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:706",
+        "name": "Content",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 1367
+        },
+        "actual": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 1138
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.16752011704462327,
+          "centerDriftPx": 115
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:cba73ca6",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:729",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 943,
+          "y": 203,
+          "width": 440,
+          "height": 51
+        },
+        "actual": {
+          "x": 943,
+          "y": 185,
+          "width": 440,
+          "height": 87
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -18,
+          "xDriftPct": 0,
+          "yDriftPct": 0.35294117647058826,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.7058823529411765,
+          "centerDriftPx": 0
+        },
+        "severity": "minor",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f99a5ced",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:731",
+        "name": "Steps",
+        "category": "tabs/filter chips",
+        "expected": {
+          "x": 943,
+          "y": 230,
+          "width": 440,
+          "height": 24
+        },
+        "actual": {
+          "x": 943,
+          "y": 212,
+          "width": 440,
+          "height": 60
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -18,
+          "xDriftPct": 0,
+          "yDriftPct": 0.75,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.5,
+          "centerDriftPx": 0
+        },
+        "severity": "moderate",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:6133d9e6",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "rawPayload": {
+        "nodeId": "139:787",
+        "name": "Resolved Lines",
+        "category": "table wrapper",
+        "expected": {
+          "x": 280,
+          "y": 480,
+          "width": 1128,
+          "height": 816
+        },
+        "actual": {
+          "x": 280,
+          "y": 480,
+          "width": 1128,
+          "height": 587
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.2806372549019608,
+          "centerDriftPx": 115
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f1ebc168",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "rawPayload": {
+        "nodeId": "I180:143;179:176",
+        "name": "Spacer",
+        "category": "other",
+        "expected": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 637
+        },
+        "actual": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 489
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.23233908948194662,
+          "centerDriftPx": 74
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:214d3e93",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "rawPayload": {
+        "nodeId": "180:197",
+        "name": "Content",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 984
+        },
+        "actual": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 663
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.32621951219512196,
+          "centerDriftPx": 161
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:edfebad6",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "rawPayload": {
+        "nodeId": "180:290",
+        "name": "Approvals table",
+        "category": "table wrapper",
+        "expected": {
+          "x": 280,
+          "y": 458,
+          "width": 1128,
+          "height": 558
+        },
+        "actual": {
+          "x": 280,
+          "y": 458,
+          "width": 1128,
+          "height": 237
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.5752688172043011,
+          "centerDriftPx": 161
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    }
+  ],
+  "filterDecisions": [
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:557b748f",
+      "ruleId": "V39_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this candidate",
+      "evidence": {
+        "parentNodeId": "I128:3;174:24485",
+        "parentDisplay": "block"
+      },
+      "createdAt": "2026-12-10T17:03:33.187Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:f865068e",
+      "ruleId": "V39_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this candidate",
+      "evidence": {
+        "parentNodeId": "128:92",
+        "parentDisplay": "flex"
+      },
+      "createdAt": "2026-12-10T17:03:33.187Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:13b26995",
+      "ruleId": "V39_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this candidate",
+      "evidence": {
+        "parentNodeId": "I135:503;174:24485",
+        "parentDisplay": "block"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:46e7c218",
+      "ruleId": "V39_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this candidate",
+      "evidence": {
+        "parentNodeId": "I139:703;174:24485",
+        "parentDisplay": "block"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V39-IconTextStackingDetector:72f21c14",
+      "ruleId": "V39_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this candidate",
+      "evidence": {
+        "parentNodeId": "I180:143;174:24485",
+        "parentDisplay": "block"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1f3cf9df",
+      "ruleId": "ROOT_MIN_HEIGHT_FLOOR_BEHAVING_AS_DESIGNED",
+      "ruleVersion": "1.0.0",
+      "decision": "excluded",
+      "reason": "min-h-[900px] is a min-height floor on this screen's true page-root container (no real DOM-mapped ancestor exists above it) — real rendered height (958px) exceeding it reflects genuine, reachable page content beyond Figma's own single cropped canvas frame (900px), not a defect; the floor is behaving exactly as designed",
+      "evidence": {
+        "nodeId": "128:2"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:c320651c",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:3",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:3bca25f9",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "I128:3;179:176",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:86f3b093",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:40",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:34a7d877",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:55",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:a833423c",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:70",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:53639258",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:71",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1206880a",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:72",
+        "confidence": "medium"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:e2abc8c8",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:73",
+        "confidence": "medium"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1842f1df",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:85",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:4245fcfd",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:98",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ab494551",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:111",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b55d8136",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:112",
+        "confidence": "medium"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ce7069fa",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:119",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b570d162",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "128:166",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.188Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:666f9033",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "135:559",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:e6e87060",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "135:560",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f39d19ce",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "135:566",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:3709a38b",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "135:572",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:45f21c59",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "135:578",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b5da333b",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1092",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ab7e1c5c",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1093",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:180183b3",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1094",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:084f8a78",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1099",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ecc11ee5",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1102",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1930eb36",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1103",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:a6cdb63c",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1115",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:7d38ec0a",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:1121",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:68d26223",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:706",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:cba73ca6",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:729",
+        "confidence": "medium"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f99a5ced",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:731",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:6133d9e6",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "139:787",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f1ebc168",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "I180:143;179:176",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:214d3e93",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "180:197",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "rawFindingId": "raw:V48-ContainerHeightRepair:edfebad6",
+      "ruleId": "V48_NO_APPLICABLE_EXEMPTION",
+      "ruleVersion": "1.0.0",
+      "decision": "kept",
+      "reason": "no registered applicability exemption matched this entry",
+      "evidence": {
+        "nodeId": "180:290",
+        "confidence": "low"
+      },
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    }
+  ],
+  "actionableFindings": [
+    {
+      "actionableFindingId": "actionable:3eb091ef",
+      "rawFindingId": "raw:V39-IconTextStackingDetector:557b748f",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "parentNodeId": "I128:3;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I128:3;174:24486",
+        "textNodeId": "I128:3;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "filterDecisionIds": [
+        "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:97ab2517",
+      "rawFindingId": "raw:V39-IconTextStackingDetector:f865068e",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "parentNodeId": "128:92",
+        "parentName": "Row",
+        "iconNodeId": "128:94",
+        "textNodeId": "128:93",
+        "parentDisplay": "flex",
+        "parentAlignItems": "flex-end",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": true,
+        "visualCenterOffsetPx": 4,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Row\" has a real flex/align mechanism and the real measured icon-center-to-label-visual-center offset is 4.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "filterDecisionIds": [
+        "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:d9a3d96a",
+      "rawFindingId": "raw:V39-IconTextStackingDetector:13b26995",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "payload": {
+        "parentNodeId": "I135:503;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I135:503;174:24486",
+        "textNodeId": "I135:503;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "filterDecisionIds": [
+        "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:a07a0b4f",
+      "rawFindingId": "raw:V39-IconTextStackingDetector:46e7c218",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "parentNodeId": "I139:703;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I139:703;174:24486",
+        "textNodeId": "I139:703;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "filterDecisionIds": [
+        "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:3e9b169d",
+      "rawFindingId": "raw:V39-IconTextStackingDetector:72f21c14",
+      "gateId": "V39-IconTextStackingDetector",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "payload": {
+        "parentNodeId": "I180:143;174:24485",
+        "parentName": "Logo",
+        "iconNodeId": "I180:143;174:24486",
+        "textNodeId": "I180:143;174:24492",
+        "parentDisplay": "block",
+        "parentAlignItems": "normal",
+        "parentFlexDirection": "row",
+        "hasFlexAlignment": false,
+        "visualCenterOffsetPx": 0,
+        "severity": "moderate",
+        "confidence": "medium",
+        "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+      },
+      "filterDecisionIds": [
+        "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:5897d01b",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:c320651c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:3",
+        "name": "App shell",
+        "category": "other",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 248,
+          "height": 1161
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 248,
+          "height": 958
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.1748492678725237,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:73cac717",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:3bca25f9",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "I128:3;179:176",
+        "name": "Spacer",
+        "category": "other",
+        "expected": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 750
+        },
+        "actual": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 547
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.27066666666666667,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:56924d29",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:86f3b093",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:40",
+        "name": "Main",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 0,
+          "width": 1192,
+          "height": 1161
+        },
+        "actual": {
+          "x": 248,
+          "y": 0,
+          "width": 1192,
+          "height": 958
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.1748492678725237,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:c36b5ccb",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:34a7d877",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:55",
+        "name": "Content",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 1097
+        },
+        "actual": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 894
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.18505013673655424,
+          "centerDriftPx": 102
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:acaaf4c5",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:a833423c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:70",
+        "name": "KPIs",
+        "category": "cards",
+        "expected": {
+          "x": 272,
+          "y": 171,
+          "width": 1144,
+          "height": 129
+        },
+        "actual": {
+          "x": 272,
+          "y": 171,
+          "width": 1144,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:83b4c4cb",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:53639258",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:71",
+        "name": "ac:AC-3 AOG summary",
+        "category": "buttons",
+        "expected": {
+          "x": 272,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 272,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:07424b48",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1206880a",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:72",
+        "name": "Frame",
+        "category": "other",
+        "expected": {
+          "x": 273,
+          "y": 172,
+          "width": 4,
+          "height": 127
+        },
+        "actual": {
+          "x": 273,
+          "y": 172,
+          "width": 4,
+          "height": 167
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31496062992125984,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:037fca96",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:e2abc8c8",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:73",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 277,
+          "y": 172,
+          "width": 268,
+          "height": 127
+        },
+        "actual": {
+          "x": 277,
+          "y": 172,
+          "width": 268,
+          "height": 167
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31496062992125984,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:a11c7dce",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1842f1df",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:85",
+        "name": "KPI · Open RFQs",
+        "category": "buttons",
+        "expected": {
+          "x": 562,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 562,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:f4f8976a",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:4245fcfd",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:98",
+        "name": "KPI · Follow-ups",
+        "category": "buttons",
+        "expected": {
+          "x": 852,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 852,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:633fe78b",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ab494551",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:111",
+        "name": "KPI · Received today",
+        "category": "buttons",
+        "expected": {
+          "x": 1142,
+          "y": 171,
+          "width": 274,
+          "height": 129
+        },
+        "actual": {
+          "x": 1142,
+          "y": 171,
+          "width": 274,
+          "height": 169
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31007751937984496,
+          "centerDriftPx": 20
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:619aa55c",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b55d8136",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:112",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 1143,
+          "y": 172,
+          "width": 272,
+          "height": 127
+        },
+        "actual": {
+          "x": 1143,
+          "y": 172,
+          "width": 272,
+          "height": 167
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.31496062992125984,
+          "centerDriftPx": 20
+        },
+        "severity": "none",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:50caf8f9",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ce7069fa",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:119",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 1159,
+          "y": 220,
+          "width": 240,
+          "height": 40
+        },
+        "actual": {
+          "x": 1159,
+          "y": 220,
+          "width": 240,
+          "height": 32
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.2,
+          "centerDriftPx": 4
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:faa6e767",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b570d162",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/analyst-queue",
+      "payload": {
+        "nodeId": "128:166",
+        "name": "Queue table",
+        "category": "table wrapper",
+        "expected": {
+          "x": 272,
+          "y": 393,
+          "width": 1144,
+          "height": 744
+        },
+        "actual": {
+          "x": 272,
+          "y": 433,
+          "width": 1144,
+          "height": 501
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 40,
+          "xDriftPct": 0,
+          "yDriftPct": 0.053763440860215055,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.32661290322580644,
+          "centerDriftPx": 82
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:cdf86c45",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:666f9033",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "payload": {
+        "nodeId": "135:559",
+        "name": "Row",
+        "category": "cards",
+        "expected": {
+          "x": 817,
+          "y": 284,
+          "width": 570,
+          "height": 43
+        },
+        "actual": {
+          "x": 817,
+          "y": 284,
+          "width": 570,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:cf90330d",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:e6e87060",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "payload": {
+        "nodeId": "135:560",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 817,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 817,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:e974dde2",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f39d19ce",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "payload": {
+        "nodeId": "135:566",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 964,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 963,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": -1,
+          "yDriftPx": 0,
+          "xDriftPct": 0.007633587786259542,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:1b122d65",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:3709a38b",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "payload": {
+        "nodeId": "135:572",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 1110,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 1110,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:fcc7a1d3",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:45f21c59",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/edit-line",
+      "payload": {
+        "nodeId": "135:578",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 1257,
+          "y": 284,
+          "width": 131,
+          "height": 43
+        },
+        "actual": {
+          "x": 1257,
+          "y": 284,
+          "width": 131,
+          "height": 89
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.069767441860465,
+          "centerDriftPx": 23
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:f9febfcb",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:b5da333b",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1092",
+        "name": "Line context",
+        "category": "other",
+        "expected": {
+          "x": 944,
+          "y": 114,
+          "width": 472,
+          "height": 101
+        },
+        "actual": {
+          "x": 944,
+          "y": 114,
+          "width": 472,
+          "height": 80
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.2079207920792079,
+          "centerDriftPx": 11
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:c041eead",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ab7e1c5c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1093",
+        "name": "Row",
+        "category": "other",
+        "expected": {
+          "x": 961,
+          "y": 131,
+          "width": 438,
+          "height": 40
+        },
+        "actual": {
+          "x": 961,
+          "y": 131,
+          "width": 438,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 11
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:45d19926",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:180183b3",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1094",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 961,
+          "y": 131,
+          "width": 75,
+          "height": 40
+        },
+        "actual": {
+          "x": 961,
+          "y": 131,
+          "width": 60,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0.2,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 13
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:75105df0",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:084f8a78",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1099",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 1076,
+          "y": 131,
+          "width": 77,
+          "height": 40
+        },
+        "actual": {
+          "x": 1057,
+          "y": 131,
+          "width": 77,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": -19,
+          "yDriftPx": 0,
+          "xDriftPct": 0.24675324675324675,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 22
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:aa5b2fb6",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:ecc11ee5",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1102",
+        "name": "Spacer",
+        "category": "other",
+        "expected": {
+          "x": 1165,
+          "y": 131,
+          "width": 75,
+          "height": 40
+        },
+        "actual": {
+          "x": 1146,
+          "y": 131,
+          "width": 94,
+          "height": 19
+        },
+        "drift": {
+          "xDriftPx": -19,
+          "yDriftPx": 0,
+          "xDriftPct": 0.25333333333333335,
+          "yDriftPct": 0,
+          "widthDriftPct": 0.25333333333333335,
+          "heightDriftPct": 0.525,
+          "centerDriftPx": 14
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:a0313145",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:1930eb36",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1103",
+        "name": "Pill/Superseded",
+        "category": "other",
+        "expected": {
+          "x": 1252,
+          "y": 140,
+          "width": 103,
+          "height": 22
+        },
+        "actual": {
+          "x": 1253,
+          "y": 135,
+          "width": 103,
+          "height": 12
+        },
+        "drift": {
+          "xDriftPx": 1,
+          "yDriftPx": -5,
+          "xDriftPct": 0.009708737864077669,
+          "yDriftPct": 0.22727272727272727,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.45454545454545453,
+          "centerDriftPx": 10
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:fc37ecc0",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:a6cdb63c",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1115",
+        "name": "Alternates list",
+        "category": "other",
+        "expected": {
+          "x": 944,
+          "y": 332,
+          "width": 472,
+          "height": 607
+        },
+        "actual": {
+          "x": 944,
+          "y": 311,
+          "width": 472,
+          "height": 58
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -21,
+          "xDriftPct": 0,
+          "yDriftPct": 0.03459637561779242,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.9044481054365733,
+          "centerDriftPx": 296
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:c1a7d9a5",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:7d38ec0a",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:1121",
+        "name": "ac:AC-2,AC-3 Alternate cards",
+        "category": "cards",
+        "expected": {
+          "x": 944,
+          "y": 366,
+          "width": 472,
+          "height": 573
+        },
+        "actual": {
+          "x": 944,
+          "y": 345,
+          "width": 472,
+          "height": 24
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -21,
+          "xDriftPct": 0,
+          "yDriftPct": 0.03664921465968586,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.9581151832460733,
+          "centerDriftPx": 296
+        },
+        "severity": "minor",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:60be6a51",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:68d26223",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:706",
+        "name": "Content",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 1367
+        },
+        "actual": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 1138
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.16752011704462327,
+          "centerDriftPx": 115
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:7d0f2aae",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:cba73ca6",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:729",
+        "name": "Column",
+        "category": "other",
+        "expected": {
+          "x": 943,
+          "y": 203,
+          "width": 440,
+          "height": 51
+        },
+        "actual": {
+          "x": 943,
+          "y": 185,
+          "width": 440,
+          "height": 87
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -18,
+          "xDriftPct": 0,
+          "yDriftPct": 0.35294117647058826,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.7058823529411765,
+          "centerDriftPx": 0
+        },
+        "severity": "minor",
+        "confidence": "medium",
+        "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:64bf4d94",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f99a5ced",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:731",
+        "name": "Steps",
+        "category": "tabs/filter chips",
+        "expected": {
+          "x": 943,
+          "y": 230,
+          "width": 440,
+          "height": 24
+        },
+        "actual": {
+          "x": 943,
+          "y": 212,
+          "width": 440,
+          "height": 60
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": -18,
+          "xDriftPct": 0,
+          "yDriftPct": 0.75,
+          "widthDriftPct": 0,
+          "heightDriftPct": 1.5,
+          "centerDriftPx": 0
+        },
+        "severity": "moderate",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:bcb1358d",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:6133d9e6",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/alternates-panel",
+      "payload": {
+        "nodeId": "139:787",
+        "name": "Resolved Lines",
+        "category": "table wrapper",
+        "expected": {
+          "x": 280,
+          "y": 480,
+          "width": 1128,
+          "height": 816
+        },
+        "actual": {
+          "x": 280,
+          "y": 480,
+          "width": 1128,
+          "height": 587
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.2806372549019608,
+          "centerDriftPx": 115
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:f277cc4a",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:f1ebc168",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "payload": {
+        "nodeId": "I180:143;179:176",
+        "name": "Spacer",
+        "category": "other",
+        "expected": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 637
+        },
+        "actual": {
+          "x": 12,
+          "y": 353,
+          "width": 223,
+          "height": 489
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.23233908948194662,
+          "centerDriftPx": 74
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.190Z"
+    },
+    {
+      "actionableFindingId": "actionable:8bddd45b",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:214d3e93",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "payload": {
+        "nodeId": "180:197",
+        "name": "Content",
+        "category": "other",
+        "expected": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 984
+        },
+        "actual": {
+          "x": 248,
+          "y": 64,
+          "width": 1192,
+          "height": 663
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.32621951219512196,
+          "centerDriftPx": 161
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.191Z"
+    },
+    {
+      "actionableFindingId": "actionable:ef651175",
+      "rawFindingId": "raw:V48-ContainerHeightRepair:edfebad6",
+      "gateId": "V48-ContainerHeightRepair",
+      "projectEvidenceId": "Airbus-Quote-Processing-System",
+      "framework": "React",
+      "route": "/discount-approvals",
+      "payload": {
+        "nodeId": "180:290",
+        "name": "Approvals table",
+        "category": "table wrapper",
+        "expected": {
+          "x": 280,
+          "y": 458,
+          "width": 1128,
+          "height": 558
+        },
+        "actual": {
+          "x": 280,
+          "y": 458,
+          "width": 1128,
+          "height": 237
+        },
+        "drift": {
+          "xDriftPx": 0,
+          "yDriftPx": 0,
+          "xDriftPct": 0,
+          "yDriftPct": 0,
+          "widthDriftPct": 0,
+          "heightDriftPct": 0.5752688172043011,
+          "centerDriftPx": 161
+        },
+        "severity": "none",
+        "confidence": "low",
+        "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+        "disposition": null,
+        "repaired": false,
+        "simulation": null
+      },
+      "filterDecisionIds": [
+        "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+      ],
+      "createdAt": "2026-12-10T17:03:33.191Z"
+    }
+  ],
+  "canonicalClusters": [
+    {
+      "signature": "canonical:b8611284",
+      "members": [
+        {
+          "actionableFindingId": "actionable:3eb091ef",
+          "rawFindingId": "raw:V39-IconTextStackingDetector:557b748f",
+          "gateId": "V39-IconTextStackingDetector",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "parentNodeId": "I128:3;174:24485",
+            "parentName": "Logo",
+            "iconNodeId": "I128:3;174:24486",
+            "textNodeId": "I128:3;174:24492",
+            "parentDisplay": "block",
+            "parentAlignItems": "normal",
+            "parentFlexDirection": "row",
+            "hasFlexAlignment": false,
+            "visualCenterOffsetPx": 0,
+            "severity": "moderate",
+            "confidence": "medium",
+            "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+          },
+          "filterDecisionIds": [
+            "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "icon-text-alignment-block-parent"
+        },
+        {
+          "actionableFindingId": "actionable:97ab2517",
+          "rawFindingId": "raw:V39-IconTextStackingDetector:f865068e",
+          "gateId": "V39-IconTextStackingDetector",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "parentNodeId": "128:92",
+            "parentName": "Row",
+            "iconNodeId": "128:94",
+            "textNodeId": "128:93",
+            "parentDisplay": "flex",
+            "parentAlignItems": "flex-end",
+            "parentFlexDirection": "row",
+            "hasFlexAlignment": true,
+            "visualCenterOffsetPx": 4,
+            "severity": "moderate",
+            "confidence": "medium",
+            "evidence": "parent \"Row\" has a real flex/align mechanism and the real measured icon-center-to-label-visual-center offset is 4.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+          },
+          "filterDecisionIds": [
+            "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "icon-text-alignment-block-parent"
+        },
+        {
+          "actionableFindingId": "actionable:d9a3d96a",
+          "rawFindingId": "raw:V39-IconTextStackingDetector:13b26995",
+          "gateId": "V39-IconTextStackingDetector",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/edit-line",
+          "payload": {
+            "parentNodeId": "I135:503;174:24485",
+            "parentName": "Logo",
+            "iconNodeId": "I135:503;174:24486",
+            "textNodeId": "I135:503;174:24492",
+            "parentDisplay": "block",
+            "parentAlignItems": "normal",
+            "parentFlexDirection": "row",
+            "hasFlexAlignment": false,
+            "visualCenterOffsetPx": 0,
+            "severity": "moderate",
+            "confidence": "medium",
+            "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+          },
+          "filterDecisionIds": [
+            "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "icon-text-alignment-block-parent"
+        },
+        {
+          "actionableFindingId": "actionable:a07a0b4f",
+          "rawFindingId": "raw:V39-IconTextStackingDetector:46e7c218",
+          "gateId": "V39-IconTextStackingDetector",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "parentNodeId": "I139:703;174:24485",
+            "parentName": "Logo",
+            "iconNodeId": "I139:703;174:24486",
+            "textNodeId": "I139:703;174:24492",
+            "parentDisplay": "block",
+            "parentAlignItems": "normal",
+            "parentFlexDirection": "row",
+            "hasFlexAlignment": false,
+            "visualCenterOffsetPx": 0,
+            "severity": "moderate",
+            "confidence": "medium",
+            "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+          },
+          "filterDecisionIds": [
+            "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "icon-text-alignment-block-parent"
+        },
+        {
+          "actionableFindingId": "actionable:3e9b169d",
+          "rawFindingId": "raw:V39-IconTextStackingDetector:72f21c14",
+          "gateId": "V39-IconTextStackingDetector",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/discount-approvals",
+          "payload": {
+            "parentNodeId": "I180:143;174:24485",
+            "parentName": "Logo",
+            "iconNodeId": "I180:143;174:24486",
+            "textNodeId": "I180:143;174:24492",
+            "parentDisplay": "block",
+            "parentAlignItems": "normal",
+            "parentFlexDirection": "row",
+            "hasFlexAlignment": false,
+            "visualCenterOffsetPx": 0,
+            "severity": "moderate",
+            "confidence": "medium",
+            "evidence": "parent \"Logo\" has no real flex alignment mechanism (display: \"block\") and the real measured icon-center-to-label-visual-center offset is 0.0px — icon and label are not properly aligned against each other, independent of whether the group's own bounding box matches Figma"
+          },
+          "filterDecisionIds": [
+            "V39_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "icon-text-alignment-block-parent"
+        }
+      ]
+    },
+    {
+      "signature": "canonical:10ecfa9e",
+      "members": [
+        {
+          "actionableFindingId": "actionable:5897d01b",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:c320651c",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:3",
+            "name": "App shell",
+            "category": "other",
+            "expected": {
+              "x": 0,
+              "y": 0,
+              "width": 248,
+              "height": 1161
+            },
+            "actual": {
+              "x": 0,
+              "y": 0,
+              "width": 248,
+              "height": 958
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.1748492678725237,
+              "centerDriftPx": 102
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:73cac717",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:3bca25f9",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "I128:3;179:176",
+            "name": "Spacer",
+            "category": "other",
+            "expected": {
+              "x": 12,
+              "y": 353,
+              "width": 223,
+              "height": 750
+            },
+            "actual": {
+              "x": 12,
+              "y": 353,
+              "width": 223,
+              "height": 547
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.27066666666666667,
+              "centerDriftPx": 102
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:56924d29",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:86f3b093",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:40",
+            "name": "Main",
+            "category": "other",
+            "expected": {
+              "x": 248,
+              "y": 0,
+              "width": 1192,
+              "height": 1161
+            },
+            "actual": {
+              "x": 248,
+              "y": 0,
+              "width": 1192,
+              "height": 958
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.1748492678725237,
+              "centerDriftPx": 102
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:c36b5ccb",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:34a7d877",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:55",
+            "name": "Content",
+            "category": "other",
+            "expected": {
+              "x": 248,
+              "y": 64,
+              "width": 1192,
+              "height": 1097
+            },
+            "actual": {
+              "x": 248,
+              "y": 64,
+              "width": 1192,
+              "height": 894
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.18505013673655424,
+              "centerDriftPx": 102
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:acaaf4c5",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:a833423c",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:70",
+            "name": "KPIs",
+            "category": "cards",
+            "expected": {
+              "x": 272,
+              "y": 171,
+              "width": 1144,
+              "height": 129
+            },
+            "actual": {
+              "x": 272,
+              "y": 171,
+              "width": 1144,
+              "height": 169
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31007751937984496,
+              "centerDriftPx": 20
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:83b4c4cb",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:53639258",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:71",
+            "name": "ac:AC-3 AOG summary",
+            "category": "buttons",
+            "expected": {
+              "x": 272,
+              "y": 171,
+              "width": 274,
+              "height": 129
+            },
+            "actual": {
+              "x": 272,
+              "y": 171,
+              "width": 274,
+              "height": 169
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31007751937984496,
+              "centerDriftPx": 20
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:a11c7dce",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:1842f1df",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:85",
+            "name": "KPI · Open RFQs",
+            "category": "buttons",
+            "expected": {
+              "x": 562,
+              "y": 171,
+              "width": 274,
+              "height": 129
+            },
+            "actual": {
+              "x": 562,
+              "y": 171,
+              "width": 274,
+              "height": 169
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31007751937984496,
+              "centerDriftPx": 20
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:f4f8976a",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:4245fcfd",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:98",
+            "name": "KPI · Follow-ups",
+            "category": "buttons",
+            "expected": {
+              "x": 852,
+              "y": 171,
+              "width": 274,
+              "height": 129
+            },
+            "actual": {
+              "x": 852,
+              "y": 171,
+              "width": 274,
+              "height": 169
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31007751937984496,
+              "centerDriftPx": 20
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:633fe78b",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:ab494551",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:111",
+            "name": "KPI · Received today",
+            "category": "buttons",
+            "expected": {
+              "x": 1142,
+              "y": 171,
+              "width": 274,
+              "height": 129
+            },
+            "actual": {
+              "x": 1142,
+              "y": 171,
+              "width": 274,
+              "height": 169
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31007751937984496,
+              "centerDriftPx": 20
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:50caf8f9",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:ce7069fa",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:119",
+            "name": "Row",
+            "category": "other",
+            "expected": {
+              "x": 1159,
+              "y": 220,
+              "width": 240,
+              "height": 40
+            },
+            "actual": {
+              "x": 1159,
+              "y": 220,
+              "width": 240,
+              "height": 32
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.2,
+              "centerDriftPx": 4
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:faa6e767",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:b570d162",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:166",
+            "name": "Queue table",
+            "category": "table wrapper",
+            "expected": {
+              "x": 272,
+              "y": 393,
+              "width": 1144,
+              "height": 744
+            },
+            "actual": {
+              "x": 272,
+              "y": 433,
+              "width": 1144,
+              "height": 501
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 40,
+              "xDriftPct": 0,
+              "yDriftPct": 0.053763440860215055,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.32661290322580644,
+              "centerDriftPx": 82
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:cdf86c45",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:666f9033",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/edit-line",
+          "payload": {
+            "nodeId": "135:559",
+            "name": "Row",
+            "category": "cards",
+            "expected": {
+              "x": 817,
+              "y": 284,
+              "width": 570,
+              "height": 43
+            },
+            "actual": {
+              "x": 817,
+              "y": 284,
+              "width": 570,
+              "height": 89
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 1.069767441860465,
+              "centerDriftPx": 23
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:cf90330d",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:e6e87060",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/edit-line",
+          "payload": {
+            "nodeId": "135:560",
+            "name": "Row",
+            "category": "other",
+            "expected": {
+              "x": 817,
+              "y": 284,
+              "width": 131,
+              "height": 43
+            },
+            "actual": {
+              "x": 817,
+              "y": 284,
+              "width": 131,
+              "height": 89
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 1.069767441860465,
+              "centerDriftPx": 23
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:e974dde2",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:f39d19ce",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/edit-line",
+          "payload": {
+            "nodeId": "135:566",
+            "name": "Row",
+            "category": "other",
+            "expected": {
+              "x": 964,
+              "y": 284,
+              "width": 131,
+              "height": 43
+            },
+            "actual": {
+              "x": 963,
+              "y": 284,
+              "width": 131,
+              "height": 89
+            },
+            "drift": {
+              "xDriftPx": -1,
+              "yDriftPx": 0,
+              "xDriftPct": 0.007633587786259542,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 1.069767441860465,
+              "centerDriftPx": 23
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:1b122d65",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:3709a38b",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/edit-line",
+          "payload": {
+            "nodeId": "135:572",
+            "name": "Row",
+            "category": "other",
+            "expected": {
+              "x": 1110,
+              "y": 284,
+              "width": 131,
+              "height": 43
+            },
+            "actual": {
+              "x": 1110,
+              "y": 284,
+              "width": 131,
+              "height": 89
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 1.069767441860465,
+              "centerDriftPx": 23
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:fcc7a1d3",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:45f21c59",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/edit-line",
+          "payload": {
+            "nodeId": "135:578",
+            "name": "Row",
+            "category": "other",
+            "expected": {
+              "x": 1257,
+              "y": 284,
+              "width": 131,
+              "height": 43
+            },
+            "actual": {
+              "x": 1257,
+              "y": 284,
+              "width": 131,
+              "height": 89
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 1.069767441860465,
+              "centerDriftPx": 23
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:f9febfcb",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:b5da333b",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1092",
+            "name": "Line context",
+            "category": "other",
+            "expected": {
+              "x": 944,
+              "y": 114,
+              "width": 472,
+              "height": 101
+            },
+            "actual": {
+              "x": 944,
+              "y": 114,
+              "width": 472,
+              "height": 80
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.2079207920792079,
+              "centerDriftPx": 11
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:c041eead",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:ab7e1c5c",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1093",
+            "name": "Row",
+            "category": "other",
+            "expected": {
+              "x": 961,
+              "y": 131,
+              "width": 438,
+              "height": 40
+            },
+            "actual": {
+              "x": 961,
+              "y": 131,
+              "width": 438,
+              "height": 19
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.525,
+              "centerDriftPx": 11
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:45d19926",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:180183b3",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1094",
+            "name": "Column",
+            "category": "other",
+            "expected": {
+              "x": 961,
+              "y": 131,
+              "width": 75,
+              "height": 40
+            },
+            "actual": {
+              "x": 961,
+              "y": 131,
+              "width": 60,
+              "height": 19
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0.2,
+              "heightDriftPct": 0.525,
+              "centerDriftPx": 13
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:75105df0",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:084f8a78",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1099",
+            "name": "Column",
+            "category": "other",
+            "expected": {
+              "x": 1076,
+              "y": 131,
+              "width": 77,
+              "height": 40
+            },
+            "actual": {
+              "x": 1057,
+              "y": 131,
+              "width": 77,
+              "height": 19
+            },
+            "drift": {
+              "xDriftPx": -19,
+              "yDriftPx": 0,
+              "xDriftPct": 0.24675324675324675,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.525,
+              "centerDriftPx": 22
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:aa5b2fb6",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:ecc11ee5",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1102",
+            "name": "Spacer",
+            "category": "other",
+            "expected": {
+              "x": 1165,
+              "y": 131,
+              "width": 75,
+              "height": 40
+            },
+            "actual": {
+              "x": 1146,
+              "y": 131,
+              "width": 94,
+              "height": 19
+            },
+            "drift": {
+              "xDriftPx": -19,
+              "yDriftPx": 0,
+              "xDriftPct": 0.25333333333333335,
+              "yDriftPct": 0,
+              "widthDriftPct": 0.25333333333333335,
+              "heightDriftPct": 0.525,
+              "centerDriftPx": 14
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:a0313145",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:1930eb36",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1103",
+            "name": "Pill/Superseded",
+            "category": "other",
+            "expected": {
+              "x": 1252,
+              "y": 140,
+              "width": 103,
+              "height": 22
+            },
+            "actual": {
+              "x": 1253,
+              "y": 135,
+              "width": 103,
+              "height": 12
+            },
+            "drift": {
+              "xDriftPx": 1,
+              "yDriftPx": -5,
+              "xDriftPct": 0.009708737864077669,
+              "yDriftPct": 0.22727272727272727,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.45454545454545453,
+              "centerDriftPx": 10
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:fc37ecc0",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:a6cdb63c",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1115",
+            "name": "Alternates list",
+            "category": "other",
+            "expected": {
+              "x": 944,
+              "y": 332,
+              "width": 472,
+              "height": 607
+            },
+            "actual": {
+              "x": 944,
+              "y": 311,
+              "width": 472,
+              "height": 58
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": -21,
+              "xDriftPct": 0,
+              "yDriftPct": 0.03459637561779242,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.9044481054365733,
+              "centerDriftPx": 296
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:c1a7d9a5",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:7d38ec0a",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:1121",
+            "name": "ac:AC-2,AC-3 Alternate cards",
+            "category": "cards",
+            "expected": {
+              "x": 944,
+              "y": 366,
+              "width": 472,
+              "height": 573
+            },
+            "actual": {
+              "x": 944,
+              "y": 345,
+              "width": 472,
+              "height": 24
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": -21,
+              "xDriftPct": 0,
+              "yDriftPct": 0.03664921465968586,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.9581151832460733,
+              "centerDriftPx": 296
+            },
+            "severity": "minor",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:60be6a51",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:68d26223",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:706",
+            "name": "Content",
+            "category": "other",
+            "expected": {
+              "x": 248,
+              "y": 64,
+              "width": 1192,
+              "height": 1367
+            },
+            "actual": {
+              "x": 248,
+              "y": 64,
+              "width": 1192,
+              "height": 1138
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.16752011704462327,
+              "centerDriftPx": 115
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:64bf4d94",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:f99a5ced",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:731",
+            "name": "Steps",
+            "category": "tabs/filter chips",
+            "expected": {
+              "x": 943,
+              "y": 230,
+              "width": 440,
+              "height": 24
+            },
+            "actual": {
+              "x": 943,
+              "y": 212,
+              "width": 440,
+              "height": 60
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": -18,
+              "xDriftPct": 0,
+              "yDriftPct": 0.75,
+              "widthDriftPct": 0,
+              "heightDriftPct": 1.5,
+              "centerDriftPx": 0
+            },
+            "severity": "moderate",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:bcb1358d",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:6133d9e6",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:787",
+            "name": "Resolved Lines",
+            "category": "table wrapper",
+            "expected": {
+              "x": 280,
+              "y": 480,
+              "width": 1128,
+              "height": 816
+            },
+            "actual": {
+              "x": 280,
+              "y": 480,
+              "width": 1128,
+              "height": 587
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.2806372549019608,
+              "centerDriftPx": 115
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:f277cc4a",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:f1ebc168",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/discount-approvals",
+          "payload": {
+            "nodeId": "I180:143;179:176",
+            "name": "Spacer",
+            "category": "other",
+            "expected": {
+              "x": 12,
+              "y": 353,
+              "width": 223,
+              "height": 637
+            },
+            "actual": {
+              "x": 12,
+              "y": 353,
+              "width": 223,
+              "height": 489
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.23233908948194662,
+              "centerDriftPx": 74
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:8bddd45b",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:214d3e93",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/discount-approvals",
+          "payload": {
+            "nodeId": "180:197",
+            "name": "Content",
+            "category": "other",
+            "expected": {
+              "x": 248,
+              "y": 64,
+              "width": 1192,
+              "height": 984
+            },
+            "actual": {
+              "x": 248,
+              "y": 64,
+              "width": 1192,
+              "height": 663
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.32621951219512196,
+              "centerDriftPx": 161
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.191Z",
+          "defectShape": "container-height-repair-confidence-low"
+        },
+        {
+          "actionableFindingId": "actionable:ef651175",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:edfebad6",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/discount-approvals",
+          "payload": {
+            "nodeId": "180:290",
+            "name": "Approvals table",
+            "category": "table wrapper",
+            "expected": {
+              "x": 280,
+              "y": 458,
+              "width": 1128,
+              "height": 558
+            },
+            "actual": {
+              "x": 280,
+              "y": 458,
+              "width": 1128,
+              "height": 237
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.5752688172043011,
+              "centerDriftPx": 161
+            },
+            "severity": "none",
+            "confidence": "low",
+            "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.191Z",
+          "defectShape": "container-height-repair-confidence-low"
+        }
+      ]
+    },
+    {
+      "signature": "canonical:e93a25b5",
+      "members": [
+        {
+          "actionableFindingId": "actionable:07424b48",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:1206880a",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:72",
+            "name": "Frame",
+            "category": "other",
+            "expected": {
+              "x": 273,
+              "y": 172,
+              "width": 4,
+              "height": 127
+            },
+            "actual": {
+              "x": 273,
+              "y": 172,
+              "width": 4,
+              "height": 167
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31496062992125984,
+              "centerDriftPx": 20
+            },
+            "severity": "none",
+            "confidence": "medium",
+            "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-medium"
+        },
+        {
+          "actionableFindingId": "actionable:037fca96",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:e2abc8c8",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:73",
+            "name": "Column",
+            "category": "other",
+            "expected": {
+              "x": 277,
+              "y": 172,
+              "width": 268,
+              "height": 127
+            },
+            "actual": {
+              "x": 277,
+              "y": 172,
+              "width": 268,
+              "height": 167
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31496062992125984,
+              "centerDriftPx": 20
+            },
+            "severity": "none",
+            "confidence": "medium",
+            "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-medium"
+        },
+        {
+          "actionableFindingId": "actionable:619aa55c",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:b55d8136",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/analyst-queue",
+          "payload": {
+            "nodeId": "128:112",
+            "name": "Column",
+            "category": "other",
+            "expected": {
+              "x": 1143,
+              "y": 172,
+              "width": 272,
+              "height": 127
+            },
+            "actual": {
+              "x": 1143,
+              "y": 172,
+              "width": 272,
+              "height": 167
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": 0,
+              "xDriftPct": 0,
+              "yDriftPct": 0,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.31496062992125984,
+              "centerDriftPx": 20
+            },
+            "severity": "none",
+            "confidence": "medium",
+            "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-medium"
+        },
+        {
+          "actionableFindingId": "actionable:7d0f2aae",
+          "rawFindingId": "raw:V48-ContainerHeightRepair:cba73ca6",
+          "gateId": "V48-ContainerHeightRepair",
+          "projectEvidenceId": "Airbus-Quote-Processing-System",
+          "framework": "React",
+          "route": "/alternates-panel",
+          "payload": {
+            "nodeId": "139:729",
+            "name": "Column",
+            "category": "other",
+            "expected": {
+              "x": 943,
+              "y": 203,
+              "width": 440,
+              "height": 51
+            },
+            "actual": {
+              "x": 943,
+              "y": 185,
+              "width": 440,
+              "height": 87
+            },
+            "drift": {
+              "xDriftPx": 0,
+              "yDriftPx": -18,
+              "xDriftPct": 0,
+              "yDriftPct": 0.35294117647058826,
+              "widthDriftPct": 0,
+              "heightDriftPct": 0.7058823529411765,
+              "centerDriftPx": 0
+            },
+            "severity": "minor",
+            "confidence": "medium",
+            "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+            "disposition": null,
+            "repaired": false,
+            "simulation": null
+          },
+          "filterDecisionIds": [
+            "V48_NO_APPLICABLE_EXEMPTION@1.0.0"
+          ],
+          "createdAt": "2026-12-10T17:03:33.190Z",
+          "defectShape": "container-height-repair-confidence-medium"
+        }
+      ]
+    }
+  ],
+  "ownerShadowRecords": [],
+  "unsupportedGateRecords": []
+}

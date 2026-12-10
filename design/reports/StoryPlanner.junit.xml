@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="7" failures="0" skipped="0" time="264.61">
+  <testsuite name="StoryPlanner" tests="7" failures="0" skipped="0">
+    <testcase name="story-context-available" classname="StoryPlanner.story-context-available">
+    </testcase>
+    <testcase name="story-plan-produced" classname="StoryPlanner.story-plan-produced">
+    </testcase>
+    <testcase name="planning-memory-produced" classname="StoryPlanner.planning-memory-produced">
+    </testcase>
+    <testcase name="output-.story/story-plan.json" classname="StoryPlanner.output-.story/story-plan.json">
+    </testcase>
+    <testcase name="output-.story/story-plan.json-valid-json" classname="StoryPlanner.output-.story/story-plan.json-valid-json">
+    </testcase>
+    <testcase name="output-.projectmemory/planning-memory.json" classname="StoryPlanner.output-.projectmemory/planning-memory.json">
+    </testcase>
+    <testcase name="output-.projectmemory/planning-memory.json-valid-json" classname="StoryPlanner.output-.projectmemory/planning-memory.json-valid-json">
+    </testcase>
+  </testsuite>
+</testsuites>

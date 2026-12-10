@@ -1,0 +1,476 @@
+═══════════════════════════════════════════════════════════════════
+         UI COMPONENT AUDIT REPORT - COMPREHENSIVE ANALYSIS         
+═══════════════════════════════════════════════════════════════════
+
+Generated: 2026-12-10T16:24:01.805Z
+Framework: react
+
+─── SUMMARY ───
+Total Components: 73
+  ✓ Interactive: 31
+  ○ Non-interactive: 42
+  ⚠ Needs Attention: 2
+
+─── BUTTONS (28) ───
+
+1. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+2. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+3. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+4. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+5. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+6. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+     • Accessible
+
+7. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+8. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+9. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+10. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+11. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+12. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+13. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+14. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+15. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+16. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+17. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+18. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+19. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+20. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+21. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+22. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+23. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+24. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+25. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+
+26. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+   Conditions:
+     • Can be disabled
+
+27. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+   Conditions:
+     • Can be disabled
+
+28. button
+   Interactive: YES
+   Features:
+     • Has click handler
+     • Type: button
+   Conditions:
+     • Can be disabled
+
+─── ICONS (43) ───
+
+1. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+2. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+3. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+4. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+5. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+6. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+7. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+8. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+9. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+10. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+11. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+12. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+13. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+14. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+15. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+16. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+17. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+18. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+   Conditions:
+     • Calendar icon (should trigger date picker)
+
+19. icon
+   Interactive: YES
+   Features:
+     • Interactive (clickable)
+     • Accessible (has alt/aria-label)
+
+20. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+21. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+22. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+23. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+24. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+25. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+26. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+27. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+28. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+29. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+30. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+31. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+32. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+33. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+34. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+35. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+36. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+37. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+38. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+   ⚠ ISSUE: Missing alt text [LOW]
+
+39. icon
+   Interactive: YES
+   Features:
+     • Interactive (clickable)
+     • Accessible (has alt/aria-label)
+
+40. icon
+   Interactive: YES
+   Features:
+     • Interactive (clickable)
+   ⚠ ISSUE: Missing alt text [LOW]
+
+41. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+42. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+43. icon
+   Interactive: NO
+   Features:
+     • Decorative only
+     • Accessible (has alt/aria-label)
+
+─── LABELS (2) ───
+
+1. label
+   Interactive: NO
+   Features:
+     • Informational text
+
+2. label
+   Interactive: NO
+   Features:
+     • Informational text
+
+─── ISSUES REQUIRING ATTENTION ───
+1. [LOW] Icon #38
+   Type: icon
+   Issue: Missing alt text
+
+2. [LOW] Icon #40
+   Type: icon
+   Issue: Missing alt text
+
+═══════════════════════════════════════════════════════════════════
+                        END OF AUDIT REPORT                         
+═══════════════════════════════════════════════════════════════════

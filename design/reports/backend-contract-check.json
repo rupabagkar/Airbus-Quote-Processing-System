@@ -1,0 +1,313 @@
+{
+ "checkedAt": "2026-12-10T16:20:25.888Z",
+ "backendDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+ "started": true,
+ "startupError": null,
+ "endpoints": [
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+   "status": 404,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/discount-approvals/{approvalId}/decision",
+   "status": 404,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/rfqs",
+   "status": 201,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}/lines",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "PUT",
+   "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+   "status": 400,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "POST",
+   "path": "/api/v1/rfqs/{rfqId}/release",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/users/me/permissions",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/discount-approvals/summary",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}/aog-timer",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/summary",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/aog-pending",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  },
+  {
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}",
+   "status": 200,
+   "error": null,
+   "result": "ok"
+  }
+ ],
+ "summary": {
+  "ok": 18
+ },
+ "whileRunning": [
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "list",
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "search",
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "page",
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "sort",
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "filter:classification",
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "problems": [],
+   "skipped": true,
+   "note": "every record already shows \"RFQ\", so the filter cannot be told"
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "filter:priority",
+   "method": "GET",
+   "path": "/api/v1/rfqs",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "create",
+   "method": "POST",
+   "path": "/api/v1/rfqs",
+   "status": 201,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs",
+   "step": "get",
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}",
+   "status": 200,
+   "problems": [
+    "it lacks senderEmail, body, readableAttachments, attachments"
+   ],
+   "answer": "{\"success\":true,\"data\":{\"id\":\"1\",\"rfqId\":\"RFQ-2026-04790\",\"priority\":\"Routine\",\"aogIndicator\":\"Subject contains 'AOG'\",\"classification\":\"RFQ\",\"customerName\":\"Qatar Airways Technics\",\"subject\":\"RFQ: seals and O-rings kit, A350 fleet\",\"channel\":\"Mailbox\",\"receivedAt\":\"07:05 UTC\",\"status\":\"In Progress\",\"state\":\"Acknowledged\",\"acknowledgedAt\":\"2026-12-10T16:20:33.384949600Z\",\"withinTarget\":false,\"releasedAt\":\"2026-12-10T16:20:33.435218500Z\",\"releasedCount\":1,\"heldCount\":1}}"
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "list",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "search",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "page",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "sort",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "filter:status",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "filter:rfqId",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/discount-approvals",
+   "step": "filter:lineId",
+   "method": "GET",
+   "path": "/api/v1/discount-approvals",
+   "status": 200,
+   "problems": []
+  },
+  {
+   "resource": "/api/v1/rfqs/aog-pending",
+   "step": "list",
+   "method": "GET",
+   "path": "/api/v1/rfqs/aog-pending",
+   "status": 200,
+   "problems": [
+    "its rows lack partNumber, remainingSeconds"
+   ],
+   "answer": "{\"items\":[{\"id\":\"6\",\"rfqId\":\"RFQ-20261208-00421\",\"priority\":\"AOG\",\"aogIndicator\":\"Subject contains 'AOG'\",\"classification\":\"RFQ\",\"customerName\":\"Skyline Airways\",\"subject\":\"AOG - hydraulic pump quote needed\",\"channel\":\"CustomerPortal\",\"receivedAt\":\"2026-12-08T08:55:03Z\",\"status\":\"Captured\"}]}"
+  },
+  {
+   "resource": "/api/v1/rfqs/aog-pending",
+   "step": "page",
+   "method": "GET",
+   "path": "/api/v1/rfqs/aog-pending",
+   "status": 200,
+   "problems": [],
+   "skipped": true,
+   "note": "fewer than 2 records, so paging cannot be told"
+  },
+  {
+   "resource": "/api/v1/rfqs/aog-pending",
+   "step": "sort",
+   "method": "GET",
+   "path": "/api/v1/rfqs/aog-pending",
+   "status": 200,
+   "problems": [],
+   "skipped": true,
+   "note": "no field the records differ on, so the order cannot be told"
+  }
+ ],
+ "flowRepairs": [
+  {
+   "step": "get",
+   "method": "GET",
+   "path": "/api/v1/rfqs/{rfqId}",
+   "status": "unchanged",
+   "reason": "The shown regions only contain the pass-through controller method and a getRfqId() getter, so there is no visible source of senderEmail, body, readableAttachments or attachments values to add without editing the service or record outside the given regions.",
+   "files": []
+  },
+  {
+   "step": "list",
+   "method": "GET",
+   "path": "/api/v1/rfqs/aog-pending",
+   "status": "unchanged",
+   "reason": "The stored rfq records expose only id, rfqId, priority, aogIndicator, classification, customerName, subject, channel, receivedAt and status, so the regions hold no value or lookup for partNumber or remainingSeconds, and the only sample containing them sits on the untouchable long line.",
+   "files": []
+  }
+ ]
+}

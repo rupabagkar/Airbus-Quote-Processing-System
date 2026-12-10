@@ -1,0 +1,23 @@
+{
+  "ran": true,
+  "passed": 93,
+  "failed": 0,
+  "skipped": 0,
+  "duration": 27198,
+  "error": null,
+  "command": "mvnw test",
+  "framework": "spring-boot",
+  "coverage": {
+    "statements": 62.25,
+    "branches": 50.45,
+    "functions": 68.98,
+    "lines": 66,
+    "thresholdMet": false
+  },
+  "coverageThresholds": {
+    "statements": 90,
+    "branches": 80,
+    "functions": 90,
+    "lines": 90
+  }
+}

@@ -1,0 +1,490 @@
+[
+  {
+    "gateId": "V0-Scaffold",
+    "passed": true,
+    "timestamp": "2026-12-10T16:12:36.336Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V1",
+    "passed": true,
+    "timestamp": "2026-12-10T16:12:53.352Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V1.2",
+    "passed": true,
+    "timestamp": "2026-12-10T16:17:47.689Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V2-API",
+    "passed": true,
+    "timestamp": "2026-12-10T16:20:25.706Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V-Backend",
+    "passed": true,
+    "timestamp": "2026-12-10T16:20:47.209Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V2-UI",
+    "passed": true,
+    "timestamp": "2026-12-10T16:27:46.381Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V-Fresh",
+    "passed": true,
+    "timestamp": "2026-12-10T16:27:46.491Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V3",
+    "passed": true,
+    "timestamp": "2026-12-10T16:28:35.771Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V5-Repair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:28:35.791Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V8",
+    "passed": true,
+    "timestamp": "2026-12-10T16:28:42.807Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V-Standards",
+    "passed": true,
+    "timestamp": "2026-12-10T16:28:52.250Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V4",
+    "passed": true,
+    "timestamp": "2026-12-10T16:30:18.106Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V-Trace",
+    "passed": false,
+    "timestamp": "2026-12-10T16:30:18.765Z",
+    "escalated": false,
+    "failureCount": 6,
+    "warningCount": 83
+  },
+  {
+    "gateId": "V7",
+    "passed": true,
+    "timestamp": "2026-12-10T16:30:21.948Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V5-Visual",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:09.532Z",
+    "escalated": false,
+    "failureCount": 1,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V6",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:10.863Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V9",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:15.581Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V10-CSS",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:18.313Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V11-Build",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:22.258Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V12-Startup",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:28.238Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V13-Routes",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:28.562Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V14-Freshness",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:28.747Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 2
+  },
+  {
+    "gateId": "V15-LiveDomGeometry",
+    "passed": false,
+    "timestamp": "2026-12-10T16:31:37.732Z",
+    "escalated": false,
+    "failureCount": 1,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V16-RelativeGeometry",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:43.339Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V17-MacroLayout",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:47.505Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V19-RegionOwnershipDrift",
+    "passed": true,
+    "timestamp": "2026-12-10T16:31:58.037Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V32-RegionOwnershipReconciliation",
+    "passed": true,
+    "timestamp": "2026-12-10T16:32:03.606Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V20-LayoutIntentDiagnostics",
+    "passed": true,
+    "timestamp": "2026-12-10T16:32:03.974Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V21-HierarchyOrderDrift",
+    "passed": true,
+    "timestamp": "2026-12-10T16:32:09.538Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V22-SpacingFidelity",
+    "passed": true,
+    "timestamp": "2026-12-10T16:32:14.941Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V23-ZoomStability",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:23.116Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 2
+  },
+  {
+    "gateId": "V24-ProjectCorpusRegression",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:23.117Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V25-LayoutOwnership",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:31.175Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V18-InteractiveComponentReadiness",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:33.020Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V31-LayoutOwnershipRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:40.419Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 3
+  },
+  {
+    "gateId": "V26-ActiveScreenStateBoundary",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:44.898Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V27-AssetResolution",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:45.338Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V28-ContainerLeafCollapse",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:45.630Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V46-StructuralCompleteness",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:46.111Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V47-InteractionAudit",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:46.901Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V29-IconFidelity",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:53.153Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 0
+  },
+  {
+    "gateId": "V30-ComponentPositionRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:55.708Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V48-ContainerHeightRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:33:57.848Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V49-RepeatedRowHeightRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:00.421Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V50-VisualFidelityRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:11.983Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V39-IconTextStackingDetector",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:12.381Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V40-RowVariantStructureDetector",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:12.381Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V51-IconTextStackingRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:12.660Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V43-PaginationOwnershipDetector",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:13.357Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V42-ComponentIntentDriftDetector",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:13.948Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V44-InterSectionSpacingDetector",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:14.265Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V52-InterSectionSpacingRepair",
+    "passed": true,
+    "timestamp": "2026-12-10T16:34:14.287Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V45-InteractionReadinessValidator",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.499Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V33-VisualDeltaEngine",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.518Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V34-LLMDeltaClassifier",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.519Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V35-LLMRepairPlanner",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.521Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V36-LLMPatchCandidateGenerator",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.531Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V37-PatchValidation",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.532Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V38-RepairEffectivenessLearning",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.543Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V41-LLMControlledPatchExecution",
+    "passed": true,
+    "timestamp": "2026-12-10T16:35:59.553Z",
+    "escalated": false,
+    "failureCount": 0,
+    "warningCount": 1
+  },
+  {
+    "gateId": "V5-Visual",
+    "passed": true,
+    "timestamp": "2026-12-10T16:45:13.515Z",
+    "escalated": false,
+    "failureCount": 1,
+    "warningCount": 1
+  }
+]

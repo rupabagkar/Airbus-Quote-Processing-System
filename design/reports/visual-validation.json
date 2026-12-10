@@ -1,0 +1,1686 @@
+{
+  "generatedAt": "2026-12-10T16:45:13.241Z",
+  "summary": {
+    "totalScreens": 9,
+    "validated": 4,
+    "passing": 0,
+    "failing": 4,
+    "severe": 0,
+    "skipped": 0,
+    "excludedNonPage": 0,
+    "identityErrors": 0,
+    "averageFidelityScore": 0.9238,
+    "unscoredByReason": {
+      "not compared: opens /analyst-queue (needs an earlier step there)": 5
+    },
+    "fidelityThreshold": 0.99,
+    "overallStatus": "warn",
+    "assetDownloadHealth": null
+  },
+  "screens": [
+    {
+      "screenId": "figma-128-2",
+      "screenName": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "pageComponent": "AnalystQueuePage",
+      "status": "fail",
+      "measurement": "scored",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": 0.0938,
+      "fidelityScore": 0.9062,
+      "renderedScreenshot": "design/screenshots/rendered/AnalystQueuePage.png",
+      "diffImage": "design/screenshots/rendered/AnalystQueuePage-diff.png",
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "textChecks": {
+        "total": 143,
+        "passed": 21,
+        "failed": [
+          {
+            "nodeId": "I128:3;174:25659",
+            "text": "Settings",
+            "reasons": [
+              "position off by 0,-90px"
+            ]
+          },
+          {
+            "nodeId": "128:91",
+            "text": "Open RFQs",
+            "reasons": [
+              "position off by 0,20px"
+            ]
+          },
+          {
+            "nodeId": "128:93",
+            "text": "47",
+            "reasons": [
+              "position off by 0,20px"
+            ]
+          },
+          {
+            "nodeId": "128:97",
+            "text": "RFQ filter · 2 pages of 25",
+            "reasons": [
+              "position off by 0,20px"
+            ]
+          },
+          {
+            "nodeId": "128:104",
+            "text": "Follow-ups",
+            "reasons": [
+              "position off by 0,20px"
+            ]
+          },
+          {
+            "nodeId": "128:106",
+            "text": "9",
+            "reasons": [
+              "position off by 0,20px"
+            ]
+          },
+          {
+            "nodeId": "128:110",
+            "text": "2 waiting over 2 h",
+            "reasons": [
+              "position off by 0,20px"
+            ]
+          },
+          {
+            "nodeId": "128:127",
+            "text": "Classification",
+            "reasons": [
+              "position off by 0,40px"
+            ]
+          },
+          {
+            "nodeId": "128:130",
+            "text": "All",
+            "reasons": [
+              "position off by 0,40px"
+            ]
+          },
+          {
+            "nodeId": "128:131",
+            "text": "71",
+            "reasons": [
+              "position off by 0,40px"
+            ]
+          },
+          {
+            "nodeId": "163:1935",
+            "text": "✓",
+            "reasons": [
+              "position off by 0,40px"
+            ]
+          },
+          {
+            "nodeId": "128:133",
+            "text": "RFQ",
+            "reasons": [
+              "position off by -2,40px"
+            ]
+          },
+          {
+            "nodeId": "128:134",
+            "text": "47",
+            "reasons": [
+              "position off by -2,40px"
+            ]
+          },
+          {
+            "nodeId": "I181:5124;128:136",
+            "text": "Follow-up",
+            "reasons": [
+              "position off by -2,40px"
+            ]
+          },
+          {
+            "nodeId": "I181:5124;128:137",
+            "text": "9",
+            "reasons": [
+              "position off by -2,40px"
+            ]
+          },
+          {
+            "nodeId": "I181:5134;128:139",
+            "text": "Non-RFQ",
+            "reasons": [
+              "position off by -2,40px"
+            ]
+          },
+          {
+            "nodeId": "I181:5134;128:140",
+            "text": "15",
+            "reasons": [
+              "position off by -2,40px"
+            ]
+          },
+          {
+            "nodeId": "I128:142;127:725",
+            "text": "Search customer, subject or RFQ ID",
+            "reasons": [
+              "position off by -23,40px"
+            ]
+          },
+          {
+            "nodeId": "I128:157;127:390",
+            "text": "Clear filters",
+            "reasons": [
+              "position off by 1,40px"
+            ]
+          },
+          {
+            "nodeId": "128:207",
+            "text": "AOG requests (3) · Acknowledge within 15 min",
+            "reasons": [
+              "position off by 0,40px"
+            ]
+          },
+          {
+            "nodeId": "160:2309",
+            "text": "Acknowledge in",
+            "reasons": [
+              "position off by 0,40px",
+              "colour rgb(199,28,28), design rgb(255,255,255)"
+            ]
+          },
+          {
+            "nodeId": "128:225",
+            "text": "01:12",
+            "reasons": [
+              "position off by 753,40px",
+              "colour rgb(199,28,28), design rgb(255,255,255)"
+            ]
+          },
+          {
+            "nodeId": "128:238",
+            "text": "A320 grounded (MSN 5521)",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:240",
+            "text": "Lufthansa Technik · P/N D23189000-5",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "I128:252;127:765",
+            "text": "New",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:229",
+            "text": "RFQ-2026-04812",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "I128:256;127:120",
+            "text": "Open RFQ",
+            "reasons": [
+              "position off by 751,40px"
+            ]
+          },
+          {
+            "nodeId": "160:2318",
+            "text": "Acknowledge in",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:281",
+            "text": "06:12",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:294",
+            "text": "A321neo brake assembly",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:296",
+            "text": "easyJet Engineering",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "I128:308;127:765",
+            "text": "New",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:285",
+            "text": "RFQ-2026-04815",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "I128:312;127:120",
+            "text": "Open RFQ",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "160:2323",
+            "text": "Acknowledge in",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:335",
+            "text": "12:40",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:348",
+            "text": "2-stage fuel pump",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:350",
+            "text": "Air France Industries",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "I128:362;127:771",
+            "text": "Needs Review",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "128:339",
+            "text": "RFQ-2026-04817",
+            "reasons": [
+              "not found on the page"
+            ]
+          }
+        ]
+      },
+      "pixelOnlyFidelityScore": 0.896,
+      "error": null,
+      "note": null,
+      "structuralVerdict": "pass",
+      "structuralFindings": [
+        {
+          "type": "text_contrast",
+          "checked": 86,
+          "needsReview": 1,
+          "count": 6,
+          "samples": [
+            {
+              "text": "MS",
+              "nodeId": "I128:41;179:185",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Priority",
+              "nodeId": "128:177",
+              "foreground": "#0072ce",
+              "background": "#edf5f9",
+              "ratio": 4.43,
+              "required": 4.5
+            },
+            {
+              "text": "Open RFQ",
+              "nodeId": "I128:419;127:300",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Open RFQ",
+              "nodeId": "I128:419;127:300",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Open RFQ",
+              "nodeId": "I128:419;127:300",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "1",
+              "nodeId": "I128:627;127:300",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            }
+          ]
+        }
+      ],
+      "structuralDimensions": {
+        "overlapStatus": {
+          "status": "pass",
+          "totalOverlaps": 0,
+          "validOverlayCount": 0,
+          "invalidCollisionCount": 0,
+          "unclassifiedCount": 0,
+          "findings": []
+        },
+        "containerPresence": null
+      }
+    },
+    {
+      "screenId": "figma-131-2",
+      "screenName": "02 · RFQ Detail",
+      "route": "/rfq-detail",
+      "pageComponent": "RfqDetailPage",
+      "status": "redirected",
+      "measurement": "not compared: opens /analyst-queue (needs an earlier step there)",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": null,
+      "fidelityScore": null,
+      "renderedScreenshot": "design/screenshots/rendered/RfqDetailPage.png",
+      "diffImage": null,
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "error": null,
+      "note": "Opening /rfq-detail went to /analyst-queue: the page needs an earlier step (for example a record chosen on that screen), so its own look was not captured.",
+      "structuralVerdict": null,
+      "structuralFindings": [],
+      "structuralDimensions": null
+    },
+    {
+      "screenId": "figma-135-2",
+      "screenName": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "pageComponent": "ExtractedLinesPage",
+      "status": "redirected",
+      "measurement": "not compared: opens /analyst-queue (needs an earlier step there)",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": null,
+      "fidelityScore": null,
+      "renderedScreenshot": "design/screenshots/rendered/ExtractedLinesPage.png",
+      "diffImage": null,
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "error": null,
+      "note": "Opening /extracted-lines went to /analyst-queue: the page needs an earlier step (for example a record chosen on that screen), so its own look was not captured.",
+      "structuralVerdict": null,
+      "structuralFindings": [],
+      "structuralDimensions": null
+    },
+    {
+      "screenId": "figma-135-501",
+      "screenName": "03 · Edit Line",
+      "route": "/edit-line",
+      "pageComponent": "EditLinePage",
+      "status": "fail",
+      "measurement": "scored",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": 0.0364,
+      "fidelityScore": 0.9636,
+      "renderedScreenshot": "design/screenshots/rendered/EditLinePage.png",
+      "diffImage": "design/screenshots/rendered/EditLinePage-diff.png",
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "textChecks": {
+        "total": 144,
+        "passed": 44,
+        "failed": [
+          {
+            "nodeId": "I135:503;174:25659",
+            "text": "Settings",
+            "reasons": [
+              "position off by 0,10px"
+            ]
+          },
+          {
+            "nodeId": "135:564",
+            "text": "12",
+            "reasons": [
+              "position off by 0,23px"
+            ]
+          },
+          {
+            "nodeId": "135:565",
+            "text": "lines extracted",
+            "reasons": [
+              "position off by 0,23px"
+            ]
+          },
+          {
+            "nodeId": "135:570",
+            "text": "3",
+            "reasons": [
+              "position off by 0,23px"
+            ]
+          },
+          {
+            "nodeId": "135:571",
+            "text": "Needs Review",
+            "reasons": [
+              "position off by 0,23px"
+            ]
+          },
+          {
+            "nodeId": "135:576",
+            "text": "9",
+            "reasons": [
+              "position off by 0,23px"
+            ]
+          },
+          {
+            "nodeId": "135:577",
+            "text": "Confirmed",
+            "reasons": [
+              "position off by 0,23px"
+            ]
+          },
+          {
+            "nodeId": "135:583",
+            "text": "85%",
+            "reasons": [
+              "position off by -46,46px"
+            ]
+          },
+          {
+            "nodeId": "135:584",
+            "text": "Review threshold",
+            "reasons": [
+              "position off by -46,46px"
+            ]
+          },
+          {
+            "nodeId": "135:587",
+            "text": "9 of 12 lines confirmed",
+            "reasons": [
+              "position off by 0,46px"
+            ]
+          },
+          {
+            "nodeId": "135:588",
+            "text": "3 left before Part Resolution",
+            "reasons": [
+              "position off by 2,45px"
+            ]
+          },
+          {
+            "nodeId": "135:593",
+            "text": "Review Status",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "135:597",
+            "text": "All",
+            "reasons": [
+              "position off by -1,19px"
+            ]
+          },
+          {
+            "nodeId": "135:599",
+            "text": "Needs Review (3)",
+            "reasons": [
+              "position off by -1,19px"
+            ]
+          },
+          {
+            "nodeId": "135:601",
+            "text": "Confirmed (9)",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "135:606",
+            "text": "Sorted by Line ↑",
+            "reasons": [
+              "position off by 5,19px"
+            ]
+          },
+          {
+            "nodeId": "135:608",
+            "text": "Showing 1–10 of 12 lines",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "135:613",
+            "text": "Line",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:617",
+            "text": "Part Number",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:620",
+            "text": "Quantity",
+            "reasons": [
+              "position off by 14,19px"
+            ]
+          },
+          {
+            "nodeId": "135:623",
+            "text": "Confidence Score",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "135:626",
+            "text": "Review Status",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "135:634",
+            "text": "1",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:636",
+            "text": "D5326001000100",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:638",
+            "text": "2 EA",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "135:641",
+            "text": "98%",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "I135:645;127:768",
+            "text": "Confirmed",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "I135:647;127:390",
+            "text": "Edit",
+            "reasons": [
+              "position off by 1,19px"
+            ]
+          },
+          {
+            "nodeId": "135:651",
+            "text": "2",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:653",
+            "text": "3214552-2",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:654",
+            "text": "Email also mentions \"-3\"",
+            "reasons": [
+              "position off by -4,19px"
+            ]
+          },
+          {
+            "nodeId": "135:656",
+            "text": "4 EA",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "135:659",
+            "text": "62%",
+            "reasons": [
+              "position off by 0,19px"
+            ]
+          },
+          {
+            "nodeId": "I135:663;127:771",
+            "text": "Needs Review",
+            "reasons": [
+              "position off by 0,18px"
+            ]
+          },
+          {
+            "nodeId": "I135:665;127:300",
+            "text": "Edit",
+            "reasons": [
+              "position off by 1,18px"
+            ]
+          },
+          {
+            "nodeId": "135:669",
+            "text": "3",
+            "reasons": [
+              "position off by -4,18px"
+            ]
+          },
+          {
+            "nodeId": "135:671",
+            "text": "MS21042L3",
+            "reasons": [
+              "position off by -4,18px"
+            ]
+          },
+          {
+            "nodeId": "135:673",
+            "text": "50 EA",
+            "reasons": [
+              "position off by 0,18px"
+            ]
+          },
+          {
+            "nodeId": "135:676",
+            "text": "95%",
+            "reasons": [
+              "position off by 0,18px"
+            ]
+          },
+          {
+            "nodeId": "I135:680;127:768",
+            "text": "Confirmed",
+            "reasons": [
+              "position off by 0,17px"
+            ]
+          }
+        ]
+      },
+      "pixelOnlyFidelityScore": 0.9525,
+      "error": null,
+      "note": null,
+      "structuralVerdict": "pass",
+      "structuralFindings": [
+        {
+          "type": "text_contrast",
+          "checked": 16,
+          "needsReview": 0,
+          "count": 1,
+          "samples": [
+            {
+              "text": "·",
+              "nodeId": "135:837",
+              "foreground": "#a65c00",
+              "background": "#fcf0e0",
+              "ratio": 4.5,
+              "required": 4.5
+            }
+          ]
+        }
+      ],
+      "structuralDimensions": {
+        "overlapStatus": {
+          "status": "pass",
+          "totalOverlaps": 0,
+          "validOverlayCount": 0,
+          "invalidCollisionCount": 0,
+          "unclassifiedCount": 0,
+          "findings": []
+        },
+        "containerPresence": null
+      }
+    },
+    {
+      "screenId": "figma-139-142",
+      "screenName": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "pageComponent": "PartResolutionPage",
+      "status": "redirected",
+      "measurement": "not compared: opens /analyst-queue (needs an earlier step there)",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": null,
+      "fidelityScore": null,
+      "renderedScreenshot": "design/screenshots/rendered/PartResolutionPage.png",
+      "diffImage": null,
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "error": null,
+      "note": "Opening /part-resolution went to /analyst-queue: the page needs an earlier step (for example a record chosen on that screen), so its own look was not captured.",
+      "structuralVerdict": null,
+      "structuralFindings": [],
+      "structuralDimensions": null
+    },
+    {
+      "screenId": "figma-139-701",
+      "screenName": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "pageComponent": "AlternatesPanelPage",
+      "status": "fail",
+      "measurement": "scored",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": 0.0378,
+      "fidelityScore": 0.9622,
+      "renderedScreenshot": "design/screenshots/rendered/AlternatesPanelPage.png",
+      "diffImage": "design/screenshots/rendered/AlternatesPanelPage-diff.png",
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "textChecks": {
+        "total": 183,
+        "passed": 75,
+        "failed": [
+          {
+            "nodeId": "139:1086",
+            "text": "Line 5 · Valve, Pressure Regulating, Bleed Air",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1096",
+            "text": "3291238-4",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1100",
+            "text": "Quoted",
+            "reasons": [
+              "position off by -19,0px"
+            ]
+          },
+          {
+            "nodeId": "139:1101",
+            "text": "3291238-6",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "I139:1103;127:771",
+            "text": "Superseded",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1106",
+            "text": "Qty 1",
+            "reasons": [
+              "position off by 1,-11px"
+            ]
+          },
+          {
+            "nodeId": "139:1107",
+            "text": "RFQ-2026-04817 · Nordvik Air · A320neo fleet (14 aircraft)",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1113",
+            "text": "Fleet-approved alternates only",
+            "reasons": [
+              "position off by 0,-21px"
+            ]
+          },
+          {
+            "nodeId": "139:1114",
+            "text": "Showing only alternates approved for Nordvik Air · A320neo f",
+            "reasons": [
+              "position off by 0,-21px"
+            ]
+          },
+          {
+            "nodeId": "139:1117",
+            "text": "3 approved alternates",
+            "reasons": [
+              "position off by 0,-21px"
+            ]
+          },
+          {
+            "nodeId": "I139:1118;127:765",
+            "text": "A320neo · 14 aircraft",
+            "reasons": [
+              "position off by 1,-21px"
+            ]
+          },
+          {
+            "nodeId": "139:1125",
+            "text": "Part Number",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1126",
+            "text": "3291238-5",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1131",
+            "text": "Description",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1132",
+            "text": "Valve, Pressure Regulating, Bleed Air (Mod B)",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1134",
+            "text": "Approval Reference",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1138",
+            "text": "Airbus SB A320-36-1078",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1142",
+            "text": "Fleet approved",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1146",
+            "text": "Part Number",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1147",
+            "text": "3291238-6A",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1152",
+            "text": "Description",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1153",
+            "text": "Valve, Pressure Regulating, Bleed Air – Repaired Exchange",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1155",
+            "text": "Approval Reference",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1159",
+            "text": "Nordvik Air EO-36-2026-014",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1163",
+            "text": "Fleet approved",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1167",
+            "text": "Part Number",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1168",
+            "text": "PRV2110-7",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1173",
+            "text": "Description",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1174",
+            "text": "Valve Assembly, Pressure Regulating (PMA)",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1176",
+            "text": "Approval Reference",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1180",
+            "text": "EASA PMA 10067841 / IPC 36-11-41",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:1184",
+            "text": "Fleet approved",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:730",
+            "text": "Quote progress",
+            "reasons": [
+              "position off by 0,-18px"
+            ]
+          },
+          {
+            "nodeId": "139:735",
+            "text": "Extracted Lines",
+            "reasons": [
+              "position off by 0,-18px"
+            ]
+          },
+          {
+            "nodeId": "139:739",
+            "text": "2",
+            "reasons": [
+              "position off by 73,-18px"
+            ]
+          },
+          {
+            "nodeId": "139:740",
+            "text": "Part Resolution",
+            "reasons": [
+              "position off by 73,-18px"
+            ]
+          },
+          {
+            "nodeId": "139:744",
+            "text": "3",
+            "reasons": [
+              "position off by -306,18px"
+            ]
+          },
+          {
+            "nodeId": "139:745",
+            "text": "Availability & Pricing",
+            "reasons": [
+              "position off by -306,18px"
+            ]
+          },
+          {
+            "nodeId": "139:800",
+            "text": "12",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "139:804",
+            "text": "7",
+            "reasons": [
+              "not found on the page"
+            ]
+          }
+        ]
+      },
+      "pixelOnlyFidelityScore": 0.9501,
+      "error": null,
+      "note": null,
+      "structuralVerdict": "pass",
+      "structuralFindings": [
+        {
+          "type": "text_contrast",
+          "checked": 12,
+          "needsReview": 0,
+          "count": 2,
+          "samples": [
+            {
+              "text": "Fleet-approved alternates only",
+              "nodeId": "139:1113",
+              "foreground": "#00b8e0",
+              "background": "#e0f6fb",
+              "ratio": 2.1,
+              "required": 4.5
+            },
+            {
+              "text": "A320neo · 14 aircraft",
+              "nodeId": "I139:1118;127:765",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            }
+          ]
+        }
+      ],
+      "structuralDimensions": {
+        "overlapStatus": {
+          "status": "pass",
+          "totalOverlaps": 0,
+          "validOverlayCount": 0,
+          "invalidCollisionCount": 0,
+          "unclassifiedCount": 0,
+          "findings": []
+        },
+        "containerPresence": null
+      }
+    },
+    {
+      "screenId": "figma-176-941",
+      "screenName": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "pageComponent": "AvailabilityPricingPage",
+      "status": "redirected",
+      "measurement": "not compared: opens /analyst-queue (needs an earlier step there)",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": null,
+      "fidelityScore": null,
+      "renderedScreenshot": "design/screenshots/rendered/AvailabilityPricingPage.png",
+      "diffImage": null,
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "error": null,
+      "note": "Opening /availability-pricing went to /analyst-queue: the page needs an earlier step (for example a record chosen on that screen), so its own look was not captured.",
+      "structuralVerdict": null,
+      "structuralFindings": [],
+      "structuralDimensions": null
+    },
+    {
+      "screenId": "figma-180-142",
+      "screenName": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "pageComponent": "DiscountApprovalsPage",
+      "status": "fail",
+      "measurement": "scored",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": 0.1369,
+      "fidelityScore": 0.8631,
+      "renderedScreenshot": "design/screenshots/rendered/DiscountApprovalsPage.png",
+      "diffImage": "design/screenshots/rendered/DiscountApprovalsPage-diff.png",
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "textChecks": {
+        "total": 136,
+        "passed": 67,
+        "failed": [
+          {
+            "nodeId": "I180:143;174:25659",
+            "text": "Settings",
+            "reasons": [
+              "position off by 0,-6px"
+            ]
+          },
+          {
+            "nodeId": "180:250",
+            "text": "Approved today",
+            "reasons": [
+              "position off by -5,0px"
+            ]
+          },
+          {
+            "nodeId": "180:251",
+            "text": "4",
+            "reasons": [
+              "position off by -5,0px"
+            ]
+          },
+          {
+            "nodeId": "180:256",
+            "text": "Rejected today",
+            "reasons": [
+              "position off by -6,0px"
+            ]
+          },
+          {
+            "nodeId": "180:257",
+            "text": "1",
+            "reasons": [
+              "position off by -7,0px"
+            ]
+          },
+          {
+            "nodeId": "180:295",
+            "text": "RFQ",
+            "reasons": [
+              "position off by -4,0px"
+            ]
+          },
+          {
+            "nodeId": "180:297",
+            "text": "Customer",
+            "reasons": [
+              "position off by -4,0px"
+            ]
+          },
+          {
+            "nodeId": "180:303",
+            "text": "Contract\nDiscount %",
+            "reasons": [
+              "position off by 12,0px",
+              "1 line(s), design 2"
+            ]
+          },
+          {
+            "nodeId": "180:307",
+            "text": "Requested\nDiscount %",
+            "reasons": [
+              "position off by 12,0px",
+              "1 line(s), design 2"
+            ]
+          },
+          {
+            "nodeId": "180:325",
+            "text": "RFQ-2026-04817",
+            "reasons": [
+              "position off by -4,11px"
+            ]
+          },
+          {
+            "nodeId": "180:326",
+            "text": "Line 3 · from pricing",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:328",
+            "text": "Lufthansa Technik AG",
+            "reasons": [
+              "position off by -4,0px"
+            ]
+          },
+          {
+            "nodeId": "180:339",
+            "text": "+6.5 pts",
+            "reasons": [
+              "position off by 41,0px"
+            ]
+          },
+          {
+            "nodeId": "180:340",
+            "text": "18.5%",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:344",
+            "text": "09 Dec 2026, 07:42",
+            "reasons": [
+              "position off by 0,8px"
+            ]
+          },
+          {
+            "nodeId": "180:345",
+            "text": "Waiting 3 h 12 min",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:354",
+            "text": "Line Held",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:368",
+            "text": "RFQ-2026-04821",
+            "reasons": [
+              "position off by -4,13px"
+            ]
+          },
+          {
+            "nodeId": "180:373",
+            "text": "AOG",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:375",
+            "text": "Air France Industries",
+            "reasons": [
+              "position off by -4,-1px"
+            ]
+          },
+          {
+            "nodeId": "180:386",
+            "text": "+4.0 pts",
+            "reasons": [
+              "position off by 42,0px"
+            ]
+          },
+          {
+            "nodeId": "180:387",
+            "text": "12.0%",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:391",
+            "text": "09 Dec 2026, 08:05",
+            "reasons": [
+              "position off by 0,8px"
+            ]
+          },
+          {
+            "nodeId": "180:392",
+            "text": "Waiting 2 h 49 min",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:401",
+            "text": "Line Held",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:415",
+            "text": "easyJet Engineering",
+            "reasons": [
+              "position off by -4,-2px"
+            ]
+          },
+          {
+            "nodeId": "180:426",
+            "text": "+5.0 pts",
+            "reasons": [
+              "position off by 42,-1px"
+            ]
+          },
+          {
+            "nodeId": "180:427",
+            "text": "15.0%",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:431",
+            "text": "09 Dec 2026, 08:31",
+            "reasons": [
+              "position off by 0,7px"
+            ]
+          },
+          {
+            "nodeId": "180:432",
+            "text": "Waiting 2 h 23 min",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:441",
+            "text": "Line Held",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:455",
+            "text": "Qatar Airways Engineering",
+            "reasons": [
+              "position off by -4,-3px",
+              "1 line(s), design 2"
+            ]
+          },
+          {
+            "nodeId": "180:466",
+            "text": "+4.5 pts",
+            "reasons": [
+              "position off by 35,-2px"
+            ]
+          },
+          {
+            "nodeId": "180:467",
+            "text": "9.5%",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:471",
+            "text": "09 Dec 2026, 09:14",
+            "reasons": [
+              "position off by 0,6px"
+            ]
+          },
+          {
+            "nodeId": "180:472",
+            "text": "Waiting 1 h 40 min",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:481",
+            "text": "Line Held",
+            "reasons": [
+              "not found on the page"
+            ]
+          },
+          {
+            "nodeId": "180:495",
+            "text": "Iberia Maintenance",
+            "reasons": [
+              "position off by -4,-4px"
+            ]
+          },
+          {
+            "nodeId": "180:506",
+            "text": "+5.0 pts",
+            "reasons": [
+              "position off by 44,-3px"
+            ]
+          },
+          {
+            "nodeId": "180:507",
+            "text": "20.0%",
+            "reasons": [
+              "not found on the page"
+            ]
+          }
+        ]
+      },
+      "pixelOnlyFidelityScore": 0.8378,
+      "error": null,
+      "note": null,
+      "structuralVerdict": "pass",
+      "structuralFindings": [
+        {
+          "type": "text_contrast",
+          "checked": 113,
+          "needsReview": 1,
+          "count": 14,
+          "samples": [
+            {
+              "text": "MS",
+              "nodeId": "I180:183;179:185",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "RFQ-2026-04817 first",
+              "nodeId": "180:264",
+              "foreground": "#00b8e0",
+              "background": "#e0f6fb",
+              "ratio": 2.1,
+              "required": 4.5
+            },
+            {
+              "text": "Dismiss",
+              "nodeId": "I180:266;127:390",
+              "foreground": "#0072ce",
+              "background": "#e0f6fb",
+              "ratio": 4.36,
+              "required": 4.5
+            },
+            {
+              "text": "RFQ-2026-04817",
+              "nodeId": "180:413",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            },
+            {
+              "text": "RFQ-2026-04823",
+              "nodeId": "180:413",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            },
+            {
+              "text": "RFQ-2026-04830",
+              "nodeId": "180:413",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            },
+            {
+              "text": "RFQ-2026-04839",
+              "nodeId": "180:413",
+              "foreground": "#0072ce",
+              "background": "#e0eef9",
+              "ratio": 4.13,
+              "required": 4.5
+            },
+            {
+              "text": "Pending",
+              "nodeId": "I180:347;127:771",
+              "foreground": "#e37e00",
+              "background": "#fcf0e0",
+              "ratio": 2.58,
+              "required": 4.5
+            }
+          ]
+        }
+      ],
+      "structuralDimensions": {
+        "overlapStatus": {
+          "status": "pass",
+          "totalOverlaps": 0,
+          "validOverlayCount": 0,
+          "invalidCollisionCount": 0,
+          "unclassifiedCount": 0,
+          "findings": []
+        },
+        "containerPresence": null
+      }
+    },
+    {
+      "screenId": "figma-180-631",
+      "screenName": "06 · Decision",
+      "route": "/decision",
+      "pageComponent": "DecisionPage",
+      "status": "redirected",
+      "measurement": "not compared: opens /analyst-queue (needs an earlier step there)",
+      "comparisonMode": "full-page",
+      "role": "full-page",
+      "diffRatio": null,
+      "fidelityScore": null,
+      "renderedScreenshot": "design/screenshots/rendered/DecisionPage.png",
+      "diffImage": null,
+      "issueCount": 0,
+      "textDifferenceCount": 0,
+      "issues": [],
+      "textDifferences": [],
+      "error": null,
+      "note": "Opening /decision went to /analyst-queue: the page needs an earlier step (for example a record chosen on that screen), so its own look was not captured.",
+      "structuralVerdict": null,
+      "structuralFindings": [],
+      "structuralDimensions": null
+    }
+  ],
+  "gates": [
+    {
+      "id": "manifest-exists",
+      "description": "resources-manifest.json exists",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "vv-pass-count",
+      "description": "0/4 screen(s) pass fidelity threshold",
+      "status": "warn",
+      "message": "Failing: 01 · Analyst Queue, 03 · Edit Line, 04 · Alternates Panel, 06 · Discount Approvals",
+      "data": null
+    },
+    {
+      "id": "vv-no-severe",
+      "description": "No severely broken screens",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "vv-avg-fidelity",
+      "description": "Average fidelity score: 92.4%",
+      "status": "warn",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "vv-render-health",
+      "description": "Generated pages run without script errors",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "vv-redirected",
+      "description": "5 screen(s) not compared: opened directly, each went to another page (it needs an earlier step there)",
+      "status": "warn",
+      "message": "02 · RFQ Detail -> /analyst-queue, 03 · Extracted Lines -> /analyst-queue, 04 · Part Resolution -> /analyst-queue, 05 · Availability & Pricing -> /analyst-queue, 06 · Decision -> /analyst-queue",
+      "data": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "agent": "ErrorRecoveryAgent",
+  "success": true,
+  "duration": 233,
+  "code": 0,
+  "safetyNet": {
+    "agentId": "ErrorRecoveryAgent",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "version": "3.0.0"
+}

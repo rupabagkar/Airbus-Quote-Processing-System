@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="7" failures="0" skipped="0" time="0.80">
+  <testsuite name="QualityAgent" tests="7" failures="0" skipped="0">
+    <testcase name="run-context-present" classname="QualityAgent.run-context-present">
+    </testcase>
+    <testcase name="quality-identifiers" classname="QualityAgent.quality-identifiers">
+    </testcase>
+    <testcase name="quality-patches-updated" classname="QualityAgent.quality-patches-updated">
+    </testcase>
+    <testcase name="quality-validations-updated" classname="QualityAgent.quality-validations-updated">
+    </testcase>
+    <testcase name="quality-warnings-updated" classname="QualityAgent.quality-warnings-updated">
+    </testcase>
+    <testcase name="output-design/run-context.json" classname="QualityAgent.output-design/run-context.json">
+    </testcase>
+    <testcase name="output-design/run-context.json-valid-json" classname="QualityAgent.output-design/run-context.json-valid-json">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,867 @@
+{
+  "components": [
+    {
+      "name": "Pill-Earlier",
+      "type": "new",
+      "filePath": "src/components/PillEarlier",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-File",
+      "type": "new",
+      "filePath": "src/components/IconFile",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-List",
+      "type": "new",
+      "filePath": "src/components/IconList",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Clock",
+      "type": "new",
+      "filePath": "src/components/IconClock",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Chevron-Down",
+      "type": "new",
+      "filePath": "src/components/IconChevronDown",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Search",
+      "type": "new",
+      "filePath": "src/components/IconSearch",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Segment-Non-Rfq",
+      "type": "new",
+      "filePath": "src/components/HoverSegmentNonRfq",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Segment-Follow-Up",
+      "type": "new",
+      "filePath": "src/components/HoverSegmentFollowUp",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+      "type": "new",
+      "filePath": "src/components/AppShellSatairQuoteDeskSidebarHeader",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "App-Shell-Satair-Quote-Desk-Sidebar",
+      "type": "new",
+      "filePath": "src/components/AppShellSatairQuoteDeskSidebar",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "01Analyst-Queue",
+      "type": "new",
+      "filePath": "src/components/Screen01AnalystQueue",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "IconFile",
+        "IconList",
+        "IconClock",
+        "IconChevronDown",
+        "IconSearch",
+        "HoverSegmentNonRfq",
+        "HoverSegmentFollowUp",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Open",
+      "type": "new",
+      "filePath": "src/components/HoverOpen",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Tag",
+      "type": "new",
+      "filePath": "src/components/IconTag",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Mail",
+      "type": "new",
+      "filePath": "src/components/IconMail",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Acknowledge-Aog",
+      "type": "new",
+      "filePath": "src/components/HoverAcknowledgeAog",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Refresh",
+      "type": "new",
+      "filePath": "src/components/IconRefresh",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Chevron-Right",
+      "type": "new",
+      "filePath": "src/components/IconChevronRight",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "02Rfq-Detail",
+      "type": "new",
+      "filePath": "src/components/Screen02RfqDetail",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "HoverOpen",
+        "IconFile",
+        "IconTag",
+        "IconClock",
+        "IconMail",
+        "HoverAcknowledgeAog",
+        "IconRefresh",
+        "IconList",
+        "PillEarlier",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "Icon-Info",
+      "type": "new",
+      "filePath": "src/components/IconInfo",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Segment-Needs-Review",
+      "type": "new",
+      "filePath": "src/components/HoverSegmentNeedsReview",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "03Extracted-Lines",
+      "type": "new",
+      "filePath": "src/components/Screen03ExtractedLines",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "IconInfo",
+        "PillEarlier",
+        "IconChevronDown",
+        "HoverSegmentNeedsReview",
+        "IconMail",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "03Edit-Line",
+      "type": "new",
+      "filePath": "src/components/Screen03EditLine",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "IconInfo",
+        "PillEarlier",
+        "IconChevronDown",
+        "IconMail",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Column",
+      "type": "new",
+      "filePath": "src/components/HoverColumn",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-No-Match-Chip",
+      "type": "new",
+      "filePath": "src/components/HoverNoMatchChip",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Row",
+      "type": "new",
+      "filePath": "src/components/HoverRow",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "04Part-Resolution",
+      "type": "new",
+      "filePath": "src/components/Screen04PartResolution",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "HoverColumn",
+        "HoverNoMatchChip",
+        "IconChevronDown",
+        "IconSearch",
+        "HoverSegmentNonRfq",
+        "HoverSegmentFollowUp",
+        "HoverRow",
+        "IconMail",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "Hover-Action-Bar",
+      "type": "new",
+      "filePath": "src/components/HoverActionBar",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "componentType": "ui"
+    },
+    {
+      "name": "05Availability-Pricing",
+      "type": "new",
+      "filePath": "src/components/Screen05AvailabilityPricing",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "HoverActionBar",
+        "PillEarlier",
+        "IconChevronDown",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "06Discount-Approvals",
+      "type": "new",
+      "filePath": "src/components/Screen06DiscountApprovals",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "IconChevronDown",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader"
+      ],
+      "componentType": "ui"
+    },
+    {
+      "name": "06Decision",
+      "type": "new",
+      "filePath": "src/components/Screen06Decision",
+      "reason": "Greenfield project — all components are new",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "IconChevronDown",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader"
+      ],
+      "componentType": "ui"
+    }
+  ],
+  "regionReuse": [],
+  "stateMap": {},
+  "routingMap": {
+    "/analyst-queue": {
+      "screen": "01 · Analyst Queue",
+      "page": "src/pages/AnalystQueuePage",
+      "guards": [],
+      "lazy": true
+    },
+    "/rfq-detail": {
+      "screen": "02 · RFQ Detail",
+      "page": "src/pages/RfqDetailPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/extracted-lines": {
+      "screen": "03 · Extracted Lines",
+      "page": "src/pages/ExtractedLinesPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/edit-line": {
+      "screen": "03 · Edit Line",
+      "page": "src/pages/EditLinePage",
+      "guards": [],
+      "lazy": true
+    },
+    "/part-resolution": {
+      "screen": "04 · Part Resolution",
+      "page": "src/pages/PartResolutionPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/alternates-panel": {
+      "screen": "04 · Alternates Panel",
+      "page": "src/pages/AlternatesPanelPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/availability-pricing": {
+      "screen": "05 · Availability & Pricing",
+      "page": "src/pages/AvailabilityPricingPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/discount-approvals": {
+      "screen": "06 · Discount Approvals",
+      "page": "src/pages/DiscountApprovalsPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/decision": {
+      "screen": "06 · Decision",
+      "page": "src/pages/DecisionPage",
+      "guards": [],
+      "lazy": true
+    }
+  },
+  "fileConventions": {
+    "components": "src/components",
+    "pages": "src/pages",
+    "hooks": "src/hooks",
+    "utils": "src/utils",
+    "styles": "src/styles"
+  },
+  "componentReuseReport": {
+    "framework": "react",
+    "scope": "greenfield",
+    "registryPresent": false,
+    "screens": [
+      {
+        "id": "figma-128-2",
+        "name": "01 · Analyst Queue",
+        "route": "/analyst-queue",
+        "reused": [],
+        "created": [
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-File",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-List",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Clock",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Search",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Segment-Non-Rfq",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Segment-Follow-Up",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-131-2",
+        "name": "02 · RFQ Detail",
+        "route": "/rfq-detail",
+        "reused": [],
+        "created": [
+          {
+            "component": "Hover-Open",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-File",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Tag",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Clock",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Mail",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Acknowledge-Aog",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Refresh",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-List",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-135-2",
+        "name": "03 · Extracted Lines",
+        "route": "/extracted-lines",
+        "reused": [],
+        "created": [
+          {
+            "component": "Icon-Info",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Segment-Needs-Review",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Mail",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-135-501",
+        "name": "03 · Edit Line",
+        "route": "/edit-line",
+        "reused": [],
+        "created": [
+          {
+            "component": "Icon-Info",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Mail",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-139-142",
+        "name": "04 · Part Resolution",
+        "route": "/part-resolution",
+        "reused": [],
+        "created": [
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Column",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-No-Match-Chip",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Search",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Segment-Non-Rfq",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Segment-Follow-Up",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Hover-Row",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Mail",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-139-701",
+        "name": "04 · Alternates Panel",
+        "route": "/alternates-panel",
+        "reused": [],
+        "created": [],
+        "rejected": []
+      },
+      {
+        "id": "figma-176-941",
+        "name": "05 · Availability & Pricing",
+        "route": "/availability-pricing",
+        "reused": [],
+        "created": [
+          {
+            "component": "Hover-Action-Bar",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-180-142",
+        "name": "06 · Discount Approvals",
+        "route": "/discount-approvals",
+        "reused": [],
+        "created": [
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      },
+      {
+        "id": "figma-180-631",
+        "name": "06 · Decision",
+        "route": "/decision",
+        "reused": [],
+        "created": [
+          {
+            "component": "Pill-Earlier",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Down",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "Icon-Chevron-Right",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          },
+          {
+            "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+            "reason": "registry-not-configured",
+            "detail": "No reusable-component registry is configured for this project"
+          }
+        ],
+        "rejected": []
+      }
+    ],
+    "unassigned": {
+      "reused": [],
+      "created": [
+        {
+          "component": "01Analyst-Queue",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "02Rfq-Detail",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "03Extracted-Lines",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "03Edit-Line",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "04Part-Resolution",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "05Availability-Pricing",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "06Discount-Approvals",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        },
+        {
+          "component": "06Decision",
+          "reason": "registry-not-configured",
+          "detail": "No reusable-component registry is configured for this project"
+        }
+      ],
+      "rejected": []
+    },
+    "totals": {
+      "reused": 0,
+      "created": 70,
+      "rejected": 0
+    }
+  },
+  "meta": {
+    "framework": "react",
+    "scope": "greenfield",
+    "decidedAt": "2026-12-10T16:20:50.072Z",
+    "totalComponents": 30,
+    "newComponents": 30,
+    "reusedComponents": 0,
+    "registryReusedComponents": 0,
+    "registryReusedRegions": 0
+  }
+}

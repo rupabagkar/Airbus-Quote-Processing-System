@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-10T16:30:17.798Z",
+  "expectedTotal": 18,
+  "matchedTotal": 0,
+  "coveragePct": 0,
+  "hasServiceTests": true,
+  "missingContracts": [
+    "GET /api/v1/discount-approvals",
+    "GET /api/v1/discount-approvals/summary",
+    "GET /api/v1/rfqs",
+    "GET /api/v1/rfqs/aog-pending",
+    "GET /api/v1/rfqs/summary",
+    "GET /api/v1/rfqs/{rfqId}",
+    "GET /api/v1/rfqs/{rfqId}/aog-timer",
+    "GET /api/v1/rfqs/{rfqId}/availability-pricing",
+    "GET /api/v1/rfqs/{rfqId}/lines",
+    "GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+    "GET /api/v1/rfqs/{rfqId}/part-resolution",
+    "GET /api/v1/rfqs/{rfqId}/part-resolution/summary",
+    "GET /api/v1/users/me/permissions",
+    "POST /api/v1/discount-approvals/{approvalId}/decision",
+    "POST /api/v1/rfqs",
+    "POST /api/v1/rfqs/{rfqId}/aog-acknowledgement",
+    "POST /api/v1/rfqs/{rfqId}/release",
+    "PUT /api/v1/rfqs/{rfqId}/lines/{lineId}"
+  ],
+  "orphanContracts": [],
+  "sourceFiles": {
+    "irContracts": "design\\design.ir.json",
+    "apiManifest": null
+  }
+}

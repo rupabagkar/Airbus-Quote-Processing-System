@@ -1,0 +1,27 @@
+Screen Deduplication Report - 2026-12-10T16:12:52.243Z
+================================================
+Total screens before dedup: 9
+Unique screens after dedup: 9
+Duplicates removed: 0
+
+Screens processed:
+  1. ✓ KEPT - "01 · Analyst Queue" (nodeId: 128:2, id: figma-128-2, route: /analyst-queue, key: 128:2)
+  2. ✓ KEPT - "02 · RFQ Detail" (nodeId: 131:2, id: figma-131-2, route: /rfq-detail, key: 131:2)
+  3. ✓ KEPT - "03 · Extracted Lines" (nodeId: 135:2, id: figma-135-2, route: /extracted-lines, key: 135:2)
+  4. ✓ KEPT - "03 · Edit Line" (nodeId: 135:501, id: figma-135-501, route: /edit-line, key: 135:501)
+  5. ✓ KEPT - "04 · Part Resolution" (nodeId: 139:142, id: figma-139-142, route: /part-resolution, key: 139:142)
+  6. ✓ KEPT - "04 · Alternates Panel" (nodeId: 139:701, id: figma-139-701, route: /alternates-panel, key: 139:701)
+  7. ✓ KEPT - "05 · Availability & Pricing" (nodeId: 176:941, id: figma-176-941, route: /availability-pricing, key: 176:941)
+  8. ✓ KEPT - "06 · Discount Approvals" (nodeId: 180:142, id: figma-180-142, route: /discount-approvals, key: 180:142)
+  9. ✓ KEPT - "06 · Decision" (nodeId: 180:631, id: figma-180-631, route: /decision, key: 180:631)
+
+Final screen list:
+  1. "01 · Analyst Queue" → /analyst-queue (nodeId: 128:2)
+  2. "02 · RFQ Detail" → /rfq-detail (nodeId: 131:2)
+  3. "03 · Extracted Lines" → /extracted-lines (nodeId: 135:2)
+  4. "03 · Edit Line" → /edit-line (nodeId: 135:501)
+  5. "04 · Part Resolution" → /part-resolution (nodeId: 139:142)
+  6. "04 · Alternates Panel" → /alternates-panel (nodeId: 139:701)
+  7. "05 · Availability & Pricing" → /availability-pricing (nodeId: 176:941)
+  8. "06 · Discount Approvals" → /discount-approvals (nodeId: 180:142)
+  9. "06 · Decision" → /decision (nodeId: 180:631)

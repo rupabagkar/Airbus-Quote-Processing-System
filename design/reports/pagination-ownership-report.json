@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-10T16:34:13.352Z",
+  "screens": [
+    {
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "128:372",
+          "paginationNodeId": "128:617",
+          "occurrences": 1,
+          "evidence": "Pagination node 128:617 (owned by table 128:372) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        },
+        {
+          "category": "MultiplePaginationCandidatesDelta",
+          "tableNodeId": "128:372",
+          "paginationNodeId": "128:617",
+          "occurrences": 1,
+          "candidateNodeIds": [
+            "128:617",
+            "128:621"
+          ],
+          "evidence": "Table 128:372 has 2 real, evidenced pagination candidates nearby (128:617, 128:621) — only 128:617 was selected as the real owner. The other 1 candidate(s) (128:621) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region."
+        }
+      ]
+    },
+    {
+      "screen": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "135:211",
+          "paginationNodeId": "135:457",
+          "occurrences": 1,
+          "evidence": "Pagination node 135:457 (owned by table 135:211) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        }
+      ]
+    },
+    {
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "135:630",
+          "paginationNodeId": "135:804",
+          "occurrences": 1,
+          "evidence": "Pagination node 135:804 (owned by table 135:630) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        }
+      ]
+    },
+    {
+      "screen": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "139:366",
+          "paginationNodeId": "139:667",
+          "occurrences": 1,
+          "evidence": "Pagination node 139:667 (owned by table 139:366) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        },
+        {
+          "category": "MultiplePaginationCandidatesDelta",
+          "tableNodeId": "139:366",
+          "paginationNodeId": "139:667",
+          "occurrences": 1,
+          "candidateNodeIds": [
+            "139:667",
+            "139:669"
+          ],
+          "evidence": "Table 139:366 has 2 real, evidenced pagination candidates nearby (139:667, 139:669) — only 139:667 was selected as the real owner. The other 1 candidate(s) (139:669) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region."
+        }
+      ]
+    },
+    {
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "139:840",
+          "paginationNodeId": "139:1061",
+          "occurrences": 1,
+          "evidence": "Pagination node 139:1061 (owned by table 139:840) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        },
+        {
+          "category": "MultiplePaginationCandidatesDelta",
+          "tableNodeId": "139:840",
+          "paginationNodeId": "139:1061",
+          "occurrences": 1,
+          "candidateNodeIds": [
+            "139:1061",
+            "139:1063"
+          ],
+          "evidence": "Table 139:840 has 2 real, evidenced pagination candidates nearby (139:1061, 139:1063) — only 139:1061 was selected as the real owner. The other 1 candidate(s) (139:1063) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region."
+        }
+      ]
+    },
+    {
+      "screen": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "176:1151",
+          "paginationNodeId": "176:1362",
+          "occurrences": 1,
+          "evidence": "Pagination node 176:1362 (owned by table 176:1151) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        },
+        {
+          "category": "MultiplePaginationCandidatesDelta",
+          "tableNodeId": "176:1151",
+          "paginationNodeId": "176:1362",
+          "occurrences": 1,
+          "candidateNodeIds": [
+            "176:1362",
+            "176:1364"
+          ],
+          "evidence": "Table 176:1151 has 2 real, evidenced pagination candidates nearby (176:1362, 176:1364) — only 176:1362 was selected as the real owner. The other 1 candidate(s) (176:1364) remain unclaimed and may still render independently, producing a real, user-visible duplicate pagination control for the same data region."
+        }
+      ]
+    },
+    {
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "180:291",
+          "paginationNodeId": "180:610",
+          "occurrences": 1,
+          "evidence": "Pagination node 180:610 (owned by table 180:291) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        }
+      ]
+    },
+    {
+      "screen": "06 · Decision",
+      "route": "/decision",
+      "findings": [
+        {
+          "category": "PaginationDuplicationDelta",
+          "tableNodeId": "180:697",
+          "paginationNodeId": "180:953",
+          "occurrences": 1,
+          "evidence": "Pagination node 180:953 (owned by table 180:697) appears 1 time(s) as its own independent DOM element in the generated output — a correctly-owned pagination control should be fully absorbed into its table's own synthesized widget and never independently rendered."
+        }
+      ]
+    }
+  ],
+  "skipped": false,
+  "skipReason": null
+}

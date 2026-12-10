@@ -1,0 +1,1342 @@
+{
+  "projectDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "baseUrl": "http://localhost:5173",
+  "routes": [
+    {
+      "route": "/analyst-queue",
+      "candidatesChecked": 24,
+      "findings": [
+        {
+          "type": "pagination_not_data_affecting",
+          "category": "pagination-button",
+          "severity": "Medium",
+          "detail": "Real click failed on \"Go to page null\": locator.click: Timeout 5000ms exceeded.",
+          "tier": "clickable-only"
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 1,
+        "Low": 0
+      },
+      "paginationDataAffecting": {
+        "tier": "clickable-only",
+        "pass": false,
+        "detail": "Real click failed on \"Go to page null\": locator.click: Timeout 5000ms exceeded."
+      },
+      "tabStateChange": {
+        "pass": true,
+        "detail": "Real click on a non-active tab changed aria-selected and/or its own class list — tab state genuinely updates on click."
+      },
+      "checkboxRadioToggle": null,
+      "dropdownOpen": null,
+      "expectedInteractiveNotWiredCount": 0,
+      "status": "pass"
+    },
+    {
+      "route": "/rfq-detail",
+      "redirectedTo": "/analyst-queue",
+      "candidatesChecked": 0,
+      "findings": [
+        {
+          "type": "route_redirected",
+          "category": "route",
+          "severity": "Low",
+          "detail": "/rfq-detail moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here"
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 1
+      },
+      "status": "pass"
+    },
+    {
+      "route": "/extracted-lines",
+      "redirectedTo": "/analyst-queue",
+      "candidatesChecked": 0,
+      "findings": [
+        {
+          "type": "route_redirected",
+          "category": "route",
+          "severity": "Low",
+          "detail": "/extracted-lines moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here"
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 1
+      },
+      "status": "pass"
+    },
+    {
+      "route": "/edit-line",
+      "candidatesChecked": 50,
+      "findings": [
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-5",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I135:503;174:24908) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 186,
+            "left": 12,
+            "width": 223,
+            "height": 38
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-6",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I135:503;174:24912) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 226,
+            "left": 12,
+            "width": 223,
+            "height": 40
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-7",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I135:503;174:24921) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 311,
+            "left": 12,
+            "width": 223,
+            "height": 40
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-8",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I135:503;174:25655) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1195,
+            "left": 12,
+            "width": 223,
+            "height": 40
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-9",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I135:505;174:25928) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 17,
+            "left": 923,
+            "width": 270,
+            "height": 30
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-10",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=IMG, nodeId=I135:505;179:178) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 14,
+            "left": 1206,
+            "width": 36,
+            "height": 36
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-11",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I135:505;179:184) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 15,
+            "left": 1267,
+            "width": 32,
+            "height": 34
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-12",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:508) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 96,
+            "left": 280,
+            "width": 90,
+            "height": 19
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-13",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:510) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 96,
+            "left": 396,
+            "width": 107,
+            "height": 19
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-14",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:512) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 96,
+            "left": 529,
+            "width": 96,
+            "height": 19
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-15",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:516) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 139,
+            "left": 280,
+            "width": 139,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-16",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:527) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 171,
+            "left": 1251,
+            "width": 157,
+            "height": 45
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-17",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=IMG, nodeId=135:567) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 312,
+            "left": 963,
+            "width": 34,
+            "height": 34
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-18",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=135:595) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 469,
+            "left": 384,
+            "width": 65,
+            "height": 31
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-19",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=135:598) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 470,
+            "left": 453,
+            "width": 137,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-20",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=135:600) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 470,
+            "left": 594,
+            "width": 114,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-21",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 540,
+            "left": 293,
+            "width": 64,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-22",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 540,
+            "left": 381,
+            "width": 402,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-23",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 540,
+            "left": 807,
+            "width": 96,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-24",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 540,
+            "left": 927,
+            "width": 196,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-25",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 540,
+            "left": 1147,
+            "width": 136,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-26",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:631) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 570,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-27",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 582,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-28",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:648) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 625,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-29",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 638,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-30",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:666) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 680,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-31",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 693,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-32",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:683) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 735,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-33",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 748,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-34",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:700) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 790,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-35",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 803,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-36",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:718) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 845,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-37",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 858,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-38",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:735) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 900,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-39",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 913,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-40",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:752) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 955,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-41",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 968,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-42",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:770) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1010,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-43",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1023,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-44",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=135:787) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1065,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-45",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:647) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1078,
+            "left": 1346,
+            "width": 49,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-46",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:810) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1133,
+            "left": 1118,
+            "width": 103,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-47",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:811) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1133,
+            "left": 1229,
+            "width": 31,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-48",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:812) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1132,
+            "left": 1268,
+            "width": 35,
+            "height": 31
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-49",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=135:813) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1132,
+            "left": 1311,
+            "width": 80,
+            "height": 31
+          }
+        },
+        {
+          "type": "tab_state_not_updating",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "Real (non-forced) click on a real, non-active tab failed: locator.click: Timeout 3000ms exceeded."
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 46
+      },
+      "paginationDataAffecting": null,
+      "tabStateChange": {
+        "pass": false,
+        "detail": "Real (non-forced) click on a real, non-active tab failed: locator.click: Timeout 3000ms exceeded."
+      },
+      "checkboxRadioToggle": null,
+      "dropdownOpen": null,
+      "expectedInteractiveNotWiredCount": 0,
+      "status": "pass"
+    },
+    {
+      "route": "/part-resolution",
+      "redirectedTo": "/analyst-queue",
+      "candidatesChecked": 0,
+      "findings": [
+        {
+          "type": "route_redirected",
+          "category": "route",
+          "severity": "Low",
+          "detail": "/part-resolution moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here"
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 1
+      },
+      "status": "pass"
+    },
+    {
+      "route": "/alternates-panel",
+      "candidatesChecked": 44,
+      "findings": [
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-3",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I139:703;174:24908) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 186,
+            "left": 12,
+            "width": 223,
+            "height": 38
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-4",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I139:703;174:24912) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 226,
+            "left": 12,
+            "width": 223,
+            "height": 40
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-5",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I139:703;174:24921) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 311,
+            "left": 12,
+            "width": 223,
+            "height": 40
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-6",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I139:703;174:25655) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1375,
+            "left": 12,
+            "width": 223,
+            "height": 40
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-7",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I139:705;174:25928) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 17,
+            "left": 923,
+            "width": 270,
+            "height": 30
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-8",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=IMG, nodeId=I139:705;179:178) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 14,
+            "left": 1206,
+            "width": 36,
+            "height": 36
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-9",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=I139:705;179:184) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 15,
+            "left": 1267,
+            "width": 32,
+            "height": 34
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-10",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:708) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 96,
+            "left": 280,
+            "width": 90,
+            "height": 19
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-11",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:710) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 96,
+            "left": 396,
+            "width": 107,
+            "height": 19
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-12",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:712) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 96,
+            "left": 529,
+            "width": 94,
+            "height": 19
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-13",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:716) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 164,
+            "left": 305,
+            "width": 173,
+            "height": 31
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-14",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:757) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 342,
+            "left": 566,
+            "width": 270,
+            "height": 114
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-15",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:767) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 342,
+            "left": 852,
+            "width": 270,
+            "height": 114
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-16",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:777) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 342,
+            "left": 1138,
+            "width": 270,
+            "height": 114
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-17",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=139:797) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 557,
+            "left": 300,
+            "width": 73,
+            "height": 33
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-18",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=139:801) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 557,
+            "left": 375,
+            "width": 104,
+            "height": 31
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-19",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=139:805) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 557,
+            "left": 481,
+            "width": 125,
+            "height": 31
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-20",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "tab (tag=BUTTON, nodeId=139:809) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 557,
+            "left": 608,
+            "width": 110,
+            "height": 31
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-21",
+          "category": "text-input",
+          "severity": "Low",
+          "detail": "text-input (tag=INPUT, nodeId=I139:814;127:721) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 550,
+            "left": 1174,
+            "width": 217,
+            "height": 43
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-22",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 650,
+            "left": 293,
+            "width": 40,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-23",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 650,
+            "left": 357,
+            "width": 180,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-24",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 650,
+            "left": 561,
+            "width": 144,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-25",
+          "category": "dropdown-trigger",
+          "severity": "Low",
+          "detail": "dropdown-trigger (tag=BUTTON, nodeId=null) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 650,
+            "left": 1023,
+            "width": 188,
+            "height": 17
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-26",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=139:841) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 680,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-27",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 692,
+            "left": 1235,
+            "width": 148,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-28",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=139:861) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 735,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-29",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 748,
+            "left": 1235,
+            "width": 148,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-30",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=139:883) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 790,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-31",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 803,
+            "left": 1235,
+            "width": 148,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-32",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=139:903) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 845,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-33",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 858,
+            "left": 1235,
+            "width": 148,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-34",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=139:930) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 900,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-35",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 913,
+            "left": 1235,
+            "width": 148,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-36",
+          "category": "generic-interactive",
+          "severity": "Low",
+          "detail": "generic-interactive (tag=TR, nodeId=139:952) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 955,
+            "left": 281,
+            "width": 1126,
+            "height": 55
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-37",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:860) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 968,
+            "left": 1235,
+            "width": 148,
+            "height": 29
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-39",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:1065) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1022,
+            "left": 1291,
+            "width": 32,
+            "height": 32
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-40",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:1067) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1022,
+            "left": 1327,
+            "width": 32,
+            "height": 32
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-41",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=IMG, nodeId=139:1069) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1024,
+            "left": 1363,
+            "width": 28,
+            "height": 28
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-42",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=IMG, nodeId=139:1072) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1114,
+            "left": 305,
+            "width": 34,
+            "height": 34
+          }
+        },
+        {
+          "type": "modal_backdrop_covers_control",
+          "probeId": "iri-probe-43",
+          "category": "button",
+          "severity": "Low",
+          "detail": "button (tag=BUTTON, nodeId=139:1080) sits under a translucent full-screen backdrop — the screen is designed with a modal/drawer open",
+          "bbox": {
+            "top": 1108,
+            "left": 1186,
+            "width": 197,
+            "height": 45
+          }
+        },
+        {
+          "type": "pagination_not_data_affecting",
+          "category": "pagination-button",
+          "severity": "Medium",
+          "detail": "Real click failed on \"Go to page 2\": locator.click: Timeout 5000ms exceeded.",
+          "tier": "clickable-only"
+        },
+        {
+          "type": "tab_state_not_updating",
+          "category": "tab",
+          "severity": "Low",
+          "detail": "Real (non-forced) click on a real, non-active tab failed: locator.click: Timeout 3000ms exceeded."
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 1,
+        "Low": 41
+      },
+      "paginationDataAffecting": {
+        "tier": "clickable-only",
+        "pass": false,
+        "detail": "Real click failed on \"Go to page 2\": locator.click: Timeout 5000ms exceeded."
+      },
+      "tabStateChange": {
+        "pass": false,
+        "detail": "Real (non-forced) click on a real, non-active tab failed: locator.click: Timeout 3000ms exceeded."
+      },
+      "checkboxRadioToggle": null,
+      "dropdownOpen": null,
+      "expectedInteractiveNotWiredCount": 0,
+      "status": "pass"
+    },
+    {
+      "route": "/availability-pricing",
+      "redirectedTo": "/analyst-queue",
+      "candidatesChecked": 0,
+      "findings": [
+        {
+          "type": "route_redirected",
+          "category": "route",
+          "severity": "Low",
+          "detail": "/availability-pricing moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here"
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 1
+      },
+      "status": "pass"
+    },
+    {
+      "route": "/discount-approvals",
+      "candidatesChecked": 24,
+      "findings": [],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 0
+      },
+      "paginationDataAffecting": null,
+      "tabStateChange": {
+        "pass": true,
+        "detail": "Real click on a non-active tab changed aria-selected and/or its own class list — tab state genuinely updates on click."
+      },
+      "checkboxRadioToggle": null,
+      "dropdownOpen": null,
+      "expectedInteractiveNotWiredCount": 0,
+      "status": "pass"
+    },
+    {
+      "route": "/decision",
+      "redirectedTo": "/analyst-queue",
+      "candidatesChecked": 0,
+      "findings": [
+        {
+          "type": "route_redirected",
+          "category": "route",
+          "severity": "Low",
+          "detail": "/decision moved to /analyst-queue when opened directly (the screen needs state a direct visit does not have); not checked here"
+        }
+      ],
+      "criticalCount": 0,
+      "severityCounts": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 0,
+        "Low": 1
+      },
+      "status": "pass"
+    }
+  ],
+  "enforcementMode": "controlled-testing",
+  "unresolvedActionStubs": [],
+  "unresolvedActionStubCount": 0,
+  "unresolvedActionStubClassification": {},
+  "status": "pass"
+}

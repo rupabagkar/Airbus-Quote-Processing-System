@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="6" failures="0" skipped="0" time="0.37">
+  <testsuite name="ProjectArchitect" tests="6" failures="0" skipped="0">
+    <testcase name="config-present" classname="ProjectArchitect.config-present">
+    </testcase>
+    <testcase name="architecture-derived" classname="ProjectArchitect.architecture-derived">
+    </testcase>
+    <testcase name="patches-derived" classname="ProjectArchitect.patches-derived">
+      <system-out>WARNING: 0 patch(es)</system-out>
+    </testcase>
+    <testcase name="verify-architecture" classname="ProjectArchitect.verify-architecture">
+    </testcase>
+    <testcase name="verify-context-patches" classname="ProjectArchitect.verify-context-patches">
+    </testcase>
+    <testcase name="verify-no-direct-file-write" classname="ProjectArchitect.verify-no-direct-file-write">
+    </testcase>
+  </testsuite>
+</testsuites>

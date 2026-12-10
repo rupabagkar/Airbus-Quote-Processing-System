@@ -1,0 +1,27 @@
+.sc-aog-chip, .sc-aog-chip * {
+  box-sizing: border-box;
+}
+
+.sc-aog-chip__n0 {
+  background-color: #e2401c;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  padding: 3px 8px 3px 8px;
+}
+
+.sc-aog-chip__n1 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-aog-chip__n2 {
+  color: #ffffff;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}

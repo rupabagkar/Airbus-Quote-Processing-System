@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-10T16:27:45.442Z",
+  "mainTsxExists": true,
+  "mainTsxImportTarget": "./App",
+  "candidateRouteTrees": [
+    {
+      "label": "src/App.tsx",
+      "exists": true,
+      "routeSourceDirExists": false,
+      "isActive": true
+    },
+    {
+      "label": "src/pages/routes.tsx",
+      "exists": true,
+      "routeSourceDirExists": true,
+      "isActive": false,
+      "reachableViaActiveTree": true
+    }
+  ],
+  "activeRouteTree": "src/App.tsx",
+  "disconnectedRouteTrees": [],
+  "status": "pass",
+  "warnings": []
+}

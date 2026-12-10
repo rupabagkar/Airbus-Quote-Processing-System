@@ -1,0 +1,14 @@
+{
+  "agent": "BrownfieldRouteManager",
+  "success": true,
+  "duration": 247,
+  "code": 0,
+  "safetyNet": {
+    "agentId": "BrownfieldRouteManager",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "version": "3.0.0"
+}

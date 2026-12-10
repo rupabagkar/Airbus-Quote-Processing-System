@@ -1,0 +1,39 @@
+{
+  "agent": "TestingAgent",
+  "status": "PASSED",
+  "framework": "spring-boot",
+  "testRunner": "junit",
+  "generatedFiles": [],
+  "testSuites": [],
+  "execution": {
+    "executed": true,
+    "command": "mvnw test",
+    "passed": 93,
+    "failed": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "statements": 62.25,
+    "branches": 50.45,
+    "functions": 68.98,
+    "lines": 66,
+    "thresholdMet": false
+  },
+  "coverageThresholds": {
+    "statements": 90,
+    "branches": 80,
+    "functions": 90,
+    "lines": 90
+  },
+  "coverageEnforcementMode": "controlled-testing",
+  "testStatus": "CONTROLLED_TESTING_CONTINUED",
+  "productionReady": false,
+  "continuationAllowed": true,
+  "limitations": [],
+  "gateDecision": {
+    "gate": "V4_TESTING_BACKEND",
+    "result": "PASS",
+    "reason": "93 passed, 0 failed, 0 skipped."
+  },
+  "generatedAt": "2026-12-10T16:29:32.344Z"
+}

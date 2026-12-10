@@ -1,0 +1,4658 @@
+{
+  "generatedAt": "2026-12-10T16:11:30.968Z",
+  "totals": {
+    "lines": 873,
+    "covered": 266,
+    "parsed": 23,
+    "unresolved": 3,
+    "goal": 8,
+    "not-in-plan": 14,
+    "structure": 559,
+    "criteria": 82,
+    "criteriaMapped": 82
+  },
+  "lines": [
+    {
+      "line": 1,
+      "text": "Satair receives RFQs for aircraft spare parts. Today, Quote Analysts read each RFQ, look up parts, stock and prices, and type each quote by hand, and AOG (aircraft on ground) requests wait in the same queue as routine ones. This epic automates the first half of the quote flow. RFQs are captured from the shared mailbox and the customer portal, and lines are extracted with confidence scores. AOG requests go first, with a 15-minute acknowledgement timer. Each line is matched to the Satair catalogue, including supersession and fleet-approved alternates. Stock, condition code, lead time and contract or list price are added, and discounts beyond contract are held for Sales Manager approval. (Confirmed: BRD)",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 2,
+      "text": "Business value",
+      "status": "structure"
+    },
+    {
+      "line": 3,
+      "text": "Less manual effort and fewer errors in RFQ data extraction (OBJ-01). (Confirmed)",
+      "status": "unresolved"
+    },
+    {
+      "line": 4,
+      "text": "AOG requests acknowledged, with priority handling started, within 15 minutes (OBJ-02). (Confirmed)",
+      "status": "unresolved"
+    },
+    {
+      "line": 5,
+      "text": "Consistent part resolution and pricing for every RFQ line (OBJ-03). (Inferred: awaiting business confirmation, OQ-09)",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 6,
+      "text": "In scope: RFQ Intake (E1), Part Resolution (E2), Availability and Pricing (E3)",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 7,
+      "text": "Out of scope: quote generation and dispatch to the customer, and producing the full quote within 15 minutes (Confirmed)",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 8,
+      "text": "Epic acceptance criteria",
+      "status": "structure"
+    },
+    {
+      "line": 9,
+      "text": "Every RFQ from the shared mailbox and the customer portal is captured as an RFQ record, with its body and attachments linked.",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 10,
+      "text": "Customer details and part lines are extracted with a confidence score, and low-confidence lines are flagged for analyst review.",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 11,
+      "text": "AOG requests are flagged, listed above routine RFQs, and tracked against a 15-minute acknowledgement timer.",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 12,
+      "text": "Each line is matched to the Satair catalogue. Superseded parts are quoted as their replacement, and only fleet-approved alternates are offered.",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 13,
+      "text": "Each resolved line shows stock by warehouse, condition code, lead time and the contract or list price.",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 14,
+      "text": "Discounts beyond contract are held until a Sales Manager approves them.",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 15,
+      "text": "Success metrics: handling time per RFQ, extraction error rate, and % of AOG requests acknowledged within 15 minutes. Baselines and targets are still open in the BRD (Open Question: OQ-08).",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 16,
+      "text": "Design Input",
+      "status": "structure"
+    },
+    {
+      "line": 17,
+      "text": "Figma URL: https://www.figma.com/design/fZlzUIQR9WrI9mn3zFlN6J/Airbus-Quote-processing-system?node-id=127-1164",
+      "status": "covered"
+    },
+    {
+      "line": 18,
+      "text": "Figma Page: AIRBQUOTE-Q5C · Greenfield UI 2",
+      "status": "covered"
+    },
+    {
+      "line": 19,
+      "text": "Figma Screen / Layer: All screens in selected page",
+      "status": "not-in-plan"
+    },
+    {
+      "line": 20,
+      "text": "Change Type: Frontend + Backend",
+      "status": "unresolved"
+    },
+    {
+      "line": 21,
+      "text": "Story part sides: Frontend + Backend (#198)",
+      "status": "structure",
+      "part": "#198"
+    },
+    {
+      "line": 22,
+      "text": "User Story (#198)",
+      "status": "structure",
+      "part": "#198"
+    },
+    {
+      "line": 23,
+      "text": "As a Quote Analyst, I want to see the alternate parts approved for the customer's fleet for an RFQ line, so that I can offer a valid alternate when the requested part is not the best option. (#198)",
+      "status": "goal",
+      "part": "#198"
+    },
+    {
+      "line": 24,
+      "text": "Story part end (#198)",
+      "status": "structure",
+      "part": "#198"
+    },
+    {
+      "line": 25,
+      "text": "Story part sides: Frontend + Backend (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 26,
+      "text": "As a Sales Manager, I want every discount beyond contract terms to be held for my approval, and to approve or reject it, so that pricing exceptions are controlled before any quote uses them. (#196)",
+      "status": "goal",
+      "part": "#196"
+    },
+    {
+      "line": 27,
+      "text": "Story part end (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 28,
+      "text": "Story part sides: Frontend + Backend (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 29,
+      "text": "As a Quote Analyst, I want each extracted line matched to the Satair catalogue, with superseded parts replaced by their replacement part, so that I quote the correct current part without looking it up by hand. (#199)",
+      "status": "goal",
+      "part": "#199"
+    },
+    {
+      "line": 30,
+      "text": "Story part end (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 31,
+      "text": "Story part sides: Frontend + Backend (#200)",
+      "status": "structure",
+      "part": "#200"
+    },
+    {
+      "line": 32,
+      "text": "As a Quote Analyst, I want a 15-minute timer to start when an RFQ is flagged as AOG and to acknowledge the request and start priority handling against it, so that our AOG response commitment is met and breaches are visible. (#200)",
+      "status": "goal",
+      "part": "#200"
+    },
+    {
+      "line": 33,
+      "text": "Story part end (#200)",
+      "status": "structure",
+      "part": "#200"
+    },
+    {
+      "line": 34,
+      "text": "Story part sides: Frontend + Backend (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 35,
+      "text": "As a Quote Analyst, I want each incoming message classified and AOG requests flagged and shown at the top of my queue, so that AOG requests no longer wait behind routine RFQs. (#201)",
+      "status": "goal",
+      "part": "#201"
+    },
+    {
+      "line": 36,
+      "text": "Story part end (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 37,
+      "text": "Story part sides: Frontend + Backend (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 38,
+      "text": "As a Quote Analyst, I want the customer details, part numbers and quantities extracted from each RFQ with a confidence score per line, and to correct low-confidence lines, so that I only validate the data the system is unsure about instead of retyping every RFQ. (#202)",
+      "status": "goal",
+      "part": "#202"
+    },
+    {
+      "line": 39,
+      "text": "Story part end (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 40,
+      "text": "Story part sides: Frontend + Backend (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 41,
+      "text": "As a Quote Analyst, I want each resolved line to show stock by warehouse, condition code, lead time and the contract or list price, so that I can see availability and the correct price without checking several systems. (#197)",
+      "status": "goal",
+      "part": "#197"
+    },
+    {
+      "line": 42,
+      "text": "Story part end (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 43,
+      "text": "Story part sides: Frontend + Backend (#203)",
+      "status": "structure",
+      "part": "#203"
+    },
+    {
+      "line": 44,
+      "text": "As a Quote Analyst, I want every RFQ from the shared mailbox and the customer portal to be captured automatically as an RFQ record with its email body and attachments linked, so that I no longer have to open each email manually before I can start a quote. (#203)",
+      "status": "goal",
+      "part": "#203"
+    },
+    {
+      "line": 45,
+      "text": "Story part end (#203)",
+      "status": "structure",
+      "part": "#203"
+    },
+    {
+      "line": 46,
+      "text": "Story part sides: Frontend + Backend (#198)",
+      "status": "structure",
+      "part": "#198"
+    },
+    {
+      "line": 47,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 48,
+      "text": "Close closes the Alternates panel and returns to the Part Resolution page. (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 49,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 50,
+      "text": "Close closes the Alternates panel. (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 51,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 52,
+      "text": "API Name: Get Fleet-Approved Alternates",
+      "status": "covered"
+    },
+    {
+      "line": 53,
+      "text": "API Description: Returns alternate parts for an RFQ line that are approved for the customer's fleet.",
+      "status": "parsed"
+    },
+    {
+      "line": 54,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 55,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+      "status": "covered"
+    },
+    {
+      "line": 56,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 57,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 58,
+      "text": "\"lineId\": \"LN-1\",",
+      "status": "structure"
+    },
+    {
+      "line": 59,
+      "text": "\"customerCode\": \"SKY01\",",
+      "status": "structure"
+    },
+    {
+      "line": 60,
+      "text": "\"fleet\": \"A320ceo\",",
+      "status": "structure"
+    },
+    {
+      "line": 61,
+      "text": "\"alternates\": [",
+      "status": "structure"
+    },
+    {
+      "line": 62,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 63,
+      "text": "\"partNumber\": \"C20195000-2\",",
+      "status": "structure"
+    },
+    {
+      "line": 64,
+      "text": "\"description\": \"Brake assembly (carbon)\",",
+      "status": "structure"
+    },
+    {
+      "line": 65,
+      "text": "\"approvalReference\": \"IPC 32-42-27\",",
+      "status": "structure"
+    },
+    {
+      "line": 66,
+      "text": "\"approvedForFleet\": true",
+      "status": "structure"
+    },
+    {
+      "line": 67,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 68,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 69,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 70,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 71,
+      "text": "Target Section: Alternates Panel",
+      "status": "covered"
+    },
+    {
+      "line": 72,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 73,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+      "status": "covered"
+    },
+    {
+      "line": 74,
+      "text": "Trigger: Click > View Alternates",
+      "status": "covered"
+    },
+    {
+      "line": 75,
+      "text": "View Alternates is on each row of the Resolved Lines Table. (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 76,
+      "text": "The clicked row's lineId and the current rfqId are sent. (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 77,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 78,
+      "text": "{partNumber} {description} {approvalReference}",
+      "status": "covered"
+    },
+    {
+      "line": 79,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 80,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 81,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 82,
+      "text": "List the approved alternates for the line; show 'No approved alternates for this fleet' when the list is empty. (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 83,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 84,
+      "text": "Show the message 'Unable to load alternates. Please try again.' (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 85,
+      "text": "Log the error and allow retry. (#198)",
+      "status": "covered",
+      "part": "#198"
+    },
+    {
+      "line": 86,
+      "text": "Story part end (#198)",
+      "status": "structure",
+      "part": "#198"
+    },
+    {
+      "line": 87,
+      "text": "Story part sides: Frontend + Backend (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 88,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 89,
+      "text": "Back to Availability & Pricing returns to the Availability and Pricing page of the RFQ the approval was opened from. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 90,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 91,
+      "text": "Back to Availability & Pricing on the Discount Approvals page navigates to Availability and Pricing with the rfqId of the selected approval. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 92,
+      "text": "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 93,
+      "text": "Validation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 94,
+      "text": "Decision Comment (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 95,
+      "text": "Required: No (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 96,
+      "text": "Maximum Length: 500 (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 97,
+      "text": "Filter Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 98,
+      "text": "Filter Type: Server-side (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 99,
+      "text": "Filter Field: status (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 100,
+      "text": "Filter Values: Pending, Approved, Rejected (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 101,
+      "text": "Default Filter: Pending (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 102,
+      "text": "Filter Mode: Single-Select (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 103,
+      "text": "Sorting Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 104,
+      "text": "Sorting Type: Server-side (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 105,
+      "text": "Sortable Columns: requestedAt, customerName, discountPercent, contractDiscountPercent, status (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 106,
+      "text": "Default Sort Column: requestedAt",
+      "status": "covered"
+    },
+    {
+      "line": 107,
+      "text": "Default Sort Order: asc",
+      "status": "structure"
+    },
+    {
+      "line": 108,
+      "text": "Natural Sort: No (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 109,
+      "text": "Date Columns: requestedAt",
+      "status": "covered"
+    },
+    {
+      "line": 110,
+      "text": "Numeric Columns: discountPercent, contractDiscountPercent",
+      "status": "covered"
+    },
+    {
+      "line": 111,
+      "text": "Null Handling: Last (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 112,
+      "text": "Case Sensitive: No (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 113,
+      "text": "Pagination Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 114,
+      "text": "Type: Server-side (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 115,
+      "text": "Page Size: 10 (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 116,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 117,
+      "text": "API Name: Get Discount Approvals",
+      "status": "covered"
+    },
+    {
+      "line": 118,
+      "text": "API Description: Returns discount requests that exceed contract terms, by status.",
+      "status": "parsed"
+    },
+    {
+      "line": 119,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 120,
+      "text": "Endpoint: /api/v1/discount-approvals",
+      "status": "covered"
+    },
+    {
+      "line": 121,
+      "text": "Query Parameters:",
+      "status": "structure"
+    },
+    {
+      "line": 122,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 123,
+      "text": "\"status\": \"Pending\",",
+      "status": "structure"
+    },
+    {
+      "line": 124,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 125,
+      "text": "\"lineId\": \"LN-1\",",
+      "status": "structure"
+    },
+    {
+      "line": 126,
+      "text": "\"sortBy\": \"requestedAt\",",
+      "status": "structure"
+    },
+    {
+      "line": 127,
+      "text": "\"sortOrder\": \"asc\",",
+      "status": "structure"
+    },
+    {
+      "line": 128,
+      "text": "\"page\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 129,
+      "text": "\"pageSize\": 10",
+      "status": "structure"
+    },
+    {
+      "line": 130,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 131,
+      "text": "rfqId and lineId are optional; when given, the table shows only that line's approvals. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 132,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 133,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 134,
+      "text": "\"items\": [",
+      "status": "structure"
+    },
+    {
+      "line": 135,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 136,
+      "text": "\"approvalId\": \"DA-20261208-0031\",",
+      "status": "structure"
+    },
+    {
+      "line": 137,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 138,
+      "text": "\"lineId\": \"LN-1\",",
+      "status": "structure"
+    },
+    {
+      "line": 139,
+      "text": "\"customerName\": \"Skyline Airways\",",
+      "status": "structure"
+    },
+    {
+      "line": 140,
+      "text": "\"partNumber\": \"C20195000\",",
+      "status": "structure"
+    },
+    {
+      "line": 141,
+      "text": "\"contractDiscountPercent\": 5.0,",
+      "status": "structure"
+    },
+    {
+      "line": 142,
+      "text": "\"discountPercent\": 9.0,",
+      "status": "structure"
+    },
+    {
+      "line": 143,
+      "text": "\"requestedBy\": \"quote.analyst\",",
+      "status": "structure"
+    },
+    {
+      "line": 144,
+      "text": "\"requestedAt\": \"2026-12-08T09:20:00Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 145,
+      "text": "\"status\": \"Pending\"",
+      "status": "structure"
+    },
+    {
+      "line": 146,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 147,
+      "text": "],",
+      "status": "structure"
+    },
+    {
+      "line": 148,
+      "text": "\"page\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 149,
+      "text": "\"pageSize\": 10,",
+      "status": "structure"
+    },
+    {
+      "line": 150,
+      "text": "\"totalCount\": 3",
+      "status": "structure"
+    },
+    {
+      "line": 151,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 152,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 153,
+      "text": "Target Section: Discount Approvals Table",
+      "status": "covered"
+    },
+    {
+      "line": 154,
+      "text": "Display Type: Table",
+      "status": "covered"
+    },
+    {
+      "line": 155,
+      "text": "API Contract: GET /api/v1/discount-approvals",
+      "status": "covered"
+    },
+    {
+      "line": 156,
+      "text": "Trigger: On Load > Page > Discount Approvals",
+      "status": "covered"
+    },
+    {
+      "line": 157,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 158,
+      "text": "{rfqId} {customerName} {partNumber} {contractDiscountPercent} {discountPercent} {requestedBy} {requestedAt} {status}",
+      "status": "covered"
+    },
+    {
+      "line": 159,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 160,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 161,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 162,
+      "text": "Render the discount requests and update pagination using totalCount. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 163,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 164,
+      "text": "Show the message 'Unable to load discount approvals. Please try again.' (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 165,
+      "text": "Keep the current filter and sort selections. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 166,
+      "text": "Log the error and show a Retry button. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 167,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 168,
+      "text": "API Name: Decide Discount Approval",
+      "status": "covered"
+    },
+    {
+      "line": 169,
+      "text": "API Description: Records the Sales Manager's approval or rejection of a discount beyond contract.",
+      "status": "parsed"
+    },
+    {
+      "line": 170,
+      "text": "Method: POST",
+      "status": "covered"
+    },
+    {
+      "line": 171,
+      "text": "Endpoint: /api/v1/discount-approvals/{approvalId}/decision",
+      "status": "covered"
+    },
+    {
+      "line": 172,
+      "text": "Request:",
+      "status": "structure"
+    },
+    {
+      "line": 173,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 174,
+      "text": "\"decision\": \"Approved\",",
+      "status": "structure"
+    },
+    {
+      "line": 175,
+      "text": "\"comment\": \"Approved for fleet campaign Q1.\"",
+      "status": "structure"
+    },
+    {
+      "line": 176,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 177,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 178,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 179,
+      "text": "\"approvalId\": \"DA-20261208-0031\",",
+      "status": "structure"
+    },
+    {
+      "line": 180,
+      "text": "\"status\": \"Approved\",",
+      "status": "structure"
+    },
+    {
+      "line": 181,
+      "text": "\"decidedBy\": \"sales.manager\",",
+      "status": "structure"
+    },
+    {
+      "line": 182,
+      "text": "\"decidedAt\": \"2026-12-08T10:02:17Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 183,
+      "text": "\"lineReleased\": true",
+      "status": "structure"
+    },
+    {
+      "line": 184,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 185,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 186,
+      "text": "Target Section: Decision Form",
+      "status": "covered"
+    },
+    {
+      "line": 187,
+      "text": "Display Type: Form Submission",
+      "status": "parsed"
+    },
+    {
+      "line": 188,
+      "text": "API Contract: POST /api/v1/discount-approvals/{approvalId}/decision",
+      "status": "covered"
+    },
+    {
+      "line": 189,
+      "text": "Trigger: Click > Approve or Reject",
+      "status": "covered"
+    },
+    {
+      "line": 190,
+      "text": "Approve sends decision Approved; Reject sends decision Rejected; Cancel closes the dialog without saving. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 191,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 192,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 193,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 194,
+      "text": "Show the confirmation 'Decision saved' and refresh the table. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 195,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 196,
+      "text": "Show the error message returned by the API and keep the comment. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 197,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 198,
+      "text": "API Name: Get My Permissions",
+      "status": "covered"
+    },
+    {
+      "line": 199,
+      "text": "API Description: Returns what the signed-in user may do.",
+      "status": "parsed"
+    },
+    {
+      "line": 200,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 201,
+      "text": "Endpoint: /api/v1/users/me/permissions",
+      "status": "covered"
+    },
+    {
+      "line": 202,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 203,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 204,
+      "text": "\"canDecideDiscounts\": true",
+      "status": "structure"
+    },
+    {
+      "line": 205,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 206,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 207,
+      "text": "Target Section: Discount Approvals Table",
+      "status": "covered"
+    },
+    {
+      "line": 208,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 209,
+      "text": "API Contract: GET /api/v1/users/me/permissions",
+      "status": "covered"
+    },
+    {
+      "line": 210,
+      "text": "Trigger: On Load > Page > Discount Approvals",
+      "status": "covered"
+    },
+    {
+      "line": 211,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 212,
+      "text": "Show Loading: No",
+      "status": "structure"
+    },
+    {
+      "line": 213,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 214,
+      "text": "Show Approve and Reject only when canDecideDiscounts is true. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 215,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 216,
+      "text": "Hide Approve and Reject. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 217,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 218,
+      "text": "API Name: Get Discount Approval Summary",
+      "status": "covered"
+    },
+    {
+      "line": 219,
+      "text": "API Description: Returns the counts shown above the approvals table.",
+      "status": "parsed"
+    },
+    {
+      "line": 220,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 221,
+      "text": "Endpoint: /api/v1/discount-approvals/summary",
+      "status": "covered"
+    },
+    {
+      "line": 222,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 223,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 224,
+      "text": "\"pendingCount\": 7,",
+      "status": "structure"
+    },
+    {
+      "line": 225,
+      "text": "\"oldestWaitingMinutes\": 192,",
+      "status": "structure"
+    },
+    {
+      "line": 226,
+      "text": "\"approvedTodayCount\": 4,",
+      "status": "structure"
+    },
+    {
+      "line": 227,
+      "text": "\"rejectedTodayCount\": 1",
+      "status": "structure"
+    },
+    {
+      "line": 228,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 229,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 230,
+      "text": "Target Section: Summary chips",
+      "status": "covered"
+    },
+    {
+      "line": 231,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 232,
+      "text": "API Contract: GET /api/v1/discount-approvals/summary",
+      "status": "covered"
+    },
+    {
+      "line": 233,
+      "text": "Trigger: On Load > Page > Discount Approvals",
+      "status": "covered"
+    },
+    {
+      "line": 234,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 235,
+      "text": "{pendingCount} {oldestWaitingMinutes} {approvedTodayCount} {rejectedTodayCount}",
+      "status": "covered"
+    },
+    {
+      "line": 236,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 237,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 238,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 239,
+      "text": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 240,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 241,
+      "text": "Show the message 'Unable to load the approval summary.' (#196)",
+      "status": "covered",
+      "part": "#196"
+    },
+    {
+      "line": 242,
+      "text": "Story part end (#196)",
+      "status": "structure",
+      "part": "#196"
+    },
+    {
+      "line": 243,
+      "text": "Story part sides: Frontend + Backend (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 244,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 245,
+      "text": "Back to Extracted Lines returns to the Extracted Lines page. Availability & Pricing opens the Availability and Pricing page for the same RFQ. (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 246,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 247,
+      "text": "Back to Extracted Lines navigates to Extracted Lines with the current rfqId. (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 248,
+      "text": "Availability & Pricing navigates to Availability and Pricing with the current rfqId. (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 249,
+      "text": "Filter Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 250,
+      "text": "Filter Type: Client-side (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 251,
+      "text": "Filter Field: matchStatus (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 252,
+      "text": "Filter Values: All, Matched, Superseded, No Match (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 253,
+      "text": "Default Filter: All (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 254,
+      "text": "Filter Mode: Single-Select (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 255,
+      "text": "Sorting Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 256,
+      "text": "Sorting Type: Client-side (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 257,
+      "text": "Sortable Columns: lineNumber, requestedPartNumber, quotedPartNumber, matchStatus (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 258,
+      "text": "Default Sort Column: lineNumber",
+      "status": "covered"
+    },
+    {
+      "line": 259,
+      "text": "Default Sort Order: asc",
+      "status": "structure"
+    },
+    {
+      "line": 260,
+      "text": "Natural Sort: Yes (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 261,
+      "text": "Date Columns: None",
+      "status": "covered"
+    },
+    {
+      "line": 262,
+      "text": "Numeric Columns: lineNumber",
+      "status": "covered"
+    },
+    {
+      "line": 263,
+      "text": "Null Handling: Last (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 264,
+      "text": "Case Sensitive: No (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 265,
+      "text": "Search Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 266,
+      "text": "Target: Resolved Lines Table (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 267,
+      "text": "Search Type: Client-side (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 268,
+      "text": "Search Fields: requestedPartNumber, quotedPartNumber, description (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 269,
+      "text": "Search Input: Search part number or description (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 270,
+      "text": "Search Trigger: As you type (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 271,
+      "text": "Pagination Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 272,
+      "text": "Type: Client-side (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 273,
+      "text": "Page Size: 10 (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 274,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 275,
+      "text": "API Name: Get Resolved RFQ Lines",
+      "status": "covered"
+    },
+    {
+      "line": 276,
+      "text": "API Description: Returns each RFQ line matched to the Satair catalogue, including supersession results.",
+      "status": "parsed"
+    },
+    {
+      "line": 277,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 278,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/part-resolution",
+      "status": "covered"
+    },
+    {
+      "line": 279,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 280,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 281,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 282,
+      "text": "\"lines\": [",
+      "status": "structure"
+    },
+    {
+      "line": 283,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 284,
+      "text": "\"lineId\": \"LN-1\",",
+      "status": "structure"
+    },
+    {
+      "line": 285,
+      "text": "\"lineNumber\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 286,
+      "text": "\"requestedPartNumber\": \"C20195000\",",
+      "status": "structure"
+    },
+    {
+      "line": 287,
+      "text": "\"quotedPartNumber\": \"C20195000\",",
+      "status": "structure"
+    },
+    {
+      "line": 288,
+      "text": "\"description\": \"Brake assembly\",",
+      "status": "structure"
+    },
+    {
+      "line": 289,
+      "text": "\"matchStatus\": \"Matched\",",
+      "status": "structure"
+    },
+    {
+      "line": 290,
+      "text": "\"supersededBy\": null",
+      "status": "structure"
+    },
+    {
+      "line": 291,
+      "text": "},",
+      "status": "structure"
+    },
+    {
+      "line": 292,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 293,
+      "text": "\"lineId\": \"LN-2\",",
+      "status": "structure"
+    },
+    {
+      "line": 294,
+      "text": "\"lineNumber\": 2,",
+      "status": "structure"
+    },
+    {
+      "line": 295,
+      "text": "\"requestedPartNumber\": \"D23189000-7\",",
+      "status": "structure"
+    },
+    {
+      "line": 296,
+      "text": "\"quotedPartNumber\": \"D23189000-9\",",
+      "status": "structure"
+    },
+    {
+      "line": 297,
+      "text": "\"description\": \"Wheel bearing\",",
+      "status": "structure"
+    },
+    {
+      "line": 298,
+      "text": "\"matchStatus\": \"Superseded\",",
+      "status": "structure"
+    },
+    {
+      "line": 299,
+      "text": "\"supersededBy\": \"D23189000-9\"",
+      "status": "structure"
+    },
+    {
+      "line": 300,
+      "text": "},",
+      "status": "structure"
+    },
+    {
+      "line": 301,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 302,
+      "text": "\"lineId\": \"LN-3\",",
+      "status": "structure"
+    },
+    {
+      "line": 303,
+      "text": "\"lineNumber\": 3,",
+      "status": "structure"
+    },
+    {
+      "line": 304,
+      "text": "\"requestedPartNumber\": \"XX-11022\",",
+      "status": "structure"
+    },
+    {
+      "line": 305,
+      "text": "\"quotedPartNumber\": null,",
+      "status": "structure"
+    },
+    {
+      "line": 306,
+      "text": "\"description\": null,",
+      "status": "structure"
+    },
+    {
+      "line": 307,
+      "text": "\"matchStatus\": \"No Match\",",
+      "status": "structure"
+    },
+    {
+      "line": 308,
+      "text": "\"supersededBy\": null",
+      "status": "structure"
+    },
+    {
+      "line": 309,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 310,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 311,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 312,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 313,
+      "text": "Target Section: Resolved Lines Table",
+      "status": "covered"
+    },
+    {
+      "line": 314,
+      "text": "Display Type: Table",
+      "status": "covered"
+    },
+    {
+      "line": 315,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}/part-resolution",
+      "status": "covered"
+    },
+    {
+      "line": 316,
+      "text": "Trigger: On Load > Page > Part Resolution",
+      "status": "covered"
+    },
+    {
+      "line": 317,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 318,
+      "text": "{lineNumber} {requestedPartNumber} {quotedPartNumber} {description} {matchStatus}",
+      "status": "covered"
+    },
+    {
+      "line": 319,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 320,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 321,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 322,
+      "text": "Render each line with its match status; show the replacement part for superseded lines. (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 323,
+      "text": "Flag No Match lines for analyst review. (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 324,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 325,
+      "text": "Show the message 'Unable to resolve parts. Please try again.' (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 326,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 327,
+      "text": "API Name: Get Part Resolution Summary",
+      "status": "covered"
+    },
+    {
+      "line": 328,
+      "text": "API Description: Returns the line counts shown above the Resolved Lines table.",
+      "status": "parsed"
+    },
+    {
+      "line": 329,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 330,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/part-resolution/summary",
+      "status": "covered"
+    },
+    {
+      "line": 331,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 332,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 333,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 334,
+      "text": "\"totalLines\": 12,",
+      "status": "structure"
+    },
+    {
+      "line": 335,
+      "text": "\"matchedCount\": 7,",
+      "status": "structure"
+    },
+    {
+      "line": 336,
+      "text": "\"supersededCount\": 3,",
+      "status": "structure"
+    },
+    {
+      "line": 337,
+      "text": "\"noMatchCount\": 2",
+      "status": "structure"
+    },
+    {
+      "line": 338,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 339,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 340,
+      "text": "Target Section: Match summary",
+      "status": "covered"
+    },
+    {
+      "line": 341,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 342,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}/part-resolution/summary",
+      "status": "covered"
+    },
+    {
+      "line": 343,
+      "text": "Trigger: On Load > Page > Part Resolution",
+      "status": "covered"
+    },
+    {
+      "line": 344,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 345,
+      "text": "{totalLines} {matchedCount} {supersededCount} {noMatchCount}",
+      "status": "covered"
+    },
+    {
+      "line": 346,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 347,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 348,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 349,
+      "text": "Show Total lines, Matched, Superseded and No Match with their counts. (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 350,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 351,
+      "text": "Show the message 'Unable to load the line summary.' (#199)",
+      "status": "covered",
+      "part": "#199"
+    },
+    {
+      "line": 352,
+      "text": "Story part end (#199)",
+      "status": "structure",
+      "part": "#199"
+    },
+    {
+      "line": 353,
+      "text": "Story part sides: Frontend + Backend (#200)",
+      "status": "structure",
+      "part": "#200"
+    },
+    {
+      "line": 354,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 355,
+      "text": "None (#200)",
+      "status": "covered",
+      "part": "#200"
+    },
+    {
+      "line": 356,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 357,
+      "text": "No navigation generation required for this story. (#200)",
+      "status": "not-in-plan",
+      "part": "#200"
+    },
+    {
+      "line": 358,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 359,
+      "text": "API Name: Get AOG Timer",
+      "status": "covered"
+    },
+    {
+      "line": 360,
+      "text": "API Description: Returns the AOG timer state for an RFQ.",
+      "status": "parsed"
+    },
+    {
+      "line": 361,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 362,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/aog-timer",
+      "status": "covered"
+    },
+    {
+      "line": 363,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 364,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 365,
+      "text": "\"rfqId\": \"RFQ-20261208-00421\",",
+      "status": "structure"
+    },
+    {
+      "line": 366,
+      "text": "\"timerStartedAt\": \"2026-12-08T08:55:03Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 367,
+      "text": "\"dueAt\": \"2026-12-08T09:10:03Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 368,
+      "text": "\"remainingSeconds\": 412,",
+      "status": "structure"
+    },
+    {
+      "line": 369,
+      "text": "\"state\": \"Running\",",
+      "status": "structure"
+    },
+    {
+      "line": 370,
+      "text": "\"acknowledgedAt\": null,",
+      "status": "structure"
+    },
+    {
+      "line": 371,
+      "text": "\"acknowledgedBy\": null",
+      "status": "structure"
+    },
+    {
+      "line": 372,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 373,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 374,
+      "text": "Target Section: AOG Timer Banner",
+      "status": "covered"
+    },
+    {
+      "line": 375,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 376,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}/aog-timer",
+      "status": "covered"
+    },
+    {
+      "line": 377,
+      "text": "Trigger: On Load > Page > RFQ Detail",
+      "status": "covered"
+    },
+    {
+      "line": 378,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 379,
+      "text": "{timerStartedAt} {dueAt} {remainingSeconds} {state} {acknowledgedAt} {acknowledgedBy}",
+      "status": "covered"
+    },
+    {
+      "line": 380,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 381,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 382,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 383,
+      "text": "Show the countdown with the due time and the timer state (Running, Acknowledged or Breached). (#200)",
+      "status": "covered",
+      "part": "#200"
+    },
+    {
+      "line": 384,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 385,
+      "text": "Show the message 'Unable to load the AOG timer.' (#200)",
+      "status": "covered",
+      "part": "#200"
+    },
+    {
+      "line": 386,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 387,
+      "text": "API Name: Acknowledge AOG Request",
+      "status": "covered"
+    },
+    {
+      "line": 388,
+      "text": "API Description: Records acknowledgement and start of priority handling for an AOG RFQ and stops the timer.",
+      "status": "parsed"
+    },
+    {
+      "line": 389,
+      "text": "Method: POST",
+      "status": "covered"
+    },
+    {
+      "line": 390,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "status": "covered"
+    },
+    {
+      "line": 391,
+      "text": "Request:",
+      "status": "structure"
+    },
+    {
+      "line": 392,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 393,
+      "text": "\"acknowledgedBy\": \"quote.analyst\",",
+      "status": "structure"
+    },
+    {
+      "line": 394,
+      "text": "\"priorityHandlingStarted\": true",
+      "status": "structure"
+    },
+    {
+      "line": 395,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 396,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 397,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 398,
+      "text": "\"rfqId\": \"RFQ-20261208-00421\",",
+      "status": "structure"
+    },
+    {
+      "line": 399,
+      "text": "\"state\": \"Acknowledged\",",
+      "status": "structure"
+    },
+    {
+      "line": 400,
+      "text": "\"acknowledgedAt\": \"2026-12-08T09:02:41Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 401,
+      "text": "\"acknowledgedBy\": \"quote.analyst\",",
+      "status": "structure"
+    },
+    {
+      "line": 402,
+      "text": "\"withinTarget\": true",
+      "status": "structure"
+    },
+    {
+      "line": 403,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 404,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 405,
+      "text": "Target Section: RFQ Detail > AOG Timer Banner",
+      "status": "covered"
+    },
+    {
+      "line": 406,
+      "text": "Display Type: Form Submission",
+      "status": "parsed"
+    },
+    {
+      "line": 407,
+      "text": "API Contract: POST /api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "status": "covered"
+    },
+    {
+      "line": 408,
+      "text": "Trigger: Click > Acknowledge AOG",
+      "status": "covered"
+    },
+    {
+      "line": 409,
+      "text": "Acknowledge AOG has no input fields: it sends acknowledgedBy as the signed-in user and priorityHandlingStarted true. (#200)",
+      "status": "covered",
+      "part": "#200"
+    },
+    {
+      "line": 410,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 411,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 412,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 413,
+      "text": "Stop the countdown and show 'Acknowledged at ' with Within target or Breached. (#200)",
+      "status": "covered",
+      "part": "#200"
+    },
+    {
+      "line": 414,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 415,
+      "text": "Show the error message returned by the API and keep the timer running. (#200)",
+      "status": "covered",
+      "part": "#200"
+    },
+    {
+      "line": 416,
+      "text": "Story part end (#200)",
+      "status": "structure",
+      "part": "#200"
+    },
+    {
+      "line": 417,
+      "text": "Story part sides: Frontend + Backend (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 418,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 419,
+      "text": "Clicking a row or its Open RFQ button in the Analyst Queue opens the RFQ Detail page for that RFQ. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 420,
+      "text": "The left menu's Analyst Queue opens the Analyst Queue page. The left menu's Discount Approvals opens the Discount Approvals page. (#201)",
+      "status": "not-in-plan",
+      "part": "#201"
+    },
+    {
+      "line": 421,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 422,
+      "text": "Row click navigates to RFQ Detail with the selected rfqId. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 423,
+      "text": "Open RFQ button navigates to RFQ Detail with the selected rfqId. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 424,
+      "text": "Analyst Queue (left menu) navigates to Analyst Queue. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 425,
+      "text": "Discount Approvals (left menu) navigates to Discount Approvals. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 426,
+      "text": "Filter Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 427,
+      "text": "Filter Type: Server-side (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 428,
+      "text": "Filter Field: classification (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 429,
+      "text": "Filter Values: All, RFQ, Follow-up, Non-RFQ (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 430,
+      "text": "Default Filter: RFQ (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 431,
+      "text": "Filter Mode: Single-Select (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 432,
+      "text": "Sorting Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 433,
+      "text": "Sorting Type: Server-side (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 434,
+      "text": "Sortable Columns: priority, receivedAt, customerName, channel, status (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 435,
+      "text": "Default Sort Column: priority",
+      "status": "covered"
+    },
+    {
+      "line": 436,
+      "text": "Default Sort Order: desc",
+      "status": "covered"
+    },
+    {
+      "line": 437,
+      "text": "Natural Sort: No (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 438,
+      "text": "Date Columns: receivedAt",
+      "status": "covered"
+    },
+    {
+      "line": 439,
+      "text": "Numeric Columns: None",
+      "status": "covered"
+    },
+    {
+      "line": 440,
+      "text": "Null Handling: Last (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 441,
+      "text": "Case Sensitive: No (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 442,
+      "text": "Search Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 443,
+      "text": "Target: Analyst Queue Table (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 444,
+      "text": "Search Type: Server-side (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 445,
+      "text": "Search Fields: rfqId, customerName, subject (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 446,
+      "text": "Query Parameter: search (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 447,
+      "text": "Search Input: Search customer, subject or RFQ ID (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 448,
+      "text": "Search Trigger: As you type (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 449,
+      "text": "Pagination Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 450,
+      "text": "Type: Server-side (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 451,
+      "text": "Page Size: 25 (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 452,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 453,
+      "text": "API Name: Get Analyst Queue",
+      "status": "covered"
+    },
+    {
+      "line": 454,
+      "text": "API Description: Returns classified RFQs with AOG requests ordered ahead of routine ones.",
+      "status": "parsed"
+    },
+    {
+      "line": 455,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 456,
+      "text": "Endpoint: /api/v1/rfqs",
+      "status": "covered"
+    },
+    {
+      "line": 457,
+      "text": "Query Parameters:",
+      "status": "structure"
+    },
+    {
+      "line": 458,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 459,
+      "text": "\"classification\": \"RFQ\",",
+      "status": "structure"
+    },
+    {
+      "line": 460,
+      "text": "\"search\": \"\",",
+      "status": "structure"
+    },
+    {
+      "line": 461,
+      "text": "\"sortBy\": \"priority\",",
+      "status": "structure"
+    },
+    {
+      "line": 462,
+      "text": "\"sortOrder\": \"desc\",",
+      "status": "structure"
+    },
+    {
+      "line": 463,
+      "text": "\"priority\": \"Routine\",",
+      "status": "structure"
+    },
+    {
+      "line": 464,
+      "text": "\"page\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 465,
+      "text": "\"pageSize\": 25",
+      "status": "structure"
+    },
+    {
+      "line": 466,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 467,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 468,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 469,
+      "text": "\"items\": [",
+      "status": "structure"
+    },
+    {
+      "line": 470,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 471,
+      "text": "\"rfqId\": \"RFQ-20261208-00421\",",
+      "status": "structure"
+    },
+    {
+      "line": 472,
+      "text": "\"priority\": \"AOG\",",
+      "status": "structure"
+    },
+    {
+      "line": 473,
+      "text": "\"aogIndicator\": \"Subject contains 'AOG'\",",
+      "status": "structure"
+    },
+    {
+      "line": 474,
+      "text": "\"classification\": \"RFQ\",",
+      "status": "structure"
+    },
+    {
+      "line": 475,
+      "text": "\"customerName\": \"Skyline Airways\",",
+      "status": "structure"
+    },
+    {
+      "line": 476,
+      "text": "\"subject\": \"AOG - hydraulic pump quote needed\",",
+      "status": "structure"
+    },
+    {
+      "line": 477,
+      "text": "\"channel\": \"CustomerPortal\",",
+      "status": "structure"
+    },
+    {
+      "line": 478,
+      "text": "\"receivedAt\": \"2026-12-08T08:55:03Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 479,
+      "text": "\"status\": \"Captured\"",
+      "status": "structure"
+    },
+    {
+      "line": 480,
+      "text": "},",
+      "status": "structure"
+    },
+    {
+      "line": 481,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 482,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 483,
+      "text": "\"priority\": \"Routine\",",
+      "status": "structure"
+    },
+    {
+      "line": 484,
+      "text": "\"aogIndicator\": null,",
+      "status": "structure"
+    },
+    {
+      "line": 485,
+      "text": "\"classification\": \"RFQ\",",
+      "status": "structure"
+    },
+    {
+      "line": 486,
+      "text": "\"customerName\": \"Nordic Regional\",",
+      "status": "structure"
+    },
+    {
+      "line": 487,
+      "text": "\"subject\": \"RFQ - A320 brake assemblies\",",
+      "status": "structure"
+    },
+    {
+      "line": 488,
+      "text": "\"channel\": \"SharedMailbox\",",
+      "status": "structure"
+    },
+    {
+      "line": 489,
+      "text": "\"receivedAt\": \"2026-12-08T08:42:10Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 490,
+      "text": "\"status\": \"Captured\"",
+      "status": "structure"
+    },
+    {
+      "line": 491,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 492,
+      "text": "],",
+      "status": "structure"
+    },
+    {
+      "line": 493,
+      "text": "\"page\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 494,
+      "text": "\"pageSize\": 25,",
+      "status": "structure"
+    },
+    {
+      "line": 495,
+      "text": "\"totalCount\": 38",
+      "status": "structure"
+    },
+    {
+      "line": 496,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 497,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 498,
+      "text": "Target Section: Analyst Queue Table",
+      "status": "covered"
+    },
+    {
+      "line": 499,
+      "text": "Display Type: Table",
+      "status": "covered"
+    },
+    {
+      "line": 500,
+      "text": "API Contract: GET /api/v1/rfqs",
+      "status": "covered"
+    },
+    {
+      "line": 501,
+      "text": "Trigger: On Load > Page > Analyst Queue",
+      "status": "covered"
+    },
+    {
+      "line": 502,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 503,
+      "text": "{priority} {rfqId} {customerName} {subject} {aogIndicator} {channel} {receivedAt} {status}",
+      "status": "covered"
+    },
+    {
+      "line": 504,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 505,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 506,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 507,
+      "text": "Render the routine RFQs by received time; AOG requests are shown as cards above the table. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 508,
+      "text": "Update pagination using totalCount. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 509,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 510,
+      "text": "Show the message 'Unable to load the queue. Please try again.' (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 511,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 512,
+      "text": "API Name: Get Analyst Queue Summary",
+      "status": "covered"
+    },
+    {
+      "line": 513,
+      "text": "API Description: Returns the counts shown above the analyst queue.",
+      "status": "parsed"
+    },
+    {
+      "line": 514,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 515,
+      "text": "Endpoint: /api/v1/rfqs/summary",
+      "status": "covered"
+    },
+    {
+      "line": 516,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 517,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 518,
+      "text": "\"aogAwaitingCount\": 3,",
+      "status": "structure"
+    },
+    {
+      "line": 519,
+      "text": "\"oldestAogDueInSeconds\": 72,",
+      "status": "structure"
+    },
+    {
+      "line": 520,
+      "text": "\"openRfqCount\": 47,",
+      "status": "structure"
+    },
+    {
+      "line": 521,
+      "text": "\"followUpCount\": 9,",
+      "status": "structure"
+    },
+    {
+      "line": 522,
+      "text": "\"followUpsWaitingOver2h\": 2,",
+      "status": "structure"
+    },
+    {
+      "line": 523,
+      "text": "\"receivedTodayCount\": 62,",
+      "status": "structure"
+    },
+    {
+      "line": 524,
+      "text": "\"receivedTodayMailbox\": 41,",
+      "status": "structure"
+    },
+    {
+      "line": 525,
+      "text": "\"receivedTodayPortal\": 21",
+      "status": "structure"
+    },
+    {
+      "line": 526,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 527,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 528,
+      "text": "Target Section: KPIs",
+      "status": "covered"
+    },
+    {
+      "line": 529,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 530,
+      "text": "API Contract: GET /api/v1/rfqs/summary",
+      "status": "covered"
+    },
+    {
+      "line": 531,
+      "text": "Trigger: On Load > Page > Analyst Queue",
+      "status": "covered"
+    },
+    {
+      "line": 532,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 533,
+      "text": "{aogAwaitingCount} {oldestAogDueInSeconds} {openRfqCount} {followUpCount} {followUpsWaitingOver2h} {receivedTodayCount} {receivedTodayMailbox} {receivedTodayPortal}",
+      "status": "covered"
+    },
+    {
+      "line": 534,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 535,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 536,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 537,
+      "text": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 538,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 539,
+      "text": "Show the message 'Unable to load the queue summary.' (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 540,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 541,
+      "text": "API Name: Get Unacknowledged AOG Requests",
+      "status": "covered"
+    },
+    {
+      "line": 542,
+      "text": "API Description: Returns AOG RFQs that are not yet acknowledged, oldest first.",
+      "status": "parsed"
+    },
+    {
+      "line": 543,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 544,
+      "text": "Endpoint: /api/v1/rfqs/aog-pending",
+      "status": "covered"
+    },
+    {
+      "line": 545,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 546,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 547,
+      "text": "\"items\": [",
+      "status": "structure"
+    },
+    {
+      "line": 548,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 549,
+      "text": "\"rfqId\": \"RFQ-20261208-00421\",",
+      "status": "structure"
+    },
+    {
+      "line": 550,
+      "text": "\"subject\": \"A320 grounded (MSN 5521)\",",
+      "status": "structure"
+    },
+    {
+      "line": 551,
+      "text": "\"customerName\": \"Lufthansa Technik\",",
+      "status": "structure"
+    },
+    {
+      "line": 552,
+      "text": "\"partNumber\": \"D23189000-5\",",
+      "status": "structure"
+    },
+    {
+      "line": 553,
+      "text": "\"status\": \"New\",",
+      "status": "structure"
+    },
+    {
+      "line": 554,
+      "text": "\"remainingSeconds\": 72",
+      "status": "structure"
+    },
+    {
+      "line": 555,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 556,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 557,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 558,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 559,
+      "text": "Target Section: AOG cards",
+      "status": "covered"
+    },
+    {
+      "line": 560,
+      "text": "Display Type: Cards",
+      "status": "covered"
+    },
+    {
+      "line": 561,
+      "text": "API Contract: GET /api/v1/rfqs/aog-pending",
+      "status": "covered"
+    },
+    {
+      "line": 562,
+      "text": "Trigger: On Load > Page > Analyst Queue",
+      "status": "covered"
+    },
+    {
+      "line": 563,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 564,
+      "text": "{rfqId} {subject} {customerName} {partNumber} {status} {remainingSeconds}",
+      "status": "covered"
+    },
+    {
+      "line": 565,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 566,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 567,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 568,
+      "text": "Render one card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button. Open RFQ navigates to RFQ Detail with the card's rfqId. (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 569,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 570,
+      "text": "Show the message 'Unable to load AOG requests.' (#201)",
+      "status": "covered",
+      "part": "#201"
+    },
+    {
+      "line": 571,
+      "text": "Story part end (#201)",
+      "status": "structure",
+      "part": "#201"
+    },
+    {
+      "line": 572,
+      "text": "Story part sides: Frontend + Backend (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 573,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 574,
+      "text": "Back to RFQ Detail returns to the RFQ Detail page. Part Resolution opens the Part Resolution page for the same RFQ. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 575,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 576,
+      "text": "Back to RFQ Detail navigates to RFQ Detail with the current rfqId. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 577,
+      "text": "Part Resolution navigates to Part Resolution with the current rfqId. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 578,
+      "text": "Validation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 579,
+      "text": "Part Number (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 580,
+      "text": "Required: Yes (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 581,
+      "text": "Maximum Length: 40 (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 582,
+      "text": "Quantity (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 583,
+      "text": "Required: Yes (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 584,
+      "text": "Filter Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 585,
+      "text": "Filter Type: Client-side (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 586,
+      "text": "Filter Field: reviewStatus (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 587,
+      "text": "Filter Values: All, Needs Review, Confirmed (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 588,
+      "text": "Default Filter: All (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 589,
+      "text": "Filter Mode: Single-Select (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 590,
+      "text": "Sorting Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 591,
+      "text": "Sorting Type: Client-side (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 592,
+      "text": "Sortable Columns: lineNumber, partNumber, quantity, confidenceScore, reviewStatus (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 593,
+      "text": "Default Sort Column: lineNumber",
+      "status": "covered"
+    },
+    {
+      "line": 594,
+      "text": "Default Sort Order: asc",
+      "status": "structure"
+    },
+    {
+      "line": 595,
+      "text": "Natural Sort: Yes (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 596,
+      "text": "Date Columns: None",
+      "status": "covered"
+    },
+    {
+      "line": 597,
+      "text": "Numeric Columns: lineNumber, quantity, confidenceScore",
+      "status": "covered"
+    },
+    {
+      "line": 598,
+      "text": "Null Handling: Last (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 599,
+      "text": "Case Sensitive: No (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 600,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 601,
+      "text": "API Name: Get Extracted RFQ Lines",
+      "status": "covered"
+    },
+    {
+      "line": 602,
+      "text": "API Description: Returns the customer details and part lines extracted from an RFQ with a confidence score per line.",
+      "status": "parsed"
+    },
+    {
+      "line": 603,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 604,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/lines",
+      "status": "covered"
+    },
+    {
+      "line": 605,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 606,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 607,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 608,
+      "text": "\"customer\": {",
+      "status": "structure"
+    },
+    {
+      "line": 609,
+      "text": "\"name\": \"Skyline Airways\",",
+      "status": "structure"
+    },
+    {
+      "line": 610,
+      "text": "\"customerCode\": \"SKY01\",",
+      "status": "structure"
+    },
+    {
+      "line": 611,
+      "text": "\"confidenceScore\": 0.97",
+      "status": "structure"
+    },
+    {
+      "line": 612,
+      "text": "},",
+      "status": "structure"
+    },
+    {
+      "line": 613,
+      "text": "\"reviewThreshold\": 0.8,",
+      "status": "structure"
+    },
+    {
+      "line": 614,
+      "text": "\"lines\": [",
+      "status": "structure"
+    },
+    {
+      "line": 615,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 616,
+      "text": "\"lineId\": \"LN-1\",",
+      "status": "structure"
+    },
+    {
+      "line": 617,
+      "text": "\"lineNumber\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 618,
+      "text": "\"partNumber\": \"C20195000\",",
+      "status": "structure"
+    },
+    {
+      "line": 619,
+      "text": "\"quantity\": 4,",
+      "status": "structure"
+    },
+    {
+      "line": 620,
+      "text": "\"confidenceScore\": 0.93,",
+      "status": "structure"
+    },
+    {
+      "line": 621,
+      "text": "\"reviewStatus\": \"Confirmed\"",
+      "status": "structure"
+    },
+    {
+      "line": 622,
+      "text": "},",
+      "status": "structure"
+    },
+    {
+      "line": 623,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 624,
+      "text": "\"lineId\": \"LN-2\",",
+      "status": "structure"
+    },
+    {
+      "line": 625,
+      "text": "\"lineNumber\": 2,",
+      "status": "structure"
+    },
+    {
+      "line": 626,
+      "text": "\"partNumber\": \"D23189000-7\",",
+      "status": "structure"
+    },
+    {
+      "line": 627,
+      "text": "\"quantity\": 2,",
+      "status": "structure"
+    },
+    {
+      "line": 628,
+      "text": "\"confidenceScore\": 0.61,",
+      "status": "structure"
+    },
+    {
+      "line": 629,
+      "text": "\"reviewStatus\": \"Needs Review\"",
+      "status": "structure"
+    },
+    {
+      "line": 630,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 631,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 632,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 633,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 634,
+      "text": "Target Section: Extracted Lines Table",
+      "status": "covered"
+    },
+    {
+      "line": 635,
+      "text": "Display Type: Table",
+      "status": "covered"
+    },
+    {
+      "line": 636,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}/lines",
+      "status": "covered"
+    },
+    {
+      "line": 637,
+      "text": "Trigger: On Load > Page > Extracted Lines",
+      "status": "covered"
+    },
+    {
+      "line": 638,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 639,
+      "text": "{lineNumber} {partNumber} {quantity} {confidenceScore} {reviewStatus}",
+      "status": "covered"
+    },
+    {
+      "line": 640,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 641,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 642,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 643,
+      "text": "Show the customer details above the table and render each extracted line. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 644,
+      "text": "Highlight lines whose confidenceScore is below reviewThreshold as Needs Review. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 645,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 646,
+      "text": "Show the message 'Unable to load extracted lines. Please try again.' (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 647,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 648,
+      "text": "API Name: Update Extracted RFQ Line",
+      "status": "covered"
+    },
+    {
+      "line": 649,
+      "text": "API Description: Saves an analyst correction or confirmation for one extracted line.",
+      "status": "parsed"
+    },
+    {
+      "line": 650,
+      "text": "Method: PUT",
+      "status": "structure"
+    },
+    {
+      "line": 651,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "status": "covered"
+    },
+    {
+      "line": 652,
+      "text": "Request:",
+      "status": "structure"
+    },
+    {
+      "line": 653,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 654,
+      "text": "\"partNumber\": \"D23189000-7\",",
+      "status": "structure"
+    },
+    {
+      "line": 655,
+      "text": "\"quantity\": 3,",
+      "status": "structure"
+    },
+    {
+      "line": 656,
+      "text": "\"reviewStatus\": \"Confirmed\"",
+      "status": "structure"
+    },
+    {
+      "line": 657,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 658,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 659,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 660,
+      "text": "\"lineId\": \"LN-2\",",
+      "status": "structure"
+    },
+    {
+      "line": 661,
+      "text": "\"partNumber\": \"D23189000-7\",",
+      "status": "structure"
+    },
+    {
+      "line": 662,
+      "text": "\"quantity\": 3,",
+      "status": "structure"
+    },
+    {
+      "line": 663,
+      "text": "\"confidenceScore\": 0.61,",
+      "status": "structure"
+    },
+    {
+      "line": 664,
+      "text": "\"reviewStatus\": \"Confirmed\",",
+      "status": "structure"
+    },
+    {
+      "line": 665,
+      "text": "\"updatedBy\": \"quote.analyst\",",
+      "status": "structure"
+    },
+    {
+      "line": 666,
+      "text": "\"updatedAt\": \"2026-12-08T09:05:31Z\"",
+      "status": "structure"
+    },
+    {
+      "line": 667,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 668,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 669,
+      "text": "Target Section: Extracted Lines > Edit Line Form",
+      "status": "covered"
+    },
+    {
+      "line": 670,
+      "text": "Display Type: Form Submission",
+      "status": "parsed"
+    },
+    {
+      "line": 671,
+      "text": "API Contract: PUT /api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "status": "covered"
+    },
+    {
+      "line": 672,
+      "text": "Trigger: Click > Save Line",
+      "status": "covered"
+    },
+    {
+      "line": 673,
+      "text": "Clicking Edit on a row of the Extracted Lines Table fills the Edit Line form with that line's partNumber, quantity and reviewStatus. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 674,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 675,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 676,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 677,
+      "text": "Show the confirmation 'Line saved'. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 678,
+      "text": "Refresh the line in the table with status Confirmed. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 679,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 680,
+      "text": "Show the error message returned by the API and keep the analyst's input. (#202)",
+      "status": "covered",
+      "part": "#202"
+    },
+    {
+      "line": 681,
+      "text": "Story part end (#202)",
+      "status": "structure",
+      "part": "#202"
+    },
+    {
+      "line": 682,
+      "text": "Story part sides: Frontend + Backend (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 683,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 684,
+      "text": "Back returns to the Part Resolution page. View Discount Status on a held line opens Discount Approvals for that line. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 685,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 686,
+      "text": "Back navigates to Part Resolution with the current rfqId. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 687,
+      "text": "View Discount Status navigates to Discount Approvals with the selected rfqId and lineId. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 688,
+      "text": "Filter Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 689,
+      "text": "Filter Type: Client-side (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 690,
+      "text": "Filter Field: priceSource (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 691,
+      "text": "Filter Values: All, Contract, List (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 692,
+      "text": "Default Filter: All (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 693,
+      "text": "Filter Mode: Single-Select (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 694,
+      "text": "Sorting Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 695,
+      "text": "Sorting Type: Client-side (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 696,
+      "text": "Sortable Columns: lineNumber, quotedPartNumber, warehouse, conditionCode, availableQuantity, leadTimeDays, unitPrice (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 697,
+      "text": "Default Sort Column: lineNumber",
+      "status": "covered"
+    },
+    {
+      "line": 698,
+      "text": "Default Sort Order: asc",
+      "status": "structure"
+    },
+    {
+      "line": 699,
+      "text": "Natural Sort: Yes (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 700,
+      "text": "Date Columns: None",
+      "status": "covered"
+    },
+    {
+      "line": 701,
+      "text": "Numeric Columns: lineNumber, availableQuantity, leadTimeDays, unitPrice",
+      "status": "covered"
+    },
+    {
+      "line": 702,
+      "text": "Null Handling: Last (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 703,
+      "text": "Case Sensitive: No (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 704,
+      "text": "Pagination Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 705,
+      "text": "Type: Client-side (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 706,
+      "text": "Page Size: 6 (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 707,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 708,
+      "text": "API Name: Get Availability and Pricing",
+      "status": "covered"
+    },
+    {
+      "line": 709,
+      "text": "API Description: Returns stock by warehouse, condition code, lead time and the applied price for each resolved line.",
+      "status": "parsed"
+    },
+    {
+      "line": 710,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 711,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/availability-pricing",
+      "status": "covered"
+    },
+    {
+      "line": 712,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 713,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 714,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 715,
+      "text": "\"currency\": \"USD\",",
+      "status": "structure"
+    },
+    {
+      "line": 716,
+      "text": "\"lines\": [",
+      "status": "structure"
+    },
+    {
+      "line": 717,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 718,
+      "text": "\"lineId\": \"LN-1\",",
+      "status": "structure"
+    },
+    {
+      "line": 719,
+      "text": "\"lineNumber\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 720,
+      "text": "\"quotedPartNumber\": \"C20195000\",",
+      "status": "structure"
+    },
+    {
+      "line": 721,
+      "text": "\"warehouse\": \"TLS\",",
+      "status": "structure"
+    },
+    {
+      "line": 722,
+      "text": "\"conditionCode\": \"NE\",",
+      "status": "structure"
+    },
+    {
+      "line": 723,
+      "text": "\"availableQuantity\": 6,",
+      "status": "structure"
+    },
+    {
+      "line": 724,
+      "text": "\"leadTimeDays\": 2,",
+      "status": "structure"
+    },
+    {
+      "line": 725,
+      "text": "\"priceSource\": \"Contract\",",
+      "status": "structure"
+    },
+    {
+      "line": 726,
+      "text": "\"contractReference\": \"CTR-SKY-2026\",",
+      "status": "structure"
+    },
+    {
+      "line": 727,
+      "text": "\"unitPrice\": 18450.0,",
+      "status": "structure"
+    },
+    {
+      "line": 728,
+      "text": "\"discountStatus\": null",
+      "status": "structure"
+    },
+    {
+      "line": 729,
+      "text": "},",
+      "status": "structure"
+    },
+    {
+      "line": 730,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 731,
+      "text": "\"lineId\": \"LN-2\",",
+      "status": "structure"
+    },
+    {
+      "line": 732,
+      "text": "\"lineNumber\": 2,",
+      "status": "structure"
+    },
+    {
+      "line": 733,
+      "text": "\"quotedPartNumber\": \"D23189000-9\",",
+      "status": "structure"
+    },
+    {
+      "line": 734,
+      "text": "\"warehouse\": \"HAM\",",
+      "status": "structure"
+    },
+    {
+      "line": 735,
+      "text": "\"conditionCode\": \"OH\",",
+      "status": "structure"
+    },
+    {
+      "line": 736,
+      "text": "\"availableQuantity\": 0,",
+      "status": "structure"
+    },
+    {
+      "line": 737,
+      "text": "\"leadTimeDays\": 21,",
+      "status": "structure"
+    },
+    {
+      "line": 738,
+      "text": "\"priceSource\": \"List\",",
+      "status": "structure"
+    },
+    {
+      "line": 739,
+      "text": "\"contractReference\": null,",
+      "status": "structure"
+    },
+    {
+      "line": 740,
+      "text": "\"unitPrice\": 940.0,",
+      "status": "structure"
+    },
+    {
+      "line": 741,
+      "text": "\"discountStatus\": \"Held\"",
+      "status": "structure"
+    },
+    {
+      "line": 742,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 743,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 744,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 745,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 746,
+      "text": "Target Section: Availability and Pricing Table",
+      "status": "covered"
+    },
+    {
+      "line": 747,
+      "text": "Display Type: Table",
+      "status": "covered"
+    },
+    {
+      "line": 748,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}/availability-pricing",
+      "status": "covered"
+    },
+    {
+      "line": 749,
+      "text": "Trigger: On Load > Page > Availability & Pricing",
+      "status": "covered"
+    },
+    {
+      "line": 750,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 751,
+      "text": "{lineNumber} {quotedPartNumber} {warehouse} {conditionCode} {availableQuantity} {leadTimeDays} {unitPrice} {contractReference} {discountStatus}",
+      "status": "covered"
+    },
+    {
+      "line": 752,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 753,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 754,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 755,
+      "text": "Render one row per line and warehouse with stock, condition code, lead time, price source and unit price. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 756,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 757,
+      "text": "Show the message 'Unable to load availability and pricing. Please try again.' (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 758,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 759,
+      "text": "API Name: Release Lines for Quoting",
+      "status": "covered"
+    },
+    {
+      "line": 760,
+      "text": "API Description: Releases every ready (not held) line of the RFQ for quoting.",
+      "status": "parsed"
+    },
+    {
+      "line": 761,
+      "text": "Method: POST",
+      "status": "covered"
+    },
+    {
+      "line": 762,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}/release",
+      "status": "covered"
+    },
+    {
+      "line": 763,
+      "text": "Request:",
+      "status": "structure"
+    },
+    {
+      "line": 764,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 765,
+      "text": "\"releasedBy\": \"quote.analyst\"",
+      "status": "structure"
+    },
+    {
+      "line": 766,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 767,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 768,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 769,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 770,
+      "text": "\"releasedCount\": 5,",
+      "status": "structure"
+    },
+    {
+      "line": 771,
+      "text": "\"heldCount\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 772,
+      "text": "\"releasedAt\": \"2026-12-08T10:05:00Z\"",
+      "status": "structure"
+    },
+    {
+      "line": 773,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 774,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 775,
+      "text": "Target Section: Availability & Pricing > Action bar",
+      "status": "covered"
+    },
+    {
+      "line": 776,
+      "text": "Display Type: Form Submission",
+      "status": "parsed"
+    },
+    {
+      "line": 777,
+      "text": "API Contract: POST /api/v1/rfqs/{rfqId}/release",
+      "status": "covered"
+    },
+    {
+      "line": 778,
+      "text": "Trigger: Click > Release Lines for Quoting",
+      "status": "covered"
+    },
+    {
+      "line": 779,
+      "text": "Release Lines for Quoting opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines in the dialog sends the request and Cancel closes it without saving. Held lines are never released. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 780,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 781,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 782,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 783,
+      "text": "Show 'Lines released' with the released and held counts, and show the released lines as Released. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 784,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 785,
+      "text": "Show the error message returned by the API and keep the lines unchanged. (#197)",
+      "status": "covered",
+      "part": "#197"
+    },
+    {
+      "line": 786,
+      "text": "Story part end (#197)",
+      "status": "structure",
+      "part": "#197"
+    },
+    {
+      "line": 787,
+      "text": "Story part sides: Frontend + Backend (#203)",
+      "status": "structure",
+      "part": "#203"
+    },
+    {
+      "line": 788,
+      "text": "Navigation Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 789,
+      "text": "Extracted Lines opens the Extracted Lines page for the same RFQ. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 790,
+      "text": "Navigation Rules",
+      "status": "structure"
+    },
+    {
+      "line": 791,
+      "text": "Extracted Lines navigates to Extracted Lines with the current rfqId. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 792,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 793,
+      "text": "API Name: Capture RFQ",
+      "status": "covered"
+    },
+    {
+      "line": 794,
+      "text": "API Description: Creates an RFQ record from a message received on the shared mailbox or the customer portal, linking body and attachments.",
+      "status": "parsed"
+    },
+    {
+      "line": 795,
+      "text": "Method: POST",
+      "status": "covered"
+    },
+    {
+      "line": 796,
+      "text": "Endpoint: /api/v1/rfqs",
+      "status": "covered"
+    },
+    {
+      "line": 797,
+      "text": "Request:",
+      "status": "structure"
+    },
+    {
+      "line": 798,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 799,
+      "text": "\"channel\": \"SharedMailbox\",",
+      "status": "structure"
+    },
+    {
+      "line": 800,
+      "text": "\"externalMessageId\": \"AAMkAGI2TG93AAA=\",",
+      "status": "structure"
+    },
+    {
+      "line": 801,
+      "text": "\"receivedAt\": \"2026-12-08T08:42:10Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 802,
+      "text": "\"senderEmail\": \"spares.buyer@skyline-airways.example\",",
+      "status": "structure"
+    },
+    {
+      "line": 803,
+      "text": "\"subject\": \"RFQ - A320 brake assemblies\",",
+      "status": "structure"
+    },
+    {
+      "line": 804,
+      "text": "\"body\": \"Please quote 4 x P/N C20195000 for delivery to TLS.\",",
+      "status": "structure"
+    },
+    {
+      "line": 805,
+      "text": "\"attachments\": [",
+      "status": "structure"
+    },
+    {
+      "line": 806,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 807,
+      "text": "\"fileName\": \"RFQ-SKY-88213.pdf\",",
+      "status": "structure"
+    },
+    {
+      "line": 808,
+      "text": "\"contentType\": \"application/pdf\",",
+      "status": "structure"
+    },
+    {
+      "line": 809,
+      "text": "\"sizeBytes\": 248331",
+      "status": "structure"
+    },
+    {
+      "line": 810,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 811,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 812,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 813,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 814,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 815,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 816,
+      "text": "\"status\": \"Captured\",",
+      "status": "structure"
+    },
+    {
+      "line": 817,
+      "text": "\"channel\": \"SharedMailbox\",",
+      "status": "structure"
+    },
+    {
+      "line": 818,
+      "text": "\"attachmentCount\": 1,",
+      "status": "structure"
+    },
+    {
+      "line": 819,
+      "text": "\"createdAt\": \"2026-12-08T08:42:12Z\"",
+      "status": "structure"
+    },
+    {
+      "line": 820,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 821,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 822,
+      "text": "Target Section: RFQ Intake Service",
+      "status": "covered"
+    },
+    {
+      "line": 823,
+      "text": "Display Type: Form Submission",
+      "status": "parsed"
+    },
+    {
+      "line": 824,
+      "text": "API Contract: POST /api/v1/rfqs",
+      "status": "covered"
+    },
+    {
+      "line": 825,
+      "text": "Trigger: On Load > Scheduler > RFQ Intake Job",
+      "status": "covered"
+    },
+    {
+      "line": 826,
+      "text": "Interval: every 5 minutes (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 827,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 828,
+      "text": "Show Loading: No",
+      "status": "structure"
+    },
+    {
+      "line": 829,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 830,
+      "text": "Create the RFQ record with status Captured and link the body and every attachment. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 831,
+      "text": "Add the RFQ to the analyst queue. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 832,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 833,
+      "text": "Keep the original message unprocessed so it is picked up again on the next intake run. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 834,
+      "text": "Log the error with the externalMessageId. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 835,
+      "text": "API Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 836,
+      "text": "API Name: Get RFQ Detail",
+      "status": "covered"
+    },
+    {
+      "line": 837,
+      "text": "API Description: Returns a captured RFQ with its source channel, body and linked attachments.",
+      "status": "parsed"
+    },
+    {
+      "line": 838,
+      "text": "Method: GET",
+      "status": "structure"
+    },
+    {
+      "line": 839,
+      "text": "Endpoint: /api/v1/rfqs/{rfqId}",
+      "status": "covered"
+    },
+    {
+      "line": 840,
+      "text": "Response:",
+      "status": "structure"
+    },
+    {
+      "line": 841,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 842,
+      "text": "\"rfqId\": \"RFQ-20261208-00417\",",
+      "status": "structure"
+    },
+    {
+      "line": 843,
+      "text": "\"channel\": \"SharedMailbox\",",
+      "status": "structure"
+    },
+    {
+      "line": 844,
+      "text": "\"receivedAt\": \"2026-12-08T08:42:10Z\",",
+      "status": "structure"
+    },
+    {
+      "line": 845,
+      "text": "\"senderEmail\": \"spares.buyer@skyline-airways.example\",",
+      "status": "structure"
+    },
+    {
+      "line": 846,
+      "text": "\"subject\": \"RFQ - A320 brake assemblies\",",
+      "status": "structure"
+    },
+    {
+      "line": 847,
+      "text": "\"body\": \"Please quote 4 x P/N C20195000 for delivery to TLS.\",",
+      "status": "structure"
+    },
+    {
+      "line": 848,
+      "text": "\"status\": \"Captured\",",
+      "status": "structure"
+    },
+    {
+      "line": 849,
+      "text": "\"readableAttachments\": true,",
+      "status": "structure"
+    },
+    {
+      "line": 850,
+      "text": "\"attachments\": [",
+      "status": "structure"
+    },
+    {
+      "line": 851,
+      "text": "{",
+      "status": "structure"
+    },
+    {
+      "line": 852,
+      "text": "\"attachmentId\": \"ATT-77120\",",
+      "status": "structure"
+    },
+    {
+      "line": 853,
+      "text": "\"fileName\": \"RFQ-SKY-88213.pdf\",",
+      "status": "structure"
+    },
+    {
+      "line": 854,
+      "text": "\"contentType\": \"application/pdf\",",
+      "status": "structure"
+    },
+    {
+      "line": 855,
+      "text": "\"sizeBytes\": 248331,",
+      "status": "structure"
+    },
+    {
+      "line": 856,
+      "text": "\"readable\": true",
+      "status": "structure"
+    },
+    {
+      "line": 857,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 858,
+      "text": "]",
+      "status": "structure"
+    },
+    {
+      "line": 859,
+      "text": "}",
+      "status": "structure"
+    },
+    {
+      "line": 860,
+      "text": "API Integration Requirements",
+      "status": "structure"
+    },
+    {
+      "line": 861,
+      "text": "Target Section: RFQ Source Panel",
+      "status": "covered"
+    },
+    {
+      "line": 862,
+      "text": "Display Type: List",
+      "status": "covered"
+    },
+    {
+      "line": 863,
+      "text": "API Contract: GET /api/v1/rfqs/{rfqId}",
+      "status": "covered"
+    },
+    {
+      "line": 864,
+      "text": "Trigger: On Load > Page > RFQ Detail",
+      "status": "covered"
+    },
+    {
+      "line": 865,
+      "text": "Display Fields:",
+      "status": "structure"
+    },
+    {
+      "line": 866,
+      "text": "{channel} {receivedAt} {senderEmail} {subject} {body} {status} {attachments}",
+      "status": "covered"
+    },
+    {
+      "line": 867,
+      "text": "Generate Service If Missing: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 868,
+      "text": "Show Loading: Yes",
+      "status": "structure"
+    },
+    {
+      "line": 869,
+      "text": "Success:",
+      "status": "structure"
+    },
+    {
+      "line": 870,
+      "text": "Show the RFQ source details, the body and the list of linked attachments. (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 871,
+      "text": "Failure:",
+      "status": "structure"
+    },
+    {
+      "line": 872,
+      "text": "Show the message 'Unable to load the RFQ. Please try again.' (#203)",
+      "status": "covered",
+      "part": "#203"
+    },
+    {
+      "line": 873,
+      "text": "Story part end (#203)",
+      "status": "structure",
+      "part": "#203"
+    }
+  ],
+  "parts": [
+    {
+      "part": "#198",
+      "lines": 13,
+      "covered": 7,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 0,
+      "structure": 5
+    },
+    {
+      "part": "#196",
+      "lines": 35,
+      "covered": 25,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 0,
+      "structure": 9
+    },
+    {
+      "part": "#199",
+      "lines": 30,
+      "covered": 21,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 0,
+      "structure": 8
+    },
+    {
+      "part": "#200",
+      "lines": 12,
+      "covered": 6,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 1,
+      "structure": 4
+    },
+    {
+      "part": "#201",
+      "lines": 36,
+      "covered": 26,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 1,
+      "structure": 8
+    },
+    {
+      "part": "#202",
+      "lines": 30,
+      "covered": 19,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 0,
+      "structure": 10
+    },
+    {
+      "part": "#197",
+      "lines": 25,
+      "covered": 16,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 0,
+      "structure": 8
+    },
+    {
+      "part": "#203",
+      "lines": 14,
+      "covered": 9,
+      "parsed": 0,
+      "unresolved": 0,
+      "goal": 1,
+      "not-in-plan": 0,
+      "structure": 4
+    }
+  ]
+}

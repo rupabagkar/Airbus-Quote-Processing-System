@@ -1,0 +1,370 @@
+{
+  "generatedAt": "2026-12-10T16:33:40.419Z",
+  "routes": [
+    {
+      "route": "/rfq-detail",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "autoFixable": 0,
+        "reportOnly": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/extracted-lines",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "autoFixable": 0,
+        "reportOnly": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/edit-line",
+      "findings": [
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "135:559",
+            "authoredHeight": 43,
+            "renderedHeight": 89,
+            "overshootPx": 46,
+            "evidence": "Row 135:559 is one line in the design (43px) but renders 89px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "135:560",
+            "authoredHeight": 43,
+            "renderedHeight": 89,
+            "overshootPx": 46,
+            "evidence": "Row 135:560 is one line in the design (43px) but renders 89px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "135:566",
+            "authoredHeight": 43,
+            "renderedHeight": 89,
+            "overshootPx": 46,
+            "evidence": "Row 135:566 is one line in the design (43px) but renders 89px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "135:572",
+            "authoredHeight": 43,
+            "renderedHeight": 89,
+            "overshootPx": 46,
+            "evidence": "Row 135:572 is one line in the design (43px) but renders 89px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "135:578",
+            "authoredHeight": 43,
+            "renderedHeight": 89,
+            "overshootPx": 46,
+            "evidence": "Row 135:578 is one line in the design (43px) but renders 89px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "WIDTH_COLLAPSE_CONFLICT",
+          "finding": {
+            "type": "WIDTH_COLLAPSE_CONFLICT",
+            "nodeId": "135:834",
+            "parentNodeId": "135:830",
+            "authoredWidth": 149,
+            "renderedWidth": 36,
+            "ratio": 0.24,
+            "parentRenderedWidth": 478,
+            "evidence": "Node 135:834 authored at 149px wide but renders at only 36px (24%) despite carrying real text content."
+          },
+          "confidence": "high",
+          "reason": "element already has min-w-0 (a deliberate allow-shrink/wrap decision from generation) — adding a min-width floor would silently defeat it via a cascade conflict, not fix the collapse",
+          "repaired": false
+        }
+      ],
+      "summary": {
+        "total": 6,
+        "autoFixable": 1,
+        "reportOnly": 5,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/part-resolution",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "autoFixable": 0,
+        "reportOnly": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/availability-pricing",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "autoFixable": 0,
+        "reportOnly": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/discount-approvals",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "autoFixable": 0,
+        "reportOnly": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/decision",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "autoFixable": 0,
+        "reportOnly": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "route": "/analyst-queue",
+      "findings": [
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "128:70",
+            "authoredHeight": 129,
+            "renderedHeight": 169,
+            "overshootPx": 40,
+            "evidence": "Row 128:70 is one line in the design (129px) but renders 169px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "128:71",
+            "authoredHeight": 129,
+            "renderedHeight": 169,
+            "overshootPx": 40,
+            "evidence": "Row 128:71 is one line in the design (129px) but renders 169px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "finding": {
+            "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+            "nodeId": "128:72",
+            "authoredHeight": 127,
+            "renderedHeight": 167,
+            "overshootPx": 40,
+            "evidence": "Node 128:72 authored at 127px tall but renders at 167px (+40px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+          },
+          "confidence": "high",
+          "reason": "unique occurrence, additive min-h-[167px] floor (real rendered height 167px exceeded the authored 127px by 40px)",
+          "repaired": true
+        },
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "finding": {
+            "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+            "nodeId": "128:73",
+            "authoredHeight": 127,
+            "renderedHeight": 167,
+            "overshootPx": 40,
+            "evidence": "Node 128:73 authored at 127px tall but renders at 167px (+40px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+          },
+          "confidence": "high",
+          "reason": "unique occurrence, additive min-h-[167px] floor (real rendered height 167px exceeded the authored 127px by 40px)",
+          "repaired": true
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "128:85",
+            "authoredHeight": 129,
+            "renderedHeight": 169,
+            "overshootPx": 40,
+            "evidence": "Row 128:85 is one line in the design (129px) but renders 169px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "128:98",
+            "authoredHeight": 129,
+            "renderedHeight": 169,
+            "overshootPx": 40,
+            "evidence": "Row 128:98 is one line in the design (129px) but renders 169px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "128:111",
+            "authoredHeight": 129,
+            "renderedHeight": 169,
+            "overshootPx": 40,
+            "evidence": "Row 128:111 is one line in the design (129px) but renders 169px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "finding": {
+            "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+            "nodeId": "128:112",
+            "authoredHeight": 127,
+            "renderedHeight": 167,
+            "overshootPx": 40,
+            "evidence": "Node 128:112 authored at 127px tall but renders at 167px (+40px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+          },
+          "confidence": "high",
+          "reason": "unique occurrence, additive min-h-[167px] floor (real rendered height 167px exceeded the authored 127px by 40px)",
+          "repaired": true
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "128:119",
+            "authoredHeight": 40,
+            "renderedHeight": 80,
+            "overshootPx": 40,
+            "evidence": "Row 128:119 is one line in the design (40px) but renders 80px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        }
+      ],
+      "summary": {
+        "total": 9,
+        "autoFixable": 3,
+        "reportOnly": 6,
+        "repaired": 3
+      }
+    },
+    {
+      "route": "/alternates-panel",
+      "findings": [
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "finding": {
+            "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+            "nodeId": "139:729",
+            "authoredHeight": 51,
+            "renderedHeight": 87,
+            "overshootPx": 36,
+            "evidence": "Node 139:729 authored at 51px tall but renders at 87px (+36px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+          },
+          "confidence": "high",
+          "reason": "unique occurrence, additive min-h-[87px] floor (real rendered height 87px exceeded the authored 51px by 36px)",
+          "repaired": true
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "finding": {
+            "type": "SINGLE_ROW_WRAPPED",
+            "nodeId": "139:731",
+            "authoredHeight": 24,
+            "renderedHeight": 60,
+            "overshootPx": 36,
+            "evidence": "Row 139:731 is one line in the design (24px) but renders 60px tall - its items wrapped."
+          },
+          "confidence": "report-only",
+          "reason": "no repair strategy defined for finding type \"SINGLE_ROW_WRAPPED\"",
+          "repaired": false
+        },
+        {
+          "type": "WIDTH_COLLAPSE_CONFLICT",
+          "finding": {
+            "type": "WIDTH_COLLAPSE_CONFLICT",
+            "nodeId": "139:1099",
+            "parentNodeId": "139:1093",
+            "authoredWidth": 77,
+            "renderedWidth": 42,
+            "ratio": 0.55,
+            "parentRenderedWidth": 438,
+            "evidence": "Node 139:1099 authored at 77px wide but renders at only 42px (55%) despite carrying real text content."
+          },
+          "confidence": "high",
+          "reason": "unique occurrence, additive min-w-[min(100%,77px)] floor",
+          "repaired": true
+        },
+        {
+          "type": "WIDTH_COLLAPSE_CONFLICT",
+          "finding": {
+            "type": "WIDTH_COLLAPSE_CONFLICT",
+            "nodeId": "139:1099",
+            "parentNodeId": "139:1093",
+            "authoredWidth": 77,
+            "renderedWidth": 42,
+            "ratio": 0.55,
+            "parentRenderedWidth": 438,
+            "evidence": "Node 139:1099 authored at 77px wide but renders at only 42px (55%) despite carrying real text content."
+          },
+          "confidence": "high",
+          "reason": "protecting this node's own new min-width floor from a shrinkable direct parent (139:1093) — flex-shrink defaults to 1, so without flex-shrink-0 the parent can shrink narrower than the floor at a narrow viewport, relocating the overflow rather than fixing it",
+          "repaired": true
+        }
+      ],
+      "summary": {
+        "total": 4,
+        "autoFixable": 3,
+        "reportOnly": 1,
+        "repaired": 3
+      }
+    }
+  ]
+}

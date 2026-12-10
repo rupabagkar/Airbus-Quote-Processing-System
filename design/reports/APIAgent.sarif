@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/APIAgent",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "has-api-contracts",
+              "shortDescription": {
+                "text": "At least one API contract defined"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "database-config",
+              "shortDescription": {
+                "text": "No database configured - backend will scaffold without DB integration"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "backend-needs-upgrade",
+              "shortDescription": {
+                "text": "Existing minimal backend found - will upgrade to full structure"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "backend-story-jobs",
+              "shortDescription": {
+                "text": "RFQ Intake Job every 15 min (default): nothing it can call - 1 left to the developer"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "manifest-exists",
+              "shortDescription": {
+                "text": "Frontend API manifest skipped (WriteGuard blocked frontend writes)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "has-api-contracts",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "No apiContracts in design.ir.json — will generate a placeholder API client"
+          }
+        },
+        {
+          "ruleId": "database-config",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "No database configured - backend will scaffold without DB integration"
+          }
+        },
+        {
+          "ruleId": "backend-needs-upgrade",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "Existing minimal backend found - will upgrade to full structure"
+          }
+        },
+        {
+          "ruleId": "backend-story-jobs",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "RFQ Intake Job every 15 min (default): nothing it can call - 1 left to the developer"
+          }
+        },
+        {
+          "ruleId": "manifest-exists",
+          "ruleIndex": 4,
+          "level": "warning",
+          "message": {
+            "text": "Frontend API manifest skipped (WriteGuard blocked frontend writes)"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-12-10T16:20:01.803Z",
+          "endTimeUtc": "2026-12-10T16:20:25.361Z"
+        }
+      ]
+    }
+  ]
+}

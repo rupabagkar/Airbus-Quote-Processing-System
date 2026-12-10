@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="11" failures="0" skipped="0" time="16.83">
+  <testsuite name="UIUXAnalyser" tests="11" failures="0" skipped="0">
+    <testcase name="design-url-present" classname="UIUXAnalyser.design-url-present">
+    </testcase>
+    <testcase name="llm-available" classname="UIUXAnalyser.llm-available">
+    </testcase>
+    <testcase name="config-valid" classname="UIUXAnalyser.config-valid">
+    </testcase>
+    <testcase name="api-contracts-inferred" classname="UIUXAnalyser.api-contracts-inferred">
+    </testcase>
+    <testcase name="has-output" classname="UIUXAnalyser.has-output">
+    </testcase>
+    <testcase name="screens-extracted" classname="UIUXAnalyser.screens-extracted">
+    </testcase>
+    <testcase name="design-projected" classname="UIUXAnalyser.design-projected">
+    </testcase>
+    <testcase name="design-ir-written" classname="UIUXAnalyser.design-ir-written">
+    </testcase>
+    <testcase name="design-ir-has-screens" classname="UIUXAnalyser.design-ir-has-screens">
+    </testcase>
+    <testcase name="a11y-report-written" classname="UIUXAnalyser.a11y-report-written">
+    </testcase>
+    <testcase name="design-ir-schema" classname="UIUXAnalyser.design-ir-schema">
+      <system-out>WARNING: Schema errors: Required property &quot;tokens&quot; is missing; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]; Value &quot;ui&quot; not in enum [atom, molecule, organism, template, page]</system-out>
+    </testcase>
+  </testsuite>
+</testsuites>

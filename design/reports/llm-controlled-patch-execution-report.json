@@ -1,0 +1,321 @@
+{
+  "generatedAt": "2026-12-10T16:43:40.633Z",
+  "totalConsidered": 33,
+  "totalExecuted": 9,
+  "deferredByCap": 3,
+  "accepted": 0,
+  "rejected": 9,
+  "appliedToProduction": [],
+  "executions": [
+    {
+      "candidateId": "candidate-2",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "I128:3;174:25656",
+        "route": "/analyst-queue",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "203px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1296000,
+        "diffPixels": 960,
+        "changedFraction": 0.0007407407407407407
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-2\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-2\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-3",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "128:88",
+        "route": "/analyst-queue",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "-20px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1296000,
+        "diffPixels": 3003,
+        "changedFraction": 0.0023171296296296295
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-3\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-3\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-4",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "128:101",
+        "route": "/analyst-queue",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "-20px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1296000,
+        "diffPixels": 2478,
+        "changedFraction": 0.001912037037037037
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-4\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-4\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-5",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "128:128",
+        "route": "/analyst-queue",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "-40px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1296000,
+        "diffPixels": 65629,
+        "changedFraction": 0.05063966049382716
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-5\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-5\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-11",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "135:594",
+        "route": "/edit-line",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "-19px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": false,
+        "reason": "dimension mismatch"
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-11\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-11\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-12",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "135:596",
+        "route": "/edit-line",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "-19px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1801440,
+        "diffPixels": 64,
+        "changedFraction": 0.00003552713384847678
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-12\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-12\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-19",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "139:1121",
+        "route": "/alternates-panel",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "21px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 2060640,
+        "diffPixels": 3670,
+        "changedFraction": 0.00178100007764578
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-19\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-19\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": "candidate-23",
+      "candidateIds": null,
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": {
+        "nodeId": "I180:143;174:25656",
+        "route": "/discount-approvals",
+        "property": "mt",
+        "oldValue": "0px",
+        "newValue": "148px"
+      },
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1296000,
+        "diffPixels": 2088,
+        "changedFraction": 0.0016111111111111111
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-23\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\candidate-23\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    },
+    {
+      "candidateId": null,
+      "candidateIds": [
+        "candidate-13",
+        "candidate-14"
+      ],
+      "verdict": "reject",
+      "reasons": [
+        "geometry comparison unavailable: target node not found in the before scan",
+        "collateral-overlap re-check unavailable: target node missing a real domBox in the before or after scan"
+      ],
+      "edit": null,
+      "geometryComparison": {
+        "comparable": false,
+        "reason": "target node not found in the before scan"
+      },
+      "pixelDiffResult": {
+        "comparable": true,
+        "totalPixels": 1801440,
+        "diffPixels": 68,
+        "changedFraction": 0.00003774757971400657
+      },
+      "alignmentOffsetCheck": null,
+      "noRegressionGeometryCheck": null,
+      "contrastRecheck": null,
+      "siblingContrastRegressionCheck": null,
+      "beforeScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\plan-det-5-135-604\\before.png",
+      "afterScreenshotPath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\llm-controlled-patch-screenshots\\plan-det-5-135-604\\after.png",
+      "beforeCropPath": null,
+      "afterCropPath": null,
+      "appliedFiles": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+.sc-hover-segment-non-rfq, .sc-hover-segment-non-rfq * {
+  box-sizing: border-box;
+}
+
+.sc-hover-segment-non-rfq__n0 {
+  background-color: rgba(9, 21, 31, 0.1);
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  padding: 0px 8px 0px 8px;
+  min-height: 37px;
+}
+
+.sc-hover-segment-non-rfq__n1 {
+  color: #09151f;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.sc-hover-segment-non-rfq__n2 {
+  background-color: #f9fbfc;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 22px;
+  flex-shrink: 0;
+  height: 21px;
+}
+
+.sc-hover-segment-non-rfq__n3 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.sc-hover-segment-non-rfq[data-state="Default"] {
+  background-color: transparent;
+}

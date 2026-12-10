@@ -1,0 +1,29 @@
+.sc-delta-chip, .sc-delta-chip * {
+  box-sizing: border-box;
+}
+
+.sc-delta-chip__n0 {
+  background-color: #fcf0e0;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  padding: 3px 8px 3px 8px;
+}
+
+.sc-delta-chip__n1 {
+  width: 12px;
+  flex-shrink: 0;
+  height: 12px;
+  position: relative;
+}
+
+.sc-delta-chip__n2 {
+  color: #9a5600;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}

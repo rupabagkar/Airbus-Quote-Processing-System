@@ -1,0 +1,269 @@
+{
+  "generatedAt": "2026-12-10T16:20:55.170Z",
+  "operations": [
+    {
+      "id": "ui-1",
+      "intent": "add_field",
+      "target": "Availability and Pricing",
+      "screen": "Availability and Pricing",
+      "label": "Unit prices",
+      "details": {
+        "componentType": "text",
+        "fieldName": "unitPrice",
+        "label": "Unit prices",
+        "action": "add",
+        "interaction": "Unit prices are shown in the RFQ currency with two decimals.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Availability and Pricing",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "05 · Availability & Pricing",
+        "screenResolutionBasis": "canonical-association"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_field because no target file could be resolved."
+    },
+    {
+      "id": "ui-2",
+      "intent": "modify_field",
+      "target": "Discount Approvals",
+      "screen": "Discount Approvals",
+      "label": "Requested Discount %",
+      "details": {
+        "componentType": "text",
+        "fieldName": "discountPercent",
+        "label": "Requested Discount %",
+        "action": "modify",
+        "interaction": "Shows the difference from the contract discount in points, for example '+6.5 pts'.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Discount Approvals",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "06 · Discount Approvals",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping modify_field because no target file could be resolved."
+    },
+    {
+      "id": "ui-3",
+      "intent": "add_field",
+      "target": "Availability and Pricing",
+      "screen": "Availability and Pricing",
+      "label": "View Discount Status",
+      "details": {
+        "componentType": "button",
+        "fieldName": "discountStatus",
+        "label": "View Discount Status",
+        "action": "add",
+        "interaction": "A held line shows Discount Status Held and a View Discount Status button; other lines show —.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Availability and Pricing",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "05 · Availability & Pricing",
+        "screenResolutionBasis": "canonical-association"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_field because no target file could be resolved."
+    },
+    {
+      "id": "ui-4",
+      "intent": "add_component",
+      "target": "Availability and Pricing",
+      "screen": "Availability and Pricing",
+      "label": "Release Lines for Quoting",
+      "details": {
+        "componentType": "button",
+        "fieldName": "",
+        "label": "Release Lines for Quoting",
+        "action": "add",
+        "interaction": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Availability and Pricing",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "05 · Availability & Pricing",
+        "screenResolutionBasis": "canonical-association"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-5",
+      "intent": "add_component",
+      "target": "Extracted Lines",
+      "screen": "Extracted Lines",
+      "label": "Save Line",
+      "details": {
+        "componentType": "button",
+        "fieldName": "",
+        "label": "Save Line",
+        "action": "add",
+        "interaction": "Save Line is disabled until Part Number and Quantity are valid.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Extracted Lines",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "03 · Extracted Lines",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-6",
+      "intent": "add_component",
+      "target": "RFQ Detail",
+      "screen": "RFQ Detail",
+      "label": "Acknowledge AOG",
+      "details": {
+        "componentType": "button",
+        "fieldName": "",
+        "label": "Acknowledge AOG",
+        "action": "add",
+        "interaction": "Clicking Acknowledge AOG stops the timer; it is shown only for RFQs flagged as AOG.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "RFQ Detail",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "02 · RFQ Detail",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-7",
+      "intent": "add_component",
+      "target": "Discount Approvals",
+      "screen": "Discount Approvals",
+      "label": "Showing approvals for first — opened from Availability & Pricing.",
+      "details": {
+        "componentType": "banner",
+        "fieldName": "",
+        "label": "Showing approvals for first — opened from Availability & Pricing.",
+        "action": "add",
+        "interaction": "Shown when the page is opened from Availability & Pricing with an rfqId; Dismiss hides the notice.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Discount Approvals",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "06 · Discount Approvals",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-8",
+      "intent": "add_component",
+      "target": "Analyst Queue",
+      "screen": "Analyst Queue",
+      "label": "AOG cards",
+      "details": {
+        "componentType": "card",
+        "fieldName": "",
+        "label": "AOG cards",
+        "action": "add",
+        "interaction": "One card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button; AOG requests are shown as cards above the table.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Analyst Queue",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "01 · Analyst Queue",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-9",
+      "intent": "add_component",
+      "target": "Discount Approvals",
+      "screen": "Discount Approvals",
+      "label": "Refresh",
+      "details": {
+        "componentType": "button",
+        "fieldName": "",
+        "label": "Refresh",
+        "action": "add",
+        "interaction": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Discount Approvals",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "06 · Discount Approvals",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-10",
+      "intent": "add_component",
+      "target": "Part Resolution",
+      "screen": "Part Resolution",
+      "label": "View Alternates",
+      "details": {
+        "componentType": "button",
+        "fieldName": "",
+        "label": "View Alternates",
+        "action": "add",
+        "interaction": "View Alternates is on each row of the Resolved Lines Table; the clicked row's lineId and the current rfqId are sent.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Part Resolution",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "04 · Part Resolution",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-11",
+      "intent": "add_component",
+      "target": "Analyst Queue",
+      "screen": "Analyst Queue",
+      "label": "KPIs",
+      "details": {
+        "componentType": "kpi",
+        "fieldName": "",
+        "label": "KPIs",
+        "action": "add",
+        "interaction": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Analyst Queue",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "01 · Analyst Queue",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    },
+    {
+      "id": "ui-12",
+      "intent": "add_component",
+      "target": "Discount Approvals",
+      "screen": "Discount Approvals",
+      "label": "Summary chips",
+      "details": {
+        "componentType": "chips",
+        "fieldName": "",
+        "label": "Summary chips",
+        "action": "add",
+        "interaction": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "screenName": "Discount Approvals",
+        "screenSource": "llm-grounded",
+        "resolvedScreenName": "06 · Discount Approvals",
+        "screenResolutionBasis": "structural-identity"
+      },
+      "why": "no target file could be found",
+      "message": "Skipping add_component because no target file could be resolved."
+    }
+  ]
+}

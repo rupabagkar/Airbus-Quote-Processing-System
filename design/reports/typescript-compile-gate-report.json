@@ -1,0 +1,14 @@
+{
+  "gate": "V8_TYPESCRIPT_COMPILE",
+  "status": "PASS",
+  "command": "npm run build",
+  "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "errorCount": 0,
+  "errors": [],
+  "dependencyGaps": [],
+  "missingGeneratedFiles": [],
+  "importResolutionFailures": [],
+  "recommendation": "No compile errors.",
+  "dependencyRepair": null,
+  "preRepair": null
+}

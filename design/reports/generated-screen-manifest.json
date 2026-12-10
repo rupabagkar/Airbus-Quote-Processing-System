@@ -1,0 +1,115 @@
+{
+  "reportName": "generated-screen-manifest",
+  "version": 1,
+  "screens": [
+    {
+      "screenId": "figma-128-2",
+      "screenName": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "pageFiles": [
+        "src/pages/AnalystQueuePage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-131-2",
+      "screenName": "02 · RFQ Detail",
+      "route": "/rfq-detail",
+      "pageFiles": [
+        "src/pages/RfqDetailPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-135-2",
+      "screenName": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "pageFiles": [
+        "src/pages/ExtractedLinesPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-135-501",
+      "screenName": "03 · Edit Line",
+      "route": "/edit-line",
+      "pageFiles": [
+        "src/pages/EditLinePage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-139-142",
+      "screenName": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "pageFiles": [
+        "src/pages/PartResolutionPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-139-701",
+      "screenName": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "pageFiles": [
+        "src/pages/AlternatesPanelPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-176-941",
+      "screenName": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "pageFiles": [
+        "src/pages/AvailabilityPricingPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-180-142",
+      "screenName": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "pageFiles": [
+        "src/pages/DiscountApprovalsPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    },
+    {
+      "screenId": "figma-180-631",
+      "screenName": "06 · Decision",
+      "route": "/decision",
+      "pageFiles": [
+        "src/pages/DecisionPage.tsx"
+      ],
+      "reuse": {
+        "applied": [],
+        "refused": []
+      }
+    }
+  ],
+  "dialogs": []
+}

@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "artifacts": [
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\visual-validation.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\accessibility-contrast.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\visual-validation.md"
+  ],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:30:25.192Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "rootDir=c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System frontendRoot=c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend (via projectRootResolver) framework=react",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:30:25.597Z",
+      "phase": "plan",
+      "decision": "Planned 9 screen(s) for visual validation",
+      "rationale": "Screens: 01 · Analyst Queue, 02 · RFQ Detail, 03 · Extracted Lines, 03 · Edit Line, 04 · Part Resolution, 04 · Alternates Panel, 05 · Availability & Pricing, 06 · Discount Approvals, 06 · Decision",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:30:47.451Z",
+      "phase": "execute",
+      "decision": "Route warm-up before timed capture",
+      "rationale": "Succeeded against /analyst-queue in 5926ms — absorbs one-time dev-server cold-start cost outside the scored capture window. Warm-up result itself is never scored/saved.",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:07.745Z",
+      "phase": "execute",
+      "decision": "Dev server stopped",
+      "rationale": "Killed temporary dev server (full process tree)",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:09.274Z",
+      "phase": "execute",
+      "decision": "Backend server stopped",
+      "rationale": "Killed temporary backend server (full process tree)",
+      "context": {},
+      "severity": "info"
+    }
+  ],
+  "errors": [],
+  "duration": 138701,
+  "metrics": {
+    "duration": 0,
+    "gatesTotal": 6,
+    "gatesPassed": 3
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 307,
+        "heapTotal": 112,
+        "heapUsed": 89,
+        "external": 89,
+        "arrayBuffers": 0
+      },
+      "cpu": 0,
+      "elapsed": 77407,
+      "memoryPercent": "4.3",
+      "cpuPercent": "0.0",
+      "executionPercent": "5.2"
+    },
+    "averages": {
+      "memory": 86,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 120,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 14,
+    "elapsed": 77407
+  },
+  "llmUsage": {
+    "calls": 0,
+    "totals": {
+      "calls": 0,
+      "callsOk": 0,
+      "callsFailed": 0,
+      "callsWithUsage": 0,
+      "callsWithoutUsage": 0,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "durationMs": 0,
+      "usageAvailable": false
+    },
+    "byAgent": {},
+    "byComponent": {},
+    "byProvider": {},
+    "providers": [],
+    "models": [],
+    "agent": "VisualValidator",
+    "droppedRecords": 0,
+    "records": []
+  },
+  "agent": "VisualValidator",
+  "code": 0,
+  "safetyNet": {
+    "agentId": "VisualValidator",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "status": "success",
+  "failureType": null,
+  "retryable": false,
+  "artifactOwnership": null,
+  "healingPass": true,
+  "version": "3.0.0"
+}

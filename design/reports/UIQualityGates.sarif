@@ -1,0 +1,278 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/UIQualityGates",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "V-IRV",
+              "shortDescription": {
+                "text": "interactionReadinessValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-CONTROLS",
+              "shortDescription": {
+                "text": "controlCoverageValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-RESPONSIVE",
+              "shortDescription": {
+                "text": "responsiveReflowValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-COMPONENT",
+              "shortDescription": {
+                "text": "componentBusinessReadinessValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-TABLE",
+              "shortDescription": {
+                "text": "tableStateInteractionValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-SCROLL",
+              "shortDescription": {
+                "text": "scrollContainerAuthenticityValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-TYPOGRAPHY",
+              "shortDescription": {
+                "text": "typographyFidelityValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-TABLET",
+              "shortDescription": {
+                "text": "tabletViewportCoverage UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-TABLECELL",
+              "shortDescription": {
+                "text": "tableVisualCellIntegrityValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-VISIBILITY",
+              "shortDescription": {
+                "text": "visibilityRelationshipDeltaDetector UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-STYLEDRIFT",
+              "shortDescription": {
+                "text": "styleDriftValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-HEADERFOOTER",
+              "shortDescription": {
+                "text": "headerFooterIntelligenceValidator UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-B9",
+              "shortDescription": {
+                "text": "b9SmokeSuite UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-SHELLUNIQ",
+              "shortDescription": {
+                "text": "shellUniquenessGate UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            },
+            {
+              "id": "V-WHITESPACE",
+              "shortDescription": {
+                "text": "catastrophicWhitespaceGate UI quality check"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "V-IRV",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-CONTROLS",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-RESPONSIVE",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-COMPONENT",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "PASS_WITH_WARNINGS"
+          }
+        },
+        {
+          "ruleId": "V-TABLE",
+          "ruleIndex": 4,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-SCROLL",
+          "ruleIndex": 5,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-TYPOGRAPHY",
+          "ruleIndex": 6,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-TABLET",
+          "ruleIndex": 7,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-TABLECELL",
+          "ruleIndex": 8,
+          "level": "warning",
+          "message": {
+            "text": "PASS_WITH_WARNINGS"
+          }
+        },
+        {
+          "ruleId": "V-VISIBILITY",
+          "ruleIndex": 9,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-STYLEDRIFT",
+          "ruleIndex": 10,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-HEADERFOOTER",
+          "ruleIndex": 11,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-B9",
+          "ruleIndex": 12,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        },
+        {
+          "ruleId": "V-SHELLUNIQ",
+          "ruleIndex": 13,
+          "level": "warning",
+          "message": {
+            "text": "PASS_WITH_WARNINGS"
+          }
+        },
+        {
+          "ruleId": "V-WHITESPACE",
+          "ruleIndex": 14,
+          "level": "warning",
+          "message": {
+            "text": "NOT_RUN (inconclusive: validator-not-executed)"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ]
+    }
+  ]
+}

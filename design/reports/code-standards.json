@@ -1,0 +1,19 @@
+{
+ "checkedAt": "2026-12-10T16:28:42.810Z",
+ "projects": [
+  {
+   "kind": "frontend",
+   "dir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System",
+   "ran": false,
+   "reason": "no lint script in package.json"
+  },
+  {
+   "kind": "backend",
+   "dir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+   "ran": true,
+   "tool": "javac -Xlint",
+   "warnings": 0,
+   "errors": 0
+  }
+ ]
+}

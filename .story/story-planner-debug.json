@@ -1,0 +1,1823 @@
+{
+  "ticketId": "#206",
+  "provider": "claude-cli",
+  "llmEnabled": true,
+  "status": "applied",
+  "source": "live-call",
+  "failureCategory": "success",
+  "userMessage": null,
+  "counts": {
+    "proposed": {
+      "businessRequirements": 24,
+      "uiChanges": 12,
+      "apiChanges": 10,
+      "validationChanges": 3,
+      "stateChanges": 7,
+      "navigationChanges": 14,
+      "conditionalBehaviors": 5,
+      "interactionFlows": 18,
+      "searchRequirements": 2,
+      "emptyStates": 1,
+      "selectOptions": 5,
+      "acceptanceCriteriaMapping": 82
+    },
+    "accepted": {
+      "businessRequirements": 24,
+      "uiChanges": 12,
+      "apiChanges": 8,
+      "validationChanges": 3,
+      "stateChanges": 7,
+      "navigationChanges": 14,
+      "conditionalBehaviors": 5,
+      "interactionFlows": 18,
+      "searchRequirements": 2,
+      "emptyStates": 1,
+      "selectOptions": 5,
+      "acceptanceCriteriaMapping": 82
+    },
+    "acceptedMedium": {
+      "businessRequirements": 1,
+      "stateChanges": 1,
+      "conditionalBehaviors": 1
+    },
+    "acceptedLow": {
+      "acceptanceCriteriaMapping": 16
+    },
+    "acceptedUnrated": {},
+    "merged": {},
+    "rejected": {},
+    "rejectedHigh": {},
+    "medium": {},
+    "low": {},
+    "unresolved": {
+      "apiChanges": 2
+    }
+  },
+  "requestedModel": "claude-opus-5",
+  "semanticCompleteness": {
+    "assessment": {
+      "status": "complete",
+      "reasons": [],
+      "notes": [
+        "authoritative-structured-baseline"
+      ],
+      "focusCategories": [],
+      "fullReading": false,
+      "reusable": false,
+      "dependencyGaps": [],
+      "unrepresentedFamilies": [],
+      "semanticallyComplete": true,
+      "returned": {
+        "businessRequirements": 24,
+        "uiChanges": 12,
+        "apiChanges": 10,
+        "validationChanges": 3,
+        "stateChanges": 7,
+        "navigationChanges": 14,
+        "conditionalBehaviors": 5,
+        "accessibilityRequirements": 0,
+        "interactionFlows": 18,
+        "acceptanceCriteriaMapping": 82,
+        "searchRequirements": 2,
+        "emptyStates": 1,
+        "selectOptions": 5
+      }
+    },
+    "existingChannel": {
+      "attempted": false
+    },
+    "recovery": {
+      "invoked": false
+    },
+    "final": {
+      "businessRequirements": 24,
+      "uiChanges": 12,
+      "apiChanges": 8,
+      "validationChanges": 3,
+      "stateChanges": 7,
+      "navigationChanges": 14,
+      "conditionalBehaviors": 5,
+      "accessibilityRequirements": 0,
+      "interactionFlows": 18,
+      "acceptanceCriteriaMapping": 82,
+      "searchRequirements": 2,
+      "emptyStates": 1,
+      "selectOptions": 5,
+      "apiRequirements": 0
+    },
+    "api": {
+      "projected": 0,
+      "recovered": 0,
+      "refused": [],
+      "conflicts": 0
+    }
+  },
+  "unresolvedApiIntentBreakdown": {
+    "total": 2,
+    "byShape": 2,
+    "belowThreshold": 0
+  },
+  "apiRequirementsDerived": 0,
+  "apiRequirementsRefused": 2,
+  "apiContractCounts": {
+    "explicit": 18,
+    "requirementsAccepted": 0,
+    "derived": 0,
+    "unresolvedIntents": 2,
+    "rejectedCandidates": 2,
+    "ambiguousCandidates": 0,
+    "routeCollisions": 0
+  },
+  "apiRequirementsAccepted": 0,
+  "apiRequirementsRejected": 2,
+  "apiRequirementsAmbiguous": 0,
+  "apiRequirementRejections": [
+    {
+      "index": 0,
+      "reason": "evidence quotes no requirement line — a heading, a control label or an illustration cannot name an operation"
+    },
+    {
+      "index": 1,
+      "reason": "evidence quotes no requirement line — a heading, a control label or an illustration cannot name an operation"
+    }
+  ],
+  "rejectedReasons": {},
+  "rejectedDetails": {},
+  "evidenceRepair": {
+    "rounds": 0,
+    "asked": 0,
+    "repaired": [],
+    "declined": [],
+    "invalid": [],
+    "stillUnfound": 0,
+    "cache": null,
+    "failure": null
+  },
+  "answerRepair": {
+    "problems": 0,
+    "asked": [],
+    "fixed": [],
+    "removed": [],
+    "refused": [],
+    "cache": null,
+    "failure": null
+  },
+  "evidenceLineCitations": {
+    "cited": 183,
+    "invalid": 0
+  },
+  "malformedResponse": null,
+  "emptyResponse": null,
+  "cache": {
+    "hit": false,
+    "hash": "e62f2c79b3706d66"
+  },
+  "storyInterpretation": null,
+  "storyInterpretationSources": {},
+  "storyInterpretationCategories": {
+    "entities": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "screens": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "fields": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "collections": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "operations": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "forms": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "validations": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "businessRules": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "actions": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "conditionalBehaviors": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "navigation": {
+      "count": 0,
+      "status": "not-stated"
+    },
+    "unresolved": {
+      "count": 0,
+      "status": "not-stated"
+    }
+  },
+  "storyInterpretationUnresolved": [],
+  "agentSelection": {
+    "flagEnabled": true,
+    "applied": false,
+    "deterministicAgents": [
+      "APIAgent",
+      "ConfidenceAuditor",
+      "InteractivityEnhancer",
+      "NavigationPatcher",
+      "QualityAgent",
+      "SecurityAuditor",
+      "TestingAgent",
+      "UIBuilder",
+      "UIUXAnalyser"
+    ],
+    "mergedSelectedAgents": [
+      "APIAgent",
+      "ConfidenceAuditor",
+      "InteractivityEnhancer",
+      "NavigationPatcher",
+      "QualityAgent",
+      "SecurityAuditor",
+      "TestingAgent",
+      "UIBuilder",
+      "UIUXAnalyser"
+    ],
+    "addedByMergedSelection": [],
+    "llmOnlyChanges": {
+      "uiChanges": [
+        {
+          "intent": "add_field",
+          "target": "Availability and Pricing",
+          "details": {
+            "componentType": "text",
+            "fieldName": "unitPrice",
+            "label": "Unit prices",
+            "action": "add",
+            "interaction": "Unit prices are shown in the RFQ currency with two decimals.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Availability and Pricing",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Unit prices",
+          "evidence": "Unit prices are shown in the RFQ currency with two decimals. (#197)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-1",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Availability and Pricing"
+          ]
+        },
+        {
+          "intent": "modify_field",
+          "target": "Discount Approvals",
+          "details": {
+            "componentType": "text",
+            "fieldName": "discountPercent",
+            "label": "Requested Discount %",
+            "action": "modify",
+            "interaction": "Shows the difference from the contract discount in points, for example '+6.5 pts'.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Discount Approvals",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Requested Discount %",
+          "evidence": "Requested Discount % shows the difference from the contract discount in points, for example '+6.5 pts'. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-2",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Discount Approvals"
+          ]
+        },
+        {
+          "intent": "add_field",
+          "target": "Availability and Pricing",
+          "details": {
+            "componentType": "button",
+            "fieldName": "discountStatus",
+            "label": "View Discount Status",
+            "action": "add",
+            "interaction": "A held line shows Discount Status Held and a View Discount Status button; other lines show —.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Availability and Pricing",
+            "screenSource": "llm-grounded"
+          },
+          "description": "View Discount Status",
+          "evidence": "A held line shows Discount Status Held and a View Discount Status button; other lines show —. (#197)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-3",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Availability and Pricing"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Availability and Pricing",
+          "details": {
+            "componentType": "button",
+            "fieldName": "",
+            "label": "Release Lines for Quoting",
+            "action": "add",
+            "interaction": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Availability and Pricing",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Release Lines for Quoting",
+          "evidence": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-4",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Availability and Pricing"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Extracted Lines",
+          "details": {
+            "componentType": "button",
+            "fieldName": "",
+            "label": "Save Line",
+            "action": "add",
+            "interaction": "Save Line is disabled until Part Number and Quantity are valid.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Extracted Lines",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Save Line",
+          "evidence": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-5",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Extracted Lines"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "RFQ Detail",
+          "details": {
+            "componentType": "button",
+            "fieldName": "",
+            "label": "Acknowledge AOG",
+            "action": "add",
+            "interaction": "Clicking Acknowledge AOG stops the timer; it is shown only for RFQs flagged as AOG.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "RFQ Detail",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Acknowledge AOG",
+          "evidence": "Clicking Acknowledge AOG calls POST /api/v1/rfqs/{rfqId}/aog-acknowledgement, stops the timer and records who acknowledged it and when. (#200)\nAcknowledge AOG is shown only for RFQs flagged as AOG. (#200)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-6",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "RFQ Detail"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Discount Approvals",
+          "details": {
+            "componentType": "banner",
+            "fieldName": "",
+            "label": "Showing approvals for first — opened from Availability & Pricing.",
+            "action": "add",
+            "interaction": "Shown when the page is opened from Availability & Pricing with an rfqId; Dismiss hides the notice.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Discount Approvals",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Showing approvals for first — opened from Availability & Pricing.",
+          "evidence": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-7",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Discount Approvals"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Analyst Queue",
+          "details": {
+            "componentType": "card",
+            "fieldName": "",
+            "label": "AOG cards",
+            "action": "add",
+            "interaction": "One card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button; AOG requests are shown as cards above the table.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Analyst Queue",
+            "screenSource": "llm-grounded"
+          },
+          "description": "AOG cards",
+          "evidence": "Render the routine RFQs by received time\nAOG requests are shown as cards above the table. (#201)\nRender one card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button. Open RFQ navigates to RFQ Detail with the card's rfqId. (#201)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-8",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Analyst Queue"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Discount Approvals",
+          "details": {
+            "componentType": "button",
+            "fieldName": "",
+            "label": "Refresh",
+            "action": "add",
+            "interaction": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Discount Approvals",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Refresh",
+          "evidence": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-9",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Discount Approvals"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Part Resolution",
+          "details": {
+            "componentType": "button",
+            "fieldName": "",
+            "label": "View Alternates",
+            "action": "add",
+            "interaction": "View Alternates is on each row of the Resolved Lines Table; the clicked row's lineId and the current rfqId are sent.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Part Resolution",
+            "screenSource": "llm-grounded"
+          },
+          "description": "View Alternates",
+          "evidence": "View Alternates is on each row of the Resolved Lines Table. (#198)\nThe clicked row's lineId and the current rfqId are sent. (#198)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-10",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Part Resolution"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Analyst Queue",
+          "details": {
+            "componentType": "kpi",
+            "fieldName": "",
+            "label": "KPIs",
+            "action": "add",
+            "interaction": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Analyst Queue",
+            "screenSource": "llm-grounded"
+          },
+          "description": "KPIs",
+          "evidence": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal. (#201)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-11",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Analyst Queue"
+          ]
+        },
+        {
+          "intent": "add_component",
+          "target": "Discount Approvals",
+          "details": {
+            "componentType": "chips",
+            "fieldName": "",
+            "label": "Summary chips",
+            "action": "add",
+            "interaction": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today.",
+            "defaultValue": "",
+            "supportedValues": [],
+            "screenName": "Discount Approvals",
+            "screenSource": "llm-grounded"
+          },
+          "description": "Summary chips",
+          "evidence": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "ui-12",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded",
+          "affectedScreens": [
+            "Discount Approvals"
+          ]
+        }
+      ],
+      "apiChanges": [
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+          "method": "GET",
+          "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+          "trigger": "on-click",
+          "requestFields": [],
+          "responseFields": [
+            "lineId",
+            "customerCode",
+            "fleet"
+          ],
+          "pathParameters": [
+            "rfqId",
+            "lineId"
+          ],
+          "queryParameters": [],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "{\n\"lineId\": \"LN-1\",\n\"customerCode\": \"SKY01\",\n\"fleet\": \"A320ceo\",\n\"alternates\": [",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-3",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/discount-approvals",
+          "method": "GET",
+          "path": "/api/v1/discount-approvals",
+          "trigger": "on-load",
+          "requestFields": [],
+          "responseFields": [
+            "page",
+            "pageSize",
+            "totalCount"
+          ],
+          "pathParameters": [],
+          "queryParameters": [
+            "status",
+            "rfqId",
+            "lineId",
+            "sortBy",
+            "sortOrder",
+            "page",
+            "pageSize"
+          ],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "{\n\"status\": \"Pending\",\n\"rfqId\": \"RFQ-20261208-00417\",\n\"lineId\": \"LN-1\",\n\"sortBy\": \"requestedAt\",\n\"sortOrder\": \"asc\",\n\"page\": 1,\n\"pageSize\": 10\n}\n\"page\": 1,\n\"pageSize\": 10,\n\"totalCount\": 3",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-4",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs",
+          "method": "GET",
+          "path": "/api/v1/rfqs",
+          "trigger": "on-load",
+          "requestFields": [],
+          "responseFields": [
+            "page",
+            "pageSize",
+            "totalCount"
+          ],
+          "pathParameters": [],
+          "queryParameters": [
+            "classification",
+            "search",
+            "sortBy",
+            "sortOrder",
+            "priority",
+            "page",
+            "pageSize"
+          ],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "{\n\"classification\": \"RFQ\",\n\"search\": \"\",\n\"sortBy\": \"priority\",\n\"sortOrder\": \"desc\",\n\"priority\": \"Routine\",\n\"page\": 1,\n\"pageSize\": 25\n}\n\"page\": 1,\n\"pageSize\": 25,\n\"totalCount\": 38",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-5",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs/{rfqId}/lines",
+          "method": "GET",
+          "path": "/api/v1/rfqs/{rfqId}/lines",
+          "trigger": "on-load",
+          "requestFields": [],
+          "responseFields": [
+            "rfqId",
+            "customer",
+            "name",
+            "customerCode",
+            "confidenceScore",
+            "reviewThreshold"
+          ],
+          "pathParameters": [
+            "rfqId"
+          ],
+          "queryParameters": [],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "\"rfqId\": \"RFQ-20261208-00417\",\n\"customer\": {\n\"name\": \"Skyline Airways\",\n\"customerCode\": \"SKY01\",\n\"confidenceScore\": 0.97\n},\n\"reviewThreshold\": 0.8,",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-6",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs/{rfqId}/availability-pricing",
+          "method": "GET",
+          "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+          "trigger": "on-load",
+          "requestFields": [],
+          "responseFields": [
+            "rfqId",
+            "currency"
+          ],
+          "pathParameters": [
+            "rfqId"
+          ],
+          "queryParameters": [],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "{\n\"rfqId\": \"RFQ-20261208-00417\",\n\"currency\": \"USD\",",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-7",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs",
+          "method": "POST",
+          "path": "/api/v1/rfqs",
+          "trigger": "unknown",
+          "requestFields": [
+            "fileName",
+            "contentType",
+            "sizeBytes"
+          ],
+          "responseFields": [],
+          "pathParameters": [],
+          "queryParameters": [],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "\"attachments\": [\n{\n\"fileName\": \"RFQ-SKY-88213.pdf\",\n\"contentType\": \"application/pdf\",\n\"sizeBytes\": 248331\n}\n]",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-8",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs/{rfqId}",
+          "method": "GET",
+          "path": "/api/v1/rfqs/{rfqId}",
+          "trigger": "on-load",
+          "requestFields": [],
+          "responseFields": [
+            "attachmentId",
+            "fileName",
+            "contentType",
+            "sizeBytes",
+            "readable"
+          ],
+          "pathParameters": [
+            "rfqId"
+          ],
+          "queryParameters": [],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "\"attachments\": [\n{\n\"attachmentId\": \"ATT-77120\",\n\"fileName\": \"RFQ-SKY-88213.pdf\",\n\"contentType\": \"application/pdf\",\n\"sizeBytes\": 248331,\n\"readable\": true\n}\n]",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-9",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "modify_payload",
+          "target": "/api/v1/rfqs/{rfqId}/part-resolution",
+          "method": "GET",
+          "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+          "trigger": "on-load",
+          "requestFields": [],
+          "responseFields": [
+            "rfqId"
+          ],
+          "pathParameters": [
+            "rfqId"
+          ],
+          "queryParameters": [],
+          "contentType": "",
+          "backendChangeAllowed": true,
+          "evidence": "{\n\"rfqId\": \"RFQ-20261208-00417\",\n\"lines\": [",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "api-10",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        }
+      ],
+      "stateChanges": [
+        {
+          "fieldName": "matchStatus",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "The Match Status filter offers All, Matched, Superseded and No Match, and defaults to All. (#199)",
+          "confidence": "high",
+          "inferenceLevel": "llm",
+          "id": "st-1",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "reviewStatus",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "The Review Status filter offers All, Needs Review and Confirmed, and defaults to All. (#202)",
+          "confidence": "high",
+          "inferenceLevel": "llm",
+          "id": "st-2",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "priceSource",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "The Price Source filter offers All, Contract and List, and defaults to All. (#197)",
+          "confidence": "high",
+          "inferenceLevel": "llm",
+          "id": "st-3",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "classification",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "The Classification filter offers All, RFQ, Follow-up and Non-RFQ, defaults to RFQ, and re-queries the API on change. (#201)",
+          "confidence": "high",
+          "inferenceLevel": "llm",
+          "id": "st-4",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "status",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "Filter Values: Pending, Approved, Rejected (#196)",
+          "confidence": "high",
+          "inferenceLevel": "llm",
+          "id": "st-5",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "state",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "Show the countdown with the due time and the timer state (Running, Acknowledged or Breached). (#200)",
+          "confidence": "high",
+          "inferenceLevel": "llm",
+          "id": "st-6",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "discountStatus",
+          "fieldType": "enum",
+          "source": "llm-inferred-from-prose",
+          "evidence": "A held line shows Discount Status Held and a View Discount Status button; other lines show —. (#197)",
+          "confidence": "medium",
+          "inferenceLevel": "llm",
+          "id": "st-7",
+          "modelConfidence": "medium",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        }
+      ],
+      "validationChanges": [
+        {
+          "fieldName": "Decision Comment",
+          "rule": "optional",
+          "value": "",
+          "message": "",
+          "clientSide": true,
+          "serverSide": false,
+          "evidence": "The decision comment is optional and limited to 500 characters. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "val-1",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "Decision Comment",
+          "rule": "maxLength",
+          "value": "500",
+          "message": "",
+          "clientSide": true,
+          "serverSide": false,
+          "evidence": "The decision comment is optional and limited to 500 characters. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "val-2",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "fieldName": "externalMessageId",
+          "rule": "unique",
+          "value": "",
+          "message": "",
+          "clientSide": false,
+          "serverSide": true,
+          "evidence": "The same message is never captured twice: a repeated externalMessageId returns the existing rfqId. (#203)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "val-3",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        }
+      ],
+      "navigationChanges": [
+        {
+          "operation": "Close",
+          "target": "Part Resolution",
+          "evidence": "Close closes the Alternates panel and returns to the Part Resolution page. (#198)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-1",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Back to Availability & Pricing",
+          "target": "Availability and Pricing",
+          "evidence": "Back to Availability & Pricing returns to the Availability and Pricing page of the RFQ the approval was opened from. (#196)\nBack to Availability & Pricing on the Discount Approvals page navigates to Availability and Pricing with the rfqId of the selected approval. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-2",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Clicking a Pending row of the Discount Approvals Table",
+          "target": "Decision dialog",
+          "evidence": "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-3",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Back to Extracted Lines",
+          "target": "Extracted Lines",
+          "evidence": "Back to Extracted Lines returns to the Extracted Lines page. Availability & Pricing opens the Availability and Pricing page for the same RFQ. (#199)\nBack to Extracted Lines navigates to Extracted Lines with the current rfqId. (#199)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-4",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Availability & Pricing",
+          "target": "Availability and Pricing",
+          "evidence": "Availability & Pricing navigates to Availability and Pricing with the current rfqId. (#199)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-5",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Row click",
+          "target": "RFQ Detail",
+          "evidence": "Clicking a row opens the RFQ Detail page for that RFQ. (#201)\nRow click navigates to RFQ Detail with the selected rfqId. (#201)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-6",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Open RFQ button",
+          "target": "RFQ Detail",
+          "evidence": "Open RFQ button navigates to RFQ Detail with the selected rfqId. (#201)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-7",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Analyst Queue (left menu)",
+          "target": "Analyst Queue",
+          "evidence": "Analyst Queue (left menu) navigates to Analyst Queue. (#201)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-8",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Discount Approvals (left menu)",
+          "target": "Discount Approvals",
+          "evidence": "Discount Approvals (left menu) navigates to Discount Approvals. (#201)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-9",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Back to RFQ Detail",
+          "target": "RFQ Detail",
+          "evidence": "Back to RFQ Detail returns to the RFQ Detail page. Part Resolution opens the Part Resolution page for the same RFQ. (#202)\nBack to RFQ Detail navigates to RFQ Detail with the current rfqId. (#202)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-10",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Part Resolution",
+          "target": "Part Resolution",
+          "evidence": "Part Resolution navigates to Part Resolution with the current rfqId. (#202)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-11",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Back",
+          "target": "Part Resolution",
+          "evidence": "Back returns to the Part Resolution page. View Discount Status on a held line opens Discount Approvals for that line. (#197)\nBack navigates to Part Resolution with the current rfqId. (#197)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-12",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "View Discount Status",
+          "target": "Discount Approvals",
+          "evidence": "View Discount Status navigates to Discount Approvals with the selected rfqId and lineId. (#197)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-13",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        },
+        {
+          "operation": "Extracted Lines",
+          "target": "Extracted Lines",
+          "evidence": "Extracted Lines opens the Extracted Lines page for the same RFQ. (#203)\nExtracted Lines navigates to Extracted Lines with the current rfqId. (#203)",
+          "confidence": "high",
+          "source": "llm-inferred-from-prose",
+          "inferenceLevel": "llm",
+          "id": "nav-14",
+          "modelConfidence": "high",
+          "acceptance": "accepted-executable",
+          "acceptanceBasis": "evidence-grounded"
+        }
+      ],
+      "dataChanges": [],
+      "businessRules": []
+    },
+    "llmDerivedAgents": [
+      "APIAgent",
+      "ConfidenceAuditor",
+      "InteractivityEnhancer",
+      "NavigationPatcher",
+      "QualityAgent",
+      "SecurityAuditor",
+      "TestingAgent",
+      "UIBuilder",
+      "UIUXAnalyser"
+    ],
+    "additionalAgentsFromLLM": []
+  },
+  "submissionLifecycle": {
+    "records": 18,
+    "withResolvedApiContract": 18,
+    "withoutFormIdentity": 0,
+    "unsupportedRawSteps": 40,
+    "byTrigger": {
+      "on-click": 5,
+      "on-load": 13
+    },
+    "resetFormActions": 0,
+    "refreshSectionActions": 1,
+    "retryActions": 0,
+    "redirectActions": 0,
+    "messageActions": 4
+  },
+  "lifecycleBinding": {
+    "flowsTotal": 30,
+    "flowsEligible": 30,
+    "bound": 18,
+    "unresolved": 14,
+    "byBasis": {
+      "evidence-in-block": 16,
+      "screen-and-control": 2
+    },
+    "unresolvedBySource": {
+      "ambiguous-binding": 12,
+      "unsupported-action": 2
+    },
+    "contractFieldsEnriched": {},
+    "triggerDivergences": 5
+  },
+  "lifecycleActions": {
+    "actions": 6,
+    "byType": {
+      "show-error": 4,
+      "refresh-section": 1,
+      "display-binding": 1
+    },
+    "byProvenance": {
+      "deterministic": 5,
+      "interactionFlow": 1
+    },
+    "duplicatesCollapsed": 4,
+    "unresolvedActions": 40,
+    "unresolvedBySource": {
+      "unsupported-action": 40
+    }
+  },
+  "navigationModel": {
+    "recordCount": 28,
+    "adaptedEdgeCount": 1,
+    "carriedNotAdaptedCount": 27,
+    "operations": {
+      "navigate": 13,
+      "open-dialog": 1,
+      "Close": 1,
+      "Back to Availability & Pricing": 1,
+      "Clicking a Pending row of the Discount Approvals Table": 1,
+      "Back to Extracted Lines": 1,
+      "Availability & Pricing": 1,
+      "Row click": 1,
+      "Open RFQ button": 1,
+      "Analyst Queue (left menu)": 1,
+      "Discount Approvals (left menu)": 1,
+      "Back to RFQ Detail": 1,
+      "Part Resolution": 1,
+      "Back": 1,
+      "View Discount Status": 1,
+      "Extracted Lines": 1
+    },
+    "provenances": {
+      "story-navigation-section": 14,
+      "llm-inferred-from-prose": 14
+    }
+  },
+  "versions": {
+    "schema": "1",
+    "prompt": "18",
+    "kernel": "7"
+  },
+  "provenance": {
+    "totals": {
+      "total": 138,
+      "deterministic": 47,
+      "llm": 91,
+      "tagged": 138,
+      "untagged": 0
+    },
+    "byCategory": {
+      "uiChanges": {
+        "total": 12,
+        "deterministic": 0,
+        "llm": 12,
+        "tagged": 12,
+        "untagged": 0
+      },
+      "apiChanges": {
+        "total": 8,
+        "deterministic": 0,
+        "llm": 8,
+        "tagged": 8,
+        "untagged": 0
+      },
+      "stateChanges": {
+        "total": 7,
+        "deterministic": 0,
+        "llm": 7,
+        "tagged": 7,
+        "untagged": 0
+      },
+      "validationChanges": {
+        "total": 6,
+        "deterministic": 3,
+        "llm": 3,
+        "tagged": 6,
+        "untagged": 0
+      },
+      "navigationChanges": {
+        "total": 14,
+        "deterministic": 0,
+        "llm": 14,
+        "tagged": 14,
+        "untagged": 0
+      },
+      "dataChanges": {
+        "total": 0,
+        "deterministic": 0,
+        "llm": 0,
+        "tagged": 0,
+        "untagged": 0
+      },
+      "businessRules": {
+        "total": 56,
+        "deterministic": 32,
+        "llm": 24,
+        "tagged": 56,
+        "untagged": 0
+      },
+      "conditionalBehaviors": {
+        "total": 5,
+        "deterministic": 0,
+        "llm": 5,
+        "tagged": 5,
+        "untagged": 0
+      },
+      "accessibilityRequirements": {
+        "total": 0,
+        "deterministic": 0,
+        "llm": 0,
+        "tagged": 0,
+        "untagged": 0
+      },
+      "interactionFlows": {
+        "total": 30,
+        "deterministic": 12,
+        "llm": 18,
+        "tagged": 30,
+        "untagged": 0
+      }
+    },
+    "llmDerivedCategories": [
+      "uiChanges",
+      "apiChanges",
+      "stateChanges",
+      "validationChanges",
+      "navigationChanges",
+      "businessRules",
+      "conditionalBehaviors",
+      "interactionFlows"
+    ],
+    "absentCategories": []
+  },
+  "apiManifestGrounding": {
+    "available": false,
+    "reason": "not-written-yet",
+    "coverage": {
+      "manifestEndpoints": 0,
+      "projectedEndpoints": 0,
+      "withRequestFields": 0,
+      "withResponseFields": 0
+    },
+    "truncated": false
+  },
+  "designIrGrounding": {
+    "available": false,
+    "reason": "not-written-yet",
+    "coverage": {
+      "designScreens": 0,
+      "existingScreens": 0,
+      "designComponents": 0,
+      "existingComponents": 0,
+      "projectedScreens": 0,
+      "projectedComponents": 0
+    },
+    "truncated": false,
+    "omitted": 0
+  },
+  "planningMemoryGrounding": {
+    "available": false,
+    "reason": "not-written-yet",
+    "coverage": {
+      "decisionMemoryPresent": false,
+      "priorRunCount": 0,
+      "recordedDecisions": 0,
+      "recordedConstraints": 0,
+      "recordedPatterns": 0,
+      "recordedAssumptions": 0,
+      "projectedDecisions": 0,
+      "projectedConstraints": 0,
+      "projectedPatterns": 0
+    }
+  },
+  "glossaryGrounding": {
+    "available": false,
+    "reason": "not-written-yet",
+    "coverage": {
+      "glossaryFilePresent": false,
+      "semanticIrPresent": false,
+      "contextPromptProvided": false,
+      "contextPromptLength": 0,
+      "termCount": 0,
+      "acronymCount": 0,
+      "domainLabelCount": 0
+    }
+  },
+  "evaluation": {
+    "schemaVersion": "1",
+    "versions": {
+      "schema": "1",
+      "prompt": "18",
+      "kernel": "7"
+    },
+    "provider": "claude-cli",
+    "ticketId": "#206",
+    "status": "applied",
+    "source": "live-call",
+    "cache": {
+      "hit": false,
+      "hash": "e62f2c79b3706d66"
+    },
+    "attempted": true,
+    "usable": true,
+    "malformedResponse": false,
+    "failureCategory": "success",
+    "totals": {
+      "proposed": 175,
+      "accepted": 173,
+      "rejectedHigh": 0,
+      "discardedByConfidence": 0,
+      "medium": 0,
+      "low": 0,
+      "unresolved": 2,
+      "postAcceptanceRejections": 0,
+      "rejectedDetailCount": 0,
+      "formattingOnlyRejections": 0,
+      "acceptanceRate": 0.9886,
+      "rejectionRate": 0,
+      "notAcceptedRate": 0.0114,
+      "conflictRate": 0,
+      "duplicateRate": 0,
+      "unsupportedEvidenceRate": 0,
+      "unverifiedClaimRate": 0,
+      "unresolvedApiIntentRate": 0.0114,
+      "rejectionsByClass": {
+        "evidence": 0,
+        "conflict": 0,
+        "duplicate": 0,
+        "semantic": 0,
+        "malformed": 0,
+        "unknown": 0
+      }
+    },
+    "reasonCodeTotals": {},
+    "unknownReasonCodes": [],
+    "byCategory": {
+      "businessRequirements": {
+        "proposed": 24,
+        "proposedSource": "kernel-counter",
+        "accepted": 24,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "acceptanceCriteriaMapping": {
+        "proposed": 82,
+        "proposedSource": "kernel-counter",
+        "accepted": 82,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "apiChanges": {
+        "proposed": 10,
+        "proposedSource": "kernel-counter",
+        "accepted": 8,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 2,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 0.8,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0.2,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0.2,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "uiChanges": {
+        "proposed": 12,
+        "proposedSource": "kernel-counter",
+        "accepted": 12,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "validationChanges": {
+        "proposed": 3,
+        "proposedSource": "kernel-counter",
+        "accepted": 3,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "interactionFlows": {
+        "proposed": 18,
+        "proposedSource": "kernel-counter",
+        "accepted": 18,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "accessibilityRequirements": {
+        "proposed": 0,
+        "proposedSource": "derived-from-outcome-buckets",
+        "accepted": 0,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": null,
+        "rejectionRate": null,
+        "notAcceptedRate": null,
+        "discardedByConfidenceRate": null,
+        "conflictRate": null,
+        "duplicateRate": null,
+        "unsupportedEvidenceRate": null,
+        "unverifiedClaimRate": null,
+        "unresolvedApiIntentRate": null,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "conditionalBehaviors": {
+        "proposed": 5,
+        "proposedSource": "kernel-counter",
+        "accepted": 5,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "stateChanges": {
+        "proposed": 7,
+        "proposedSource": "kernel-counter",
+        "accepted": 7,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      },
+      "navigationChanges": {
+        "proposed": 14,
+        "proposedSource": "kernel-counter",
+        "accepted": 14,
+        "rejectedHigh": 0,
+        "discardedByConfidence": 0,
+        "medium": 0,
+        "low": 0,
+        "unresolved": 0,
+        "postAcceptanceRejections": 0,
+        "rejectedDetailCount": 0,
+        "acceptanceRate": 1,
+        "rejectionRate": 0,
+        "notAcceptedRate": 0,
+        "discardedByConfidenceRate": 0,
+        "conflictRate": 0,
+        "duplicateRate": 0,
+        "unsupportedEvidenceRate": 0,
+        "unverifiedClaimRate": 0,
+        "unresolvedApiIntentRate": 0,
+        "rejectionsByClass": {
+          "evidence": 0,
+          "conflict": 0,
+          "duplicate": 0,
+          "semantic": 0,
+          "malformed": 0,
+          "unknown": 0
+        },
+        "reasonCodeCounts": {},
+        "unknownReasonCodes": [],
+        "formattingOnlyRejections": 0
+      }
+    },
+    "provenance": {
+      "totals": {
+        "total": 138,
+        "deterministic": 47,
+        "llm": 91,
+        "tagged": 138,
+        "untagged": 0
+      },
+      "byCategory": {
+        "uiChanges": {
+          "total": 12,
+          "deterministic": 0,
+          "llm": 12,
+          "tagged": 12,
+          "untagged": 0
+        },
+        "apiChanges": {
+          "total": 8,
+          "deterministic": 0,
+          "llm": 8,
+          "tagged": 8,
+          "untagged": 0
+        },
+        "stateChanges": {
+          "total": 7,
+          "deterministic": 0,
+          "llm": 7,
+          "tagged": 7,
+          "untagged": 0
+        },
+        "validationChanges": {
+          "total": 6,
+          "deterministic": 3,
+          "llm": 3,
+          "tagged": 6,
+          "untagged": 0
+        },
+        "navigationChanges": {
+          "total": 14,
+          "deterministic": 0,
+          "llm": 14,
+          "tagged": 14,
+          "untagged": 0
+        },
+        "dataChanges": {
+          "total": 0,
+          "deterministic": 0,
+          "llm": 0,
+          "tagged": 0,
+          "untagged": 0
+        },
+        "businessRules": {
+          "total": 56,
+          "deterministic": 32,
+          "llm": 24,
+          "tagged": 56,
+          "untagged": 0
+        },
+        "conditionalBehaviors": {
+          "total": 5,
+          "deterministic": 0,
+          "llm": 5,
+          "tagged": 5,
+          "untagged": 0
+        },
+        "accessibilityRequirements": {
+          "total": 0,
+          "deterministic": 0,
+          "llm": 0,
+          "tagged": 0,
+          "untagged": 0
+        },
+        "interactionFlows": {
+          "total": 30,
+          "deterministic": 12,
+          "llm": 18,
+          "tagged": 30,
+          "untagged": 0
+        }
+      },
+      "llmDerivedCategories": [
+        "uiChanges",
+        "apiChanges",
+        "stateChanges",
+        "validationChanges",
+        "navigationChanges",
+        "businessRules",
+        "conditionalBehaviors",
+        "interactionFlows"
+      ],
+      "absentCategories": []
+    }
+  }
+}

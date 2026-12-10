@@ -1,0 +1,34 @@
+{
+  "patchCount": 14,
+  "appliedCount": 14,
+  "failedCount": 0,
+  "skippedCount": 0,
+  "appliedFiles": [
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\apiClient.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\alternateService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\discountApprovalService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\decisionService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\partResolutionService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\aogAcknowledgementService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\rfqService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\lineService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\availabilityPricingService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\releaseService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\permissionService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\summaryService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\aogTimerService.ts",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\services\\aogPendingService.ts"
+  ],
+  "failedPatches": [],
+  "skippedPatches": [],
+  "selectedProjectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System",
+  "orderedPatchBuckets": {
+    "statePatches": 0,
+    "apiContractPatches": 0,
+    "apiDocPatches": 0,
+    "uiPatches": 0
+  },
+  "usedGroupedOrdering": false,
+  "patchSource": "context.patches",
+  "allSkipsBenign": false
+}

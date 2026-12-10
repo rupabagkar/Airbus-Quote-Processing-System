@@ -1,0 +1,31 @@
+.sc-hover-no-match-chip, .sc-hover-no-match-chip * {
+  box-sizing: border-box;
+}
+
+.sc-hover-no-match-chip__n0 {
+  background-color: #d5c4c4;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  padding: 3px 8px 3px 8px;
+}
+
+.sc-hover-no-match-chip__n1 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-hover-no-match-chip__n2 {
+  color: #c71c1c;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.sc-hover-no-match-chip[data-state="Default"] {
+  background-color: #f8e4e4;
+}

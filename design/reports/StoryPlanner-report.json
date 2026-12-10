@@ -1,0 +1,933 @@
+{
+  "agent": "StoryPlanner",
+  "version": "2.0.0",
+  "success": true,
+  "status": "success",
+  "noOp": false,
+  "noOpReason": null,
+  "noOpRetracted": null,
+  "artifacts": [
+    ".story/story-plan.json",
+    ".story/story-coverage.json",
+    ".story/story-questions.json",
+    ".projectmemory/planning-memory.json"
+  ],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:07:09.277Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "Read agent-config.json from c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\agent-config.json",
+      "context": {
+        "scope": "greenfield",
+        "framework": "react"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:07:09.278Z",
+      "phase": "plan",
+      "decision": "Config merge: inheriting global API keys",
+      "rationale": "Project config has no API keys, using global: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:07:09.278Z",
+      "phase": "plan",
+      "decision": "Global config merged",
+      "rationale": "~/.agent-panel/config.json — providers: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:07:09.279Z",
+      "phase": "plan",
+      "decision": "Output directory resolved",
+      "rationale": "Sub-project dir: c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "context": {
+        "outputDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:07:09.288Z",
+      "phase": "plan",
+      "decision": "Story input resolved",
+      "rationale": "source=config provider=azure workItem=#206 workItemType=Epic workItemContext=found configMirror=found title=present descriptionChars=31088 acLines=82 fallbackUsed=yes",
+      "context": {
+        "storyInputSource": "config",
+        "fieldSources": {
+          "title": "config",
+          "description": "config",
+          "acceptanceCriteria": "config",
+          "key": "config"
+        },
+        "titlePresent": true,
+        "descriptionChars": 31088,
+        "acceptanceCriteriaPresent": true,
+        "acceptanceCriteriaChars": 8036,
+        "acceptanceCriteriaLines": 82,
+        "workItemContextFound": true,
+        "workItemContextReadable": true,
+        "workItemIdentityMismatch": false,
+        "configMirrorFound": true,
+        "fallbackUsed": true,
+        "partialMirrorReplaced": [],
+        "flattenedMirrorReplaced": [],
+        "workItemKey": "#206"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:25.525Z",
+      "phase": "execute",
+      "decision": "Full-story LLM interpretation applied",
+      "rationale": "Large multi-part epic (8 story parts) covering Airbus/Satair RFQ intake, extraction, part resolution, availability & pricing, AOG acknowledgement timers and discount approvals. The deterministic pass already captured API contracts, collection/table definitions, field validation and the error/loading flows. Genuine gaps remaining are: business behaviour stated as state transitions and eligibility (classification before queueing, match statuses, release/held states, supersession display), role/permission-gated visibility, the display/format rules (currency with two decimals, points difference, requested part kept visible), the filter option sets and their defaults as selectable controls, the empty-state message for alternates, and the two named searches over the Resolved Lines and Analyst Queue tables.",
+      "context": {
+        "provider": "claude-cli",
+        "fromCache": false,
+        "accepted": {
+          "businessRequirements": 24,
+          "uiChanges": 12,
+          "apiChanges": 8,
+          "validationChanges": 3,
+          "stateChanges": 7,
+          "navigationChanges": 14,
+          "conditionalBehaviors": 5,
+          "accessibilityRequirements": 0,
+          "interactionFlows": 18,
+          "acceptanceCriteriaMapping": 82,
+          "searchRequirements": 2,
+          "emptyStates": 1,
+          "selectOptions": 5,
+          "apiRequirements": 0
+        },
+        "unresolvedApiIntentCount": 2,
+        "apiRequirementsAccepted": 0,
+        "apiRequirementsRejected": 2,
+        "apiRequirementsAmbiguous": 0,
+        "conflictCount": 4
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:25.691Z",
+      "phase": "execute",
+      "decision": "DeliveryType extraction trace",
+      "rationale": "raw=(empty), normalized=(empty)",
+      "context": {
+        "rawDeliveryType": "",
+        "normalizedDeliveryType": ""
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.860Z",
+      "phase": "execute",
+      "decision": "Final deliveryType projection",
+      "rationale": "storyPlan.deliveryType=(empty)",
+      "context": {
+        "finalStoryPlanDeliveryType": ""
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "API endpoint path could not be inferred; placeholder used.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Structured targetContext arrived as object without any usable string field; dropped.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Structured scope hint targetContext arrived as object/value; normalized to array for aggregation.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Structured scope detected, but no explicit UI/State/API sections could be materialized into concrete changes.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved API intent: API behavior described without a concrete contract [confidence: medium; not accepted: no concrete method or path was claimed] (evidence: \"When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)\")",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved API intent: API behavior described without a concrete contract [confidence: medium; not accepted: no concrete method or path was claimed] (evidence: \"Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue. (#201)\")",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: loading behavior — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: the API fails — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: page load — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: loading or saving fails — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: page load — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: the API fails — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: acknowledging fails — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: page load — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: the API fails — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: opening an RFQ — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: loading or saving fails — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [ambiguous-binding]: page load — More than one form or endpoint matched equally well; refused to guess which one. (candidates: 10)",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Approve or Reject a discount — Behavior names an operational action the generator does not synthesize (refresh/reset/redirect).",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Save an edited extracted line — Behavior names an operational action the generator does not synthesize (refresh/reset/redirect).",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates@no-screen#Alternates Panel — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates@no-screen#Alternates Panel — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates@no-screen#Alternates Panel — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/discount-approvals@no-screen#Discount Approvals Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/discount-approvals@no-screen#Discount Approvals Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/discount-approvals@no-screen#Discount Approvals Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/discount-approvals@no-screen#Discount Approvals Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of POST /api/v1/discount-approvals/{approvalId}/decision@no-screen#Decision Form — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/users/me/permissions@no-screen#Discount Approvals Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/users/me/permissions@no-screen#Discount Approvals Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/discount-approvals/summary@no-screen#Summary chips — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/discount-approvals/summary@no-screen#Summary chips — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/part-resolution@no-screen#Resolved Lines Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/part-resolution@no-screen#Resolved Lines Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/part-resolution@no-screen#Resolved Lines Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/part-resolution/summary@no-screen#Match summary — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/part-resolution/summary@no-screen#Match summary — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/aog-timer@no-screen#AOG Timer Banner — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/aog-timer@no-screen#AOG Timer Banner — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of POST /api/v1/rfqs/{rfqId}/aog-acknowledgement@no-screen#RFQ Detail > AOG Timer Banner — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs@no-screen#Analyst Queue Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs@no-screen#Analyst Queue Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs@no-screen#Analyst Queue Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/summary@no-screen#KPIs — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/summary@no-screen#KPIs — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/aog-pending@no-screen#AOG cards — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/aog-pending@no-screen#AOG cards — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/lines@no-screen#Extracted Lines Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/lines@no-screen#Extracted Lines Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/lines@no-screen#Extracted Lines Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of PUT /api/v1/rfqs/{rfqId}/lines/{lineId}@no-screen#Extracted Lines > Edit Line Form — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}/availability-pricing@no-screen#Availability and Pricing Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}/availability-pricing@no-screen#Availability and Pricing Table — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of POST /api/v1/rfqs/{rfqId}/release@no-screen#Availability & Pricing > Action bar — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of POST /api/v1/rfqs@no-screen#RFQ Intake Service — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of POST /api/v1/rfqs@no-screen#RFQ Intake Service — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of POST /api/v1/rfqs@no-screen#RFQ Intake Service — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of POST /api/v1/rfqs@no-screen#RFQ Intake Service — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the success path of GET /api/v1/rfqs/{rfqId}@no-screen#RFQ Source Panel — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Unresolved submission lifecycle [unsupported-action]: Unrecognized step on the failure path of GET /api/v1/rfqs/{rfqId}@no-screen#RFQ Source Panel — Step names no action in the closed post-submit vocabulary; recorded as evidence only and never executed.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Submission lifecycle: 18 canonical record(s); 18/30 eligible interaction flow(s) bound, 14 unresolved.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Submission lifecycle actions recovered: 0 reset-form, 1 refresh-section, 0 retry, 0 redirect, 4 message, 0 remain-on-form (4 duplicate statement(s) collapsed).",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Ambiguity detected",
+      "rationale": "Submission lifecycle steps not modelled: 40 unsupported action(s), 0 with no stated target, 0 with an ambiguous target. Recorded as evidence only; none reach generation.",
+      "context": {},
+      "severity": "warning"
+    },
+    {
+      "timestamp": "2026-12-10T16:11:30.985Z",
+      "phase": "execute",
+      "decision": "Story classified as mixed (feature)",
+      "rationale": "Agents: APIAgent, ConfidenceAuditor, InteractivityEnhancer, NavigationPatcher, QualityAgent, SecurityAuditor, TestingAgent, UIBuilder, UIUXAnalyser",
+      "context": {
+        "ticketId": "#206",
+        "workType": "mixed",
+        "changeType": "feature",
+        "domains": [
+          "frontend",
+          "backend",
+          "database",
+          "integration",
+          "testing"
+        ],
+        "selectedAgents": [
+          "APIAgent",
+          "ConfidenceAuditor",
+          "InteractivityEnhancer",
+          "NavigationPatcher",
+          "QualityAgent",
+          "SecurityAuditor",
+          "TestingAgent",
+          "UIBuilder",
+          "UIUXAnalyser"
+        ],
+        "skipAgents": [
+          "ChangeImpact"
+        ]
+      },
+      "severity": "info"
+    }
+  ],
+  "gates": [
+    {
+      "id": "story-context-available",
+      "description": "Story context (title/AC) available for decomposition",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "story-plan-produced",
+      "description": "StoryPlanner produced .story/story-plan.json",
+      "status": "pass",
+      "message": "mixed / feature — 9 agent(s) selected",
+      "data": null
+    },
+    {
+      "id": "planning-memory-produced",
+      "description": "StoryPlanner produced .projectmemory/planning-memory.json",
+      "status": "pass",
+      "message": "deliveryType=UNSPECIFIED",
+      "data": null
+    },
+    {
+      "id": "output-.story/story-plan.json",
+      "description": "Output .story/story-plan.json exists",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "output-.story/story-plan.json-valid-json",
+      "description": ".story/story-plan.json is valid JSON",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "output-.projectmemory/planning-memory.json",
+      "description": "Output .projectmemory/planning-memory.json exists",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "output-.projectmemory/planning-memory.json-valid-json",
+      "description": ".projectmemory/planning-memory.json is valid JSON",
+      "status": "pass",
+      "message": "",
+      "data": null
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "duration": 261737,
+    "gatesTotal": 7,
+    "gatesPassed": 7
+  },
+  "duration": 264606,
+  "failureType": null,
+  "retryable": false,
+  "exitContract": {
+    "idempotent": false,
+    "writes": [
+      ".story/story-plan.json",
+      ".story/story-coverage.json",
+      ".story/story-questions.json",
+      ".projectmemory/planning-memory.json"
+    ],
+    "semanticOutcomeHash": null,
+    "noOp": false
+  },
+  "artifactOwnership": {
+    "owned": [],
+    "touched": [],
+    "read": []
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 109,
+        "heapTotal": 52,
+        "heapUsed": 36,
+        "external": 3,
+        "arrayBuffers": 0
+      },
+      "cpu": 0,
+      "elapsed": 261738,
+      "memoryPercent": "1.8",
+      "cpuPercent": "0.0",
+      "executionPercent": "17.4"
+    },
+    "averages": {
+      "memory": 26,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 41,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 52,
+    "elapsed": 261738
+  },
+  "llmUsage": {
+    "calls": 3,
+    "totals": {
+      "calls": 3,
+      "callsOk": 3,
+      "callsFailed": 0,
+      "callsWithUsage": 3,
+      "callsWithoutUsage": 0,
+      "inputTokens": 6,
+      "outputTokens": 55923,
+      "totalTokens": 55929,
+      "durationMs": 499253,
+      "usageAvailable": true
+    },
+    "byAgent": {
+      "StoryPlanner": {
+        "calls": 3,
+        "callsOk": 3,
+        "callsFailed": 0,
+        "callsWithUsage": 3,
+        "callsWithoutUsage": 0,
+        "inputTokens": 6,
+        "outputTokens": 55923,
+        "totalTokens": 55929,
+        "durationMs": 499253,
+        "usageAvailable": true
+      }
+    },
+    "byComponent": {
+      "StoryPlanner": {
+        "calls": 3,
+        "callsOk": 3,
+        "callsFailed": 0,
+        "callsWithUsage": 3,
+        "callsWithoutUsage": 0,
+        "inputTokens": 6,
+        "outputTokens": 55923,
+        "totalTokens": 55929,
+        "durationMs": 499253,
+        "usageAvailable": true
+      }
+    },
+    "byProvider": {
+      "claude-cli": {
+        "calls": 3,
+        "callsOk": 3,
+        "callsFailed": 0,
+        "callsWithUsage": 3,
+        "callsWithoutUsage": 0,
+        "inputTokens": 6,
+        "outputTokens": 55923,
+        "totalTokens": 55929,
+        "durationMs": 499253,
+        "usageAvailable": true
+      }
+    },
+    "providers": [
+      "claude-cli"
+    ],
+    "models": [
+      "claude-opus-5"
+    ],
+    "agent": "StoryPlanner",
+    "droppedRecords": 0,
+    "records": [
+      {
+        "timestamp": "2026-12-10T16:11:09.233Z",
+        "agent": "StoryPlanner",
+        "component": "StoryPlanner",
+        "sourceModule": "index.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 239767,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 27208,
+          "totalTokens": 27210,
+          "cacheCreationInputTokens": 28242,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 28244,
+          "billedTotalTokens": 55452,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:11:23.935Z",
+        "agent": "StoryPlanner",
+        "component": "StoryPlanner",
+        "sourceModule": "index.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 254461,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 28487,
+          "totalTokens": 28489,
+          "cacheCreationInputTokens": 37852,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 37854,
+          "billedTotalTokens": 66341,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:11:30.809Z",
+        "agent": "StoryPlanner",
+        "component": "StoryPlanner",
+        "sourceModule": "index.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 5025,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 228,
+          "totalTokens": 230,
+          "cacheCreationInputTokens": 17655,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 17657,
+          "billedTotalTokens": 17885,
+          "available": true
+        }
+      }
+    ]
+  },
+  "code": 0,
+  "safetyNet": {
+    "agentId": "StoryPlanner",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  }
+}

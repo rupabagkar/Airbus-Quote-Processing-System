@@ -1,0 +1,194 @@
+{
+  "agent": "HierarchyPreservationAgent",
+  "version": "1.0.0",
+  "success": true,
+  "status": "success",
+  "noOp": false,
+  "noOpReason": null,
+  "noOpRetracted": null,
+  "artifacts": [],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:17:46.174Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "Read agent-config.json from c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\agent-config.json",
+      "context": {
+        "scope": "greenfield",
+        "framework": "react"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:17:46.175Z",
+      "phase": "plan",
+      "decision": "Config merge: inheriting global API keys",
+      "rationale": "Project config has no API keys, using global: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:17:46.175Z",
+      "phase": "plan",
+      "decision": "Global config merged",
+      "rationale": "~/.agent-panel/config.json — providers: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:17:46.180Z",
+      "phase": "plan",
+      "decision": "Output directory resolved",
+      "rationale": "Sub-project dir: c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "context": {
+        "outputDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:17:46.264Z",
+      "phase": "plan",
+      "decision": "Hierarchy reconstruction pipeline: 8 steps",
+      "rationale": {
+        "steps": [
+          "load-design-ir",
+          "extract-nodes",
+          "build-hierarchy",
+          "detect-containers",
+          "compute-reading-order",
+          "detect-semantic-groups",
+          "generate-report",
+          "write-enhanced-ir"
+        ]
+      },
+      "context": {},
+      "severity": "info"
+    }
+  ],
+  "gates": [
+    {
+      "id": "design-ir-exists",
+      "description": "design.ir.json found",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "design-ir-has-screens",
+      "description": "Found 9 screen(s)",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "screens-enhanced",
+      "description": "9/9 screen(s) enhanced",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "enhanced-ir-version",
+      "description": "Design IR v2.0",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "hierarchy-flag",
+      "description": "Hierarchy preserved flag set",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "report-written",
+      "description": "hierarchy-report.json created",
+      "status": "pass",
+      "message": "",
+      "data": null
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "duration": 994,
+    "gatesTotal": 6,
+    "gatesPassed": 6
+  },
+  "duration": 1342,
+  "failureType": null,
+  "retryable": false,
+  "exitContract": {
+    "idempotent": false,
+    "writes": [],
+    "semanticOutcomeHash": null,
+    "noOp": false
+  },
+  "artifactOwnership": {
+    "owned": [],
+    "touched": [],
+    "read": []
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 264,
+        "heapTotal": 207,
+        "heapUsed": 141,
+        "external": 3,
+        "arrayBuffers": 0
+      },
+      "cpu": 0,
+      "elapsed": 995,
+      "memoryPercent": "6.9",
+      "cpuPercent": "0.0",
+      "executionPercent": "0.1"
+    },
+    "averages": {
+      "memory": 141,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 141,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 0,
+    "elapsed": 995
+  },
+  "llmUsage": {
+    "calls": 0,
+    "totals": {
+      "calls": 0,
+      "callsOk": 0,
+      "callsFailed": 0,
+      "callsWithUsage": 0,
+      "callsWithoutUsage": 0,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "durationMs": 0,
+      "usageAvailable": false
+    },
+    "byAgent": {},
+    "byComponent": {},
+    "byProvider": {},
+    "providers": [],
+    "models": [],
+    "agent": "HierarchyPreservationAgent",
+    "droppedRecords": 0,
+    "records": []
+  },
+  "code": 0,
+  "safetyNet": {
+    "agentId": "HierarchyPreservationAgent",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  }
+}

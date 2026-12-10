@@ -1,0 +1,1437 @@
+{
+  "--figma-color-e0eef9": {
+    "$type": "other",
+    "$value": "#e0eef9",
+    "$description": "--figma-color-e0eef9"
+  },
+  "--figma-color-edf5f9": {
+    "$type": "other",
+    "$value": "#edf5f9",
+    "$description": "--figma-color-edf5f9"
+  },
+  "--figma-color-546979": {
+    "$type": "other",
+    "$value": "#546979",
+    "$description": "--figma-color-546979"
+  },
+  "--figma-color-0072ce": {
+    "$type": "other",
+    "$value": "#0072ce",
+    "$description": "--figma-color-0072ce"
+  },
+  "--figma-color-e5e5e5": {
+    "$type": "other",
+    "$value": "#e5e5e5",
+    "$description": "--figma-color-e5e5e5"
+  },
+  "--figma-color-09151f1a": {
+    "$type": "other",
+    "$value": "#09151f1a",
+    "$description": "--figma-color-09151f1a"
+  },
+  "--figma-color-09151f": {
+    "$type": "other",
+    "$value": "#09151f",
+    "$description": "--figma-color-09151f"
+  },
+  "--figma-color-f9fbfc": {
+    "$type": "other",
+    "$value": "#f9fbfc",
+    "$description": "--figma-color-f9fbfc"
+  },
+  "--figma-color-d9e3ea": {
+    "$type": "other",
+    "$value": "#d9e3ea",
+    "$description": "--figma-color-d9e3ea"
+  },
+  "--figma-color-06254a": {
+    "$type": "other",
+    "$value": "#06254a",
+    "$description": "--figma-color-06254a"
+  },
+  "--figma-color-00205b": {
+    "$type": "other",
+    "$value": "#00205b",
+    "$description": "--figma-color-00205b"
+  },
+  "--figma-color-49454f": {
+    "$type": "other",
+    "$value": "#49454f",
+    "$description": "--figma-color-49454f"
+  },
+  "--figma-color-002f85": {
+    "$type": "other",
+    "$value": "#002f85",
+    "$description": "--figma-color-002f85"
+  },
+  "--figma-color-1c1b1f": {
+    "$type": "other",
+    "$value": "#1c1b1f",
+    "$description": "--figma-color-1c1b1f"
+  },
+  "--figma-color-c71c1c": {
+    "$type": "other",
+    "$value": "#c71c1c",
+    "$description": "--figma-color-c71c1c"
+  },
+  "--figma-color-f8e4e4": {
+    "$type": "other",
+    "$value": "#f8e4e4",
+    "$description": "--figma-color-f8e4e4"
+  },
+  "--figma-color-00000029": {
+    "$type": "other",
+    "$value": "#00000029",
+    "$description": "--figma-color-00000029"
+  },
+  "--figma-color-fcf0e0": {
+    "$type": "other",
+    "$value": "#fcf0e0",
+    "$description": "--figma-color-fcf0e0"
+  },
+  "--figma-color-e0f6fb": {
+    "$type": "other",
+    "$value": "#e0f6fb",
+    "$description": "--figma-color-e0f6fb"
+  },
+  "--figma-color-f4f8fb": {
+    "$type": "other",
+    "$value": "#f4f8fb",
+    "$description": "--figma-color-f4f8fb"
+  },
+  "--figma-color-efeaf8": {
+    "$type": "other",
+    "$value": "#efeaf8",
+    "$description": "--figma-color-efeaf8"
+  },
+  "--figma-color-5b3fa6": {
+    "$type": "other",
+    "$value": "#5b3fa6",
+    "$description": "--figma-color-5b3fa6"
+  },
+  "--figma-gap-6px": {
+    "$type": "other",
+    "$value": "6px",
+    "$description": "--figma-gap-6px"
+  },
+  "--figma-rounded-999px": {
+    "$type": "other",
+    "$value": "999px",
+    "$description": "--figma-rounded-999px"
+  },
+  "--figma-bg-var---color--primarysubtle--e0eef9-": {
+    "$type": "other",
+    "$value": "var(--color\\/primarysubtle,#e0eef9)",
+    "$description": "--figma-bg-var---color--primarysubtle--e0eef9-"
+  },
+  "--figma-bg-var---color--surfacealt--edf5f9-": {
+    "$type": "other",
+    "$value": "var(--color\\/surfacealt,#edf5f9)",
+    "$description": "--figma-bg-var---color--surfacealt--edf5f9-"
+  },
+  "--figma-text-12px": {
+    "$type": "other",
+    "$value": "12px",
+    "$description": "--figma-text-12px"
+  },
+  "--figma-text-color-var---color--textmuted--546979-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/textmuted,#546979)",
+    "$description": "--figma-text-color-var---color--textmuted--546979-"
+  },
+  "--figma-text-color-var---color--primary--0072ce-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/primary,#0072ce)",
+    "$description": "--figma-text-color-var---color--primary--0072ce-"
+  },
+  "--figma-border--e5e5e5": {
+    "$type": "other",
+    "$value": "#e5e5e5",
+    "$description": "--figma-border--e5e5e5"
+  },
+  "--figma-h-37px": {
+    "$type": "other",
+    "$value": "37px",
+    "$description": "--figma-h-37px"
+  },
+  "--figma-rounded-6px": {
+    "$type": "other",
+    "$value": "6px",
+    "$description": "--figma-rounded-6px"
+  },
+  "--figma-bg--09151f1a": {
+    "$type": "other",
+    "$value": "#09151f1a",
+    "$description": "--figma-bg--09151f1a"
+  },
+  "--figma-text-13px": {
+    "$type": "other",
+    "$value": "13px",
+    "$description": "--figma-text-13px"
+  },
+  "--figma-text-color-var---color--text--09151f-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/text,#09151f)",
+    "$description": "--figma-text-color-var---color--text--09151f-"
+  },
+  "--figma-bg-var---color--surface--f9fbfc-": {
+    "$type": "other",
+    "$value": "var(--color\\/surface,#f9fbfc)",
+    "$description": "--figma-bg-var---color--surface--f9fbfc-"
+  },
+  "--figma-h-21px": {
+    "$type": "other",
+    "$value": "21px",
+    "$description": "--figma-h-21px"
+  },
+  "--figma-rounded-5px": {
+    "$type": "other",
+    "$value": "5px",
+    "$description": "--figma-rounded-5px"
+  },
+  "--figma-w-22px": {
+    "$type": "other",
+    "$value": "22px",
+    "$description": "--figma-w-22px"
+  },
+  "--figma-bg-var---color---surface--f9fbfc-": {
+    "$type": "other",
+    "$value": "var(--color\\\\/surface,#f9fbfc)",
+    "$description": "--figma-bg-var---color---surface--f9fbfc-"
+  },
+  "--figma-border-var---color---border--d9e3ea-": {
+    "$type": "other",
+    "$value": "var(--color\\\\/border,#d9e3ea)",
+    "$description": "--figma-border-var---color---border--d9e3ea-"
+  },
+  "--figma-gap-12px": {
+    "$type": "other",
+    "$value": "12px",
+    "$description": "--figma-gap-12px"
+  },
+  "--figma-h-64px": {
+    "$type": "other",
+    "$value": "64px",
+    "$description": "--figma-h-64px"
+  },
+  "--figma-w-1192px": {
+    "$type": "other",
+    "$value": "1192px",
+    "$description": "--figma-w-1192px"
+  },
+  "--figma-gap-8px": {
+    "$type": "other",
+    "$value": "8px",
+    "$description": "--figma-gap-8px"
+  },
+  "--figma-border-var---color--borderstrong--d9e3ea-": {
+    "$type": "other",
+    "$value": "var(--color\\/borderstrong,#d9e3ea)",
+    "$description": "--figma-border-var---color--borderstrong--d9e3ea-"
+  },
+  "--figma-p-6px": {
+    "$type": "other",
+    "$value": "6px",
+    "$description": "--figma-p-6px"
+  },
+  "--figma-rounded-12px": {
+    "$type": "other",
+    "$value": "12px",
+    "$description": "--figma-rounded-12px"
+  },
+  "--figma-bg-var---color--border--d9e3ea-": {
+    "$type": "other",
+    "$value": "var(--color\\/border,#d9e3ea)",
+    "$description": "--figma-bg-var---color--border--d9e3ea-"
+  },
+  "--figma-h-24px": {
+    "$type": "other",
+    "$value": "24px",
+    "$description": "--figma-h-24px"
+  },
+  "--figma-gap-10px": {
+    "$type": "other",
+    "$value": "10px",
+    "$description": "--figma-gap-10px"
+  },
+  "--figma-rounded-16px": {
+    "$type": "other",
+    "$value": "16px",
+    "$description": "--figma-rounded-16px"
+  },
+  "--figma-gap-2px": {
+    "$type": "other",
+    "$value": "2px",
+    "$description": "--figma-gap-2px"
+  },
+  "--figma-h-900px": {
+    "$type": "other",
+    "$value": "900px",
+    "$description": "--figma-h-900px"
+  },
+  "--figma-w-248px": {
+    "$type": "other",
+    "$value": "248px",
+    "$description": "--figma-w-248px"
+  },
+  "--figma-w-220px": {
+    "$type": "other",
+    "$value": "220px",
+    "$description": "--figma-w-220px"
+  },
+  "--figma-h-56px": {
+    "$type": "other",
+    "$value": "56px",
+    "$description": "--figma-h-56px"
+  },
+  "--figma-w-69px": {
+    "$type": "other",
+    "$value": "69px",
+    "$description": "--figma-w-69px"
+  },
+  "--figma-h-33px": {
+    "$type": "other",
+    "$value": "33px",
+    "$description": "--figma-h-33px"
+  },
+  "--figma-left-6-7px": {
+    "$type": "other",
+    "$value": "6.7px",
+    "$description": "--figma-left-6-7px"
+  },
+  "--figma-top-17-32px": {
+    "$type": "other",
+    "$value": "17.32px",
+    "$description": "--figma-top-17-32px"
+  },
+  "--figma-w-42px": {
+    "$type": "other",
+    "$value": "42px",
+    "$description": "--figma-w-42px"
+  },
+  "--figma-h-13px": {
+    "$type": "other",
+    "$value": "13px",
+    "$description": "--figma-h-13px"
+  },
+  "--figma-left-36-7px": {
+    "$type": "other",
+    "$value": "36.7px",
+    "$description": "--figma-left-36-7px"
+  },
+  "--figma-top-41-32px": {
+    "$type": "other",
+    "$value": "41.32px",
+    "$description": "--figma-top-41-32px"
+  },
+  "--figma-w-30px": {
+    "$type": "other",
+    "$value": "30px",
+    "$description": "--figma-w-30px"
+  },
+  "--figma-h-20px": {
+    "$type": "other",
+    "$value": "20px",
+    "$description": "--figma-h-20px"
+  },
+  "--figma-left-14-7px": {
+    "$type": "other",
+    "$value": "14.7px",
+    "$description": "--figma-left-14-7px"
+  },
+  "--figma-top-27-32px": {
+    "$type": "other",
+    "$value": "27.32px",
+    "$description": "--figma-top-27-32px"
+  },
+  "--figma-h-16px": {
+    "$type": "other",
+    "$value": "16px",
+    "$description": "--figma-h-16px"
+  },
+  "--figma-left-16-7px": {
+    "$type": "other",
+    "$value": "16.7px",
+    "$description": "--figma-left-16-7px"
+  },
+  "--figma-top-29-32px": {
+    "$type": "other",
+    "$value": "29.32px",
+    "$description": "--figma-top-29-32px"
+  },
+  "--figma-w-38px": {
+    "$type": "other",
+    "$value": "38px",
+    "$description": "--figma-w-38px"
+  },
+  "--figma-h-2px": {
+    "$type": "other",
+    "$value": "2px",
+    "$description": "--figma-h-2px"
+  },
+  "--figma-left-26-7px": {
+    "$type": "other",
+    "$value": "26.7px",
+    "$description": "--figma-left-26-7px"
+  },
+  "--figma-text--06254a": {
+    "$type": "other",
+    "$value": "#06254a",
+    "$description": "--figma-text--06254a"
+  },
+  "--figma-text-1-31px": {
+    "$type": "other",
+    "$value": "1.31px",
+    "$description": "--figma-text-1-31px"
+  },
+  "--figma-top-33-32px": {
+    "$type": "other",
+    "$value": "33.32px",
+    "$description": "--figma-top-33-32px"
+  },
+  "--figma-w-12px": {
+    "$type": "other",
+    "$value": "12px",
+    "$description": "--figma-w-12px"
+  },
+  "--figma-left-39-7px": {
+    "$type": "other",
+    "$value": "39.7px",
+    "$description": "--figma-left-39-7px"
+  },
+  "--figma-top-38-32px": {
+    "$type": "other",
+    "$value": "38.32px",
+    "$description": "--figma-top-38-32px"
+  },
+  "--figma-left-41-7px": {
+    "$type": "other",
+    "$value": "41.7px",
+    "$description": "--figma-left-41-7px"
+  },
+  "--figma-top-40-32px": {
+    "$type": "other",
+    "$value": "40.32px",
+    "$description": "--figma-top-40-32px"
+  },
+  "--figma-w-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-w-3px"
+  },
+  "--figma-h-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-h-3px"
+  },
+  "--figma-left-10-7px": {
+    "$type": "other",
+    "$value": "10.7px",
+    "$description": "--figma-left-10-7px"
+  },
+  "--figma-top-47-32px": {
+    "$type": "other",
+    "$value": "47.32px",
+    "$description": "--figma-top-47-32px"
+  },
+  "--figma-w-47px": {
+    "$type": "other",
+    "$value": "47px",
+    "$description": "--figma-w-47px"
+  },
+  "--figma-text--00205b": {
+    "$type": "other",
+    "$value": "#00205b",
+    "$description": "--figma-text--00205b"
+  },
+  "--figma-text-20px": {
+    "$type": "other",
+    "$value": "20px",
+    "$description": "--figma-text-20px"
+  },
+  "--figma-w-119px": {
+    "$type": "other",
+    "$value": "119px",
+    "$description": "--figma-w-119px"
+  },
+  "--figma-text-color-var---color--textmuted--49454f-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/textmuted,#49454f)",
+    "$description": "--figma-text-color-var---color--textmuted--49454f-"
+  },
+  "--figma-text-15px": {
+    "$type": "other",
+    "$value": "15px",
+    "$description": "--figma-text-15px"
+  },
+  "--figma-bg--002f85": {
+    "$type": "other",
+    "$value": "#002f85",
+    "$description": "--figma-bg--002f85"
+  },
+  "--figma-text-color-var---color--onprimary-white-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/onprimary,white)",
+    "$description": "--figma-text-color-var---color--onprimary-white-"
+  },
+  "--figma-rounded-20px": {
+    "$type": "other",
+    "$value": "20px",
+    "$description": "--figma-rounded-20px"
+  },
+  "--figma-text-color-var---color--text--1c1b1f-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/text,#1c1b1f)",
+    "$description": "--figma-text-color-var---color--text--1c1b1f-"
+  },
+  "--figma-bg-var---color--background-white-": {
+    "$type": "other",
+    "$value": "var(--color\\/background,white)",
+    "$description": "--figma-bg-var---color--background-white-"
+  },
+  "--figma-border-var---color--border--d9e3ea-": {
+    "$type": "other",
+    "$value": "var(--color\\/border,#d9e3ea)",
+    "$description": "--figma-border-var---color--border--d9e3ea-"
+  },
+  "--figma-gap-24px": {
+    "$type": "other",
+    "$value": "24px",
+    "$description": "--figma-gap-24px"
+  },
+  "--figma-p-24px": {
+    "$type": "other",
+    "$value": "24px",
+    "$description": "--figma-p-24px"
+  },
+  "--figma-gap-4px": {
+    "$type": "other",
+    "$value": "4px",
+    "$description": "--figma-gap-4px"
+  },
+  "--figma-text-28px": {
+    "$type": "other",
+    "$value": "28px",
+    "$description": "--figma-text-28px"
+  },
+  "--figma-text-14px": {
+    "$type": "other",
+    "$value": "14px",
+    "$description": "--figma-text-14px"
+  },
+  "--figma-gap-16px": {
+    "$type": "other",
+    "$value": "16px",
+    "$description": "--figma-gap-16px"
+  },
+  "--figma-bg-var---color--danger--c71c1c-": {
+    "$type": "other",
+    "$value": "var(--color\\/danger,#c71c1c)",
+    "$description": "--figma-bg-var---color--danger--c71c1c-"
+  },
+  "--figma-w-4px": {
+    "$type": "other",
+    "$value": "4px",
+    "$description": "--figma-w-4px"
+  },
+  "--figma-p-16px": {
+    "$type": "other",
+    "$value": "16px",
+    "$description": "--figma-p-16px"
+  },
+  "--figma-bg-var---color--dangersubtle--f8e4e4-": {
+    "$type": "other",
+    "$value": "var(--color\\/dangersubtle,#f8e4e4)",
+    "$description": "--figma-bg-var---color--dangersubtle--f8e4e4-"
+  },
+  "--figma-text-35px": {
+    "$type": "other",
+    "$value": "35px",
+    "$description": "--figma-text-35px"
+  },
+  "--figma-text-color-var---color--danger--c71c1c-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/danger,#c71c1c)",
+    "$description": "--figma-text-color-var---color--danger--c71c1c-"
+  },
+  "--figma-h-32px": {
+    "$type": "other",
+    "$value": "32px",
+    "$description": "--figma-h-32px"
+  },
+  "--figma-w-100px": {
+    "$type": "other",
+    "$value": "100px",
+    "$description": "--figma-w-100px"
+  },
+  "--figma-border-var---color--primary--0072ce-": {
+    "$type": "other",
+    "$value": "var(--color\\/primary,#0072ce)",
+    "$description": "--figma-border-var---color--primary--0072ce-"
+  },
+  "--figma-border--00000029": {
+    "$type": "other",
+    "$value": "#00000029",
+    "$description": "--figma-border--00000029"
+  },
+  "--figma-p-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-p-3px"
+  },
+  "--figma-rounded-8px": {
+    "$type": "other",
+    "$value": "8px",
+    "$description": "--figma-rounded-8px"
+  },
+  "--figma-bg-var---color--primary--0072ce-": {
+    "$type": "other",
+    "$value": "var(--color\\/primary,#0072ce)",
+    "$description": "--figma-bg-var---color--primary--0072ce-"
+  },
+  "--figma-w-320px": {
+    "$type": "other",
+    "$value": "320px",
+    "$description": "--figma-w-320px"
+  },
+  "--figma-border-var---color--danger--c71c1c-": {
+    "$type": "other",
+    "$value": "var(--color\\/danger,#c71c1c)",
+    "$description": "--figma-border-var---color--danger--c71c1c-"
+  },
+  "--figma-gap-11px": {
+    "$type": "other",
+    "$value": "11px",
+    "$description": "--figma-gap-11px"
+  },
+  "--figma-rounded-10px": {
+    "$type": "other",
+    "$value": "10px",
+    "$description": "--figma-rounded-10px"
+  },
+  "--figma-text-16px": {
+    "$type": "other",
+    "$value": "16px",
+    "$description": "--figma-text-16px"
+  },
+  "--figma-bg-var---color--warningsubtle--fcf0e0-": {
+    "$type": "other",
+    "$value": "var(--color\\/warningsubtle,#fcf0e0)",
+    "$description": "--figma-bg-var---color--warningsubtle--fcf0e0-"
+  },
+  "--figma-h-40px": {
+    "$type": "other",
+    "$value": "40px",
+    "$description": "--figma-h-40px"
+  },
+  "--figma-w-94px": {
+    "$type": "other",
+    "$value": "94px",
+    "$description": "--figma-w-94px"
+  },
+  "--figma-w-80px": {
+    "$type": "other",
+    "$value": "80px",
+    "$description": "--figma-w-80px"
+  },
+  "--figma-w-166px": {
+    "$type": "other",
+    "$value": "166px",
+    "$description": "--figma-w-166px"
+  },
+  "--figma-w-122px": {
+    "$type": "other",
+    "$value": "122px",
+    "$description": "--figma-w-122px"
+  },
+  "--figma-w-108px": {
+    "$type": "other",
+    "$value": "108px",
+    "$description": "--figma-w-108px"
+  },
+  "--figma-w-126px": {
+    "$type": "other",
+    "$value": "126px",
+    "$description": "--figma-w-126px"
+  },
+  "--figma-w-136px": {
+    "$type": "other",
+    "$value": "136px",
+    "$description": "--figma-w-136px"
+  },
+  "--figma-h-68px": {
+    "$type": "other",
+    "$value": "68px",
+    "$description": "--figma-h-68px"
+  },
+  "--figma-gap-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-gap-3px"
+  },
+  "--figma-bg-var---color--infosubtle--e0f6fb-": {
+    "$type": "other",
+    "$value": "var(--color\\/infosubtle,#e0f6fb)",
+    "$description": "--figma-bg-var---color--infosubtle--e0f6fb-"
+  },
+  "--figma-bg--f4f8fb": {
+    "$type": "other",
+    "$value": "#f4f8fb",
+    "$description": "--figma-bg--f4f8fb"
+  },
+  "--figma-bg--efeaf8": {
+    "$type": "other",
+    "$value": "#efeaf8",
+    "$description": "--figma-bg--efeaf8"
+  },
+  "--figma-text--5b3fa6": {
+    "$type": "other",
+    "$value": "#5b3fa6",
+    "$description": "--figma-text--5b3fa6"
+  },
+  "--figma-h-1161px": {
+    "$type": "other",
+    "$value": "1161px",
+    "$description": "--figma-h-1161px"
+  },
+  "--figma-left-248px": {
+    "$type": "other",
+    "$value": "248px",
+    "$description": "--figma-left-248px"
+  },
+  "--figma-font-inter": {
+    "$type": "other",
+    "$value": "Inter",
+    "$description": "--figma-font-inter"
+  },
+  "--figma-font-roboto": {
+    "$type": "other",
+    "$value": "Roboto",
+    "$description": "--figma-font-roboto"
+  },
+  "--figma-color-0072ce1a": {
+    "$type": "other",
+    "$value": "#0072ce1a",
+    "$description": "--figma-color-0072ce1a"
+  },
+  "--figma-color-0062b1": {
+    "$type": "other",
+    "$value": "#0062b1",
+    "$description": "--figma-color-0062b1"
+  },
+  "--figma-color-e2401c": {
+    "$type": "other",
+    "$value": "#e2401c",
+    "$description": "--figma-color-e2401c"
+  },
+  "--figma-color-e37e00": {
+    "$type": "other",
+    "$value": "#e37e00",
+    "$description": "--figma-color-e37e00"
+  },
+  "--figma-color-fff5f4": {
+    "$type": "other",
+    "$value": "#fff5f4",
+    "$description": "--figma-color-fff5f4"
+  },
+  "--figma-color-f1b9b5": {
+    "$type": "other",
+    "$value": "#f1b9b5",
+    "$description": "--figma-color-f1b9b5"
+  },
+  "--figma-color-0f172914": {
+    "$type": "other",
+    "$value": "#0f172914",
+    "$description": "--figma-color-0f172914"
+  },
+  "--figma-color-e1efe8": {
+    "$type": "other",
+    "$value": "#e1efe8",
+    "$description": "--figma-color-e1efe8"
+  },
+  "--figma-color-077840": {
+    "$type": "other",
+    "$value": "#077840",
+    "$description": "--figma-color-077840"
+  },
+  "--figma-bg--0072ce1a": {
+    "$type": "other",
+    "$value": "#0072ce1a",
+    "$description": "--figma-bg--0072ce1a"
+  },
+  "--figma-h-48px": {
+    "$type": "other",
+    "$value": "48px",
+    "$description": "--figma-h-48px"
+  },
+  "--figma-bg--0062b1": {
+    "$type": "other",
+    "$value": "#0062b1",
+    "$description": "--figma-bg--0062b1"
+  },
+  "--figma-bg-var---color---primarysubtle--e0eef9-": {
+    "$type": "other",
+    "$value": "var(--color\\\\/primarysubtle,#e0eef9)",
+    "$description": "--figma-bg-var---color---primarysubtle--e0eef9-"
+  },
+  "--figma-p-32px": {
+    "$type": "other",
+    "$value": "32px",
+    "$description": "--figma-p-32px"
+  },
+  "--figma-text-color-var---color--border--d9e3ea-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/border,#d9e3ea)",
+    "$description": "--figma-text-color-var---color--border--d9e3ea-"
+  },
+  "--figma-bg--e2401c": {
+    "$type": "other",
+    "$value": "#e2401c",
+    "$description": "--figma-bg--e2401c"
+  },
+  "--figma-text-color-var---color--warning--e37e00-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/warning,#e37e00)",
+    "$description": "--figma-text-color-var---color--warning--e37e00-"
+  },
+  "--figma-p-10px": {
+    "$type": "other",
+    "$value": "10px",
+    "$description": "--figma-p-10px"
+  },
+  "--figma-bg--fff5f4": {
+    "$type": "other",
+    "$value": "#fff5f4",
+    "$description": "--figma-bg--fff5f4"
+  },
+  "--figma-border--f1b9b5": {
+    "$type": "other",
+    "$value": "#f1b9b5",
+    "$description": "--figma-border--f1b9b5"
+  },
+  "--figma-text-32px": {
+    "$type": "other",
+    "$value": "32px",
+    "$description": "--figma-text-32px"
+  },
+  "--figma-h-8px": {
+    "$type": "other",
+    "$value": "8px",
+    "$description": "--figma-h-8px"
+  },
+  "--figma-rounded-4px": {
+    "$type": "other",
+    "$value": "4px",
+    "$description": "--figma-rounded-4px"
+  },
+  "--figma-w-377-3px": {
+    "$type": "other",
+    "$value": "377.3px",
+    "$description": "--figma-w-377-3px"
+  },
+  "--figma-shadow-0px-1px-1-5px--0f172914": {
+    "$type": "other",
+    "$value": "0px_1px_1.5px_#0f172914",
+    "$description": "--figma-shadow-0px-1px-1-5px--0f172914"
+  },
+  "--figma-p-20px": {
+    "$type": "other",
+    "$value": "20px",
+    "$description": "--figma-p-20px"
+  },
+  "--figma-rounded-24px": {
+    "$type": "other",
+    "$value": "24px",
+    "$description": "--figma-rounded-24px"
+  },
+  "--figma-w-384px": {
+    "$type": "other",
+    "$value": "384px",
+    "$description": "--figma-w-384px"
+  },
+  "--figma-bg-var---color--successsubtle--e1efe8-": {
+    "$type": "other",
+    "$value": "var(--color\\/successsubtle,#e1efe8)",
+    "$description": "--figma-bg-var---color--successsubtle--e1efe8-"
+  },
+  "--figma-p-9px": {
+    "$type": "other",
+    "$value": "9px",
+    "$description": "--figma-p-9px"
+  },
+  "--figma-border-1-5px": {
+    "$type": "other",
+    "$value": "1.5px",
+    "$description": "--figma-border-1-5px"
+  },
+  "--figma-border-var---color--success--077840-": {
+    "$type": "other",
+    "$value": "var(--color\\/success,#077840)",
+    "$description": "--figma-border-var---color--success--077840-"
+  },
+  "--figma-left-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-left-3px"
+  },
+  "--figma-rounded-1-125px": {
+    "$type": "other",
+    "$value": "1.125px",
+    "$description": "--figma-rounded-1-125px"
+  },
+  "--figma-top-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-top-3px"
+  },
+  "--figma-left-9-75px": {
+    "$type": "other",
+    "$value": "9.75px",
+    "$description": "--figma-left-9-75px"
+  },
+  "--figma-top-9-75px": {
+    "$type": "other",
+    "$value": "9.75px",
+    "$description": "--figma-top-9-75px"
+  },
+  "--figma-text-color-var---color--success--077840-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/success,#077840)",
+    "$description": "--figma-text-color-var---color--success--077840-"
+  },
+  "--figma-bg-var---color--text--09151f-": {
+    "$type": "other",
+    "$value": "var(--color\\/text,#09151f)",
+    "$description": "--figma-bg-var---color--text--09151f-"
+  },
+  "--figma-p-12px": {
+    "$type": "other",
+    "$value": "12px",
+    "$description": "--figma-p-12px"
+  },
+  "--figma-gap-14px": {
+    "$type": "other",
+    "$value": "14px",
+    "$description": "--figma-gap-14px"
+  },
+  "--figma-p-7px": {
+    "$type": "other",
+    "$value": "7px",
+    "$description": "--figma-p-7px"
+  },
+  "--figma-h-1608px": {
+    "$type": "other",
+    "$value": "1608px",
+    "$description": "--figma-h-1608px"
+  },
+  "--figma-color-ccd3d6": {
+    "$type": "other",
+    "$value": "#ccd3d6",
+    "$description": "--figma-color-ccd3d6"
+  },
+  "--figma-color-a65c00": {
+    "$type": "other",
+    "$value": "#a65c00",
+    "$description": "--figma-color-a65c00"
+  },
+  "--figma-color-fff7eb": {
+    "$type": "other",
+    "$value": "#fff7eb",
+    "$description": "--figma-color-fff7eb"
+  },
+  "--figma-bg--ccd3d6": {
+    "$type": "other",
+    "$value": "#ccd3d6",
+    "$description": "--figma-bg--ccd3d6"
+  },
+  "--figma-text--a65c00": {
+    "$type": "other",
+    "$value": "#a65c00",
+    "$description": "--figma-text--a65c00"
+  },
+  "--figma-w-500px": {
+    "$type": "other",
+    "$value": "500px",
+    "$description": "--figma-w-500px"
+  },
+  "--figma-gap-32px": {
+    "$type": "other",
+    "$value": "32px",
+    "$description": "--figma-gap-32px"
+  },
+  "--figma-p-8px": {
+    "$type": "other",
+    "$value": "8px",
+    "$description": "--figma-p-8px"
+  },
+  "--figma-h-6px": {
+    "$type": "other",
+    "$value": "6px",
+    "$description": "--figma-h-6px"
+  },
+  "--figma-bg-var---color--success--077840-": {
+    "$type": "other",
+    "$value": "var(--color\\/success,#077840)",
+    "$description": "--figma-bg-var---color--success--077840-"
+  },
+  "--figma-rounded-3px": {
+    "$type": "other",
+    "$value": "3px",
+    "$description": "--figma-rounded-3px"
+  },
+  "--figma-w-427-5px": {
+    "$type": "other",
+    "$value": "427.5px",
+    "$description": "--figma-w-427-5px"
+  },
+  "--figma-p-4px": {
+    "$type": "other",
+    "$value": "4px",
+    "$description": "--figma-p-4px"
+  },
+  "--figma-w-88px": {
+    "$type": "other",
+    "$value": "88px",
+    "$description": "--figma-w-88px"
+  },
+  "--figma-w-120px": {
+    "$type": "other",
+    "$value": "120px",
+    "$description": "--figma-w-120px"
+  },
+  "--figma-w-160px": {
+    "$type": "other",
+    "$value": "160px",
+    "$description": "--figma-w-160px"
+  },
+  "--figma-w-112px": {
+    "$type": "other",
+    "$value": "112px",
+    "$description": "--figma-w-112px"
+  },
+  "--figma-w-40px": {
+    "$type": "other",
+    "$value": "40px",
+    "$description": "--figma-w-40px"
+  },
+  "--figma-w-117-6px": {
+    "$type": "other",
+    "$value": "117.6px",
+    "$description": "--figma-w-117-6px"
+  },
+  "--figma-bg--fff7eb": {
+    "$type": "other",
+    "$value": "#fff7eb",
+    "$description": "--figma-bg--fff7eb"
+  },
+  "--figma-bg-var---color--warning--e37e00-": {
+    "$type": "other",
+    "$value": "var(--color\\/warning,#e37e00)",
+    "$description": "--figma-bg-var---color--warning--e37e00-"
+  },
+  "--figma-w-74-4px": {
+    "$type": "other",
+    "$value": "74.4px",
+    "$description": "--figma-w-74-4px"
+  },
+  "--figma-w-114px": {
+    "$type": "other",
+    "$value": "114px",
+    "$description": "--figma-w-114px"
+  },
+  "--figma-w-111-6px": {
+    "$type": "other",
+    "$value": "111.6px",
+    "$description": "--figma-w-111-6px"
+  },
+  "--figma-w-85-2px": {
+    "$type": "other",
+    "$value": "85.2px",
+    "$description": "--figma-w-85-2px"
+  },
+  "--figma-w-115-2px": {
+    "$type": "other",
+    "$value": "115.2px",
+    "$description": "--figma-w-115-2px"
+  },
+  "--figma-w-69-6px": {
+    "$type": "other",
+    "$value": "69.6px",
+    "$description": "--figma-w-69-6px"
+  },
+  "--figma-w-112-8px": {
+    "$type": "other",
+    "$value": "112.8px",
+    "$description": "--figma-w-112-8px"
+  },
+  "--figma-w-110-4px": {
+    "$type": "other",
+    "$value": "110.4px",
+    "$description": "--figma-w-110-4px"
+  },
+  "--figma-rounded-2px": {
+    "$type": "other",
+    "$value": "2px",
+    "$description": "--figma-rounded-2px"
+  },
+  "--figma-h-1241px": {
+    "$type": "other",
+    "$value": "1241px",
+    "$description": "--figma-h-1241px"
+  },
+  "--figma-color-0f172a80": {
+    "$type": "other",
+    "$value": "#0f172a80",
+    "$description": "--figma-color-0f172a80"
+  },
+  "--figma-color-0f17291f": {
+    "$type": "other",
+    "$value": "#0f17291f",
+    "$description": "--figma-color-0f17291f"
+  },
+  "--figma-p-48px": {
+    "$type": "other",
+    "$value": "48px",
+    "$description": "--figma-p-48px"
+  },
+  "--figma-w-1440px": {
+    "$type": "other",
+    "$value": "1440px",
+    "$description": "--figma-w-1440px"
+  },
+  "--figma-bg--0f172a80": {
+    "$type": "other",
+    "$value": "#0f172a80",
+    "$description": "--figma-bg--0f172a80"
+  },
+  "--figma-gap-20px": {
+    "$type": "other",
+    "$value": "20px",
+    "$description": "--figma-gap-20px"
+  },
+  "--figma-shadow-0px-12px-32px-0px--0f17291f": {
+    "$type": "other",
+    "$value": "0px_12px_32px_0px_#0f17291f",
+    "$description": "--figma-shadow-0px-12px-32px-0px--0f17291f"
+  },
+  "--figma-w-560px": {
+    "$type": "other",
+    "$value": "560px",
+    "$description": "--figma-w-560px"
+  },
+  "--figma-w-min-content": {
+    "$type": "other",
+    "$value": "min-content",
+    "$description": "--figma-w-min-content"
+  },
+  "--figma-text-18px": {
+    "$type": "other",
+    "$value": "18px",
+    "$description": "--figma-text-18px"
+  },
+  "--figma-color-5469791a": {
+    "$type": "other",
+    "$value": "#5469791a",
+    "$description": "--figma-color-5469791a"
+  },
+  "--figma-color-d5c4c4": {
+    "$type": "other",
+    "$value": "#d5c4c4",
+    "$description": "--figma-color-d5c4c4"
+  },
+  "--figma-color-fdf4f4": {
+    "$type": "other",
+    "$value": "#fdf4f4",
+    "$description": "--figma-color-fdf4f4"
+  },
+  "--figma-w-164px": {
+    "$type": "other",
+    "$value": "164px",
+    "$description": "--figma-w-164px"
+  },
+  "--figma-bg--5469791a": {
+    "$type": "other",
+    "$value": "#5469791a",
+    "$description": "--figma-bg--5469791a"
+  },
+  "--figma-bg--d5c4c4": {
+    "$type": "other",
+    "$value": "#d5c4c4",
+    "$description": "--figma-bg--d5c4c4"
+  },
+  "--figma-w-236px": {
+    "$type": "other",
+    "$value": "236px",
+    "$description": "--figma-w-236px"
+  },
+  "--figma-w-584px": {
+    "$type": "other",
+    "$value": "584px",
+    "$description": "--figma-w-584px"
+  },
+  "--figma-w-494px": {
+    "$type": "other",
+    "$value": "494px",
+    "$description": "--figma-w-494px"
+  },
+  "--figma-h-4px": {
+    "$type": "other",
+    "$value": "4px",
+    "$description": "--figma-h-4px"
+  },
+  "--figma-w-1094px": {
+    "$type": "other",
+    "$value": "1094px",
+    "$description": "--figma-w-1094px"
+  },
+  "--figma-w-304-5px": {
+    "$type": "other",
+    "$value": "304.5px",
+    "$description": "--figma-w-304-5px"
+  },
+  "--figma-w-82-833px": {
+    "$type": "other",
+    "$value": "82.833px",
+    "$description": "--figma-w-82-833px"
+  },
+  "--figma-w-39-333px": {
+    "$type": "other",
+    "$value": "39.333px",
+    "$description": "--figma-w-39-333px"
+  },
+  "--figma-shadow-0px-1px-3px-0px--0f172914": {
+    "$type": "other",
+    "$value": "0px_1px_3px_0px_#0f172914",
+    "$description": "--figma-shadow-0px-1px-3px-0px--0f172914"
+  },
+  "--figma-w-60px": {
+    "$type": "other",
+    "$value": "60px",
+    "$description": "--figma-w-60px"
+  },
+  "--figma-w-168px": {
+    "$type": "other",
+    "$value": "168px",
+    "$description": "--figma-w-168px"
+  },
+  "--figma-w-76px": {
+    "$type": "other",
+    "$value": "76px",
+    "$description": "--figma-w-76px"
+  },
+  "--figma-w-190px": {
+    "$type": "other",
+    "$value": "190px",
+    "$description": "--figma-w-190px"
+  },
+  "--figma-w-198px": {
+    "$type": "other",
+    "$value": "198px",
+    "$description": "--figma-w-198px"
+  },
+  "--figma-bg--fdf4f4": {
+    "$type": "other",
+    "$value": "#fdf4f4",
+    "$description": "--figma-bg--fdf4f4"
+  },
+  "--figma-gap-6px-2px": {
+    "$type": "other",
+    "$value": "6px_2px",
+    "$description": "--figma-gap-6px-2px"
+  },
+  "--figma-shadow-0px-4px-6px--0f172914": {
+    "$type": "other",
+    "$value": "0px_4px_6px_#0f172914",
+    "$description": "--figma-shadow-0px-4px-6px--0f172914"
+  },
+  "--figma-h-1443px": {
+    "$type": "other",
+    "$value": "1443px",
+    "$description": "--figma-h-1443px"
+  },
+  "--figma-color-dbdbdb": {
+    "$type": "other",
+    "$value": "#dbdbdb",
+    "$description": "--figma-color-dbdbdb"
+  },
+  "--figma-color-00b8e0": {
+    "$type": "other",
+    "$value": "#00b8e0",
+    "$description": "--figma-color-00b8e0"
+  },
+  "--figma-color-f3c98b": {
+    "$type": "other",
+    "$value": "#f3c98b",
+    "$description": "--figma-color-f3c98b"
+  },
+  "--figma-color-f6f9fc": {
+    "$type": "other",
+    "$value": "#f6f9fc",
+    "$description": "--figma-color-f6f9fc"
+  },
+  "--figma-color-fff8ee": {
+    "$type": "other",
+    "$value": "#fff8ee",
+    "$description": "--figma-color-fff8ee"
+  },
+  "--figma-color-9a5200": {
+    "$type": "other",
+    "$value": "#9a5200",
+    "$description": "--figma-color-9a5200"
+  },
+  "--figma-w-1128px": {
+    "$type": "other",
+    "$value": "1128px",
+    "$description": "--figma-w-1128px"
+  },
+  "--figma-bg--dbdbdb": {
+    "$type": "other",
+    "$value": "#dbdbdb",
+    "$description": "--figma-bg--dbdbdb"
+  },
+  "--figma-text-color-var---color--info--00b8e0-": {
+    "$type": "other",
+    "$value": "color:var(--color\\/info,#00b8e0)",
+    "$description": "--figma-text-color-var---color--info--00b8e0-"
+  },
+  "--figma-w-170px": {
+    "$type": "other",
+    "$value": "170px",
+    "$description": "--figma-w-170px"
+  },
+  "--figma-border--f3c98b": {
+    "$type": "other",
+    "$value": "#f3c98b",
+    "$description": "--figma-border--f3c98b"
+  },
+  "--figma-w-52px": {
+    "$type": "other",
+    "$value": "52px",
+    "$description": "--figma-w-52px"
+  },
+  "--figma-w-104px": {
+    "$type": "other",
+    "$value": "104px",
+    "$description": "--figma-w-104px"
+  },
+  "--figma-w-148px": {
+    "$type": "other",
+    "$value": "148px",
+    "$description": "--figma-w-148px"
+  },
+  "--figma-w-116px": {
+    "$type": "other",
+    "$value": "116px",
+    "$description": "--figma-w-116px"
+  },
+  "--figma-w-48px": {
+    "$type": "other",
+    "$value": "48px",
+    "$description": "--figma-w-48px"
+  },
+  "--figma-w-128px": {
+    "$type": "other",
+    "$value": "128px",
+    "$description": "--figma-w-128px"
+  },
+  "--figma-w-72px": {
+    "$type": "other",
+    "$value": "72px",
+    "$description": "--figma-w-72px"
+  },
+  "--figma-w-184px": {
+    "$type": "other",
+    "$value": "184px",
+    "$description": "--figma-w-184px"
+  },
+  "--figma-bg--f6f9fc": {
+    "$type": "other",
+    "$value": "#f6f9fc",
+    "$description": "--figma-bg--f6f9fc"
+  },
+  "--figma-h-14px": {
+    "$type": "other",
+    "$value": "14px",
+    "$description": "--figma-h-14px"
+  },
+  "--figma-w-8px": {
+    "$type": "other",
+    "$value": "8px",
+    "$description": "--figma-w-8px"
+  },
+  "--figma-bg--fff8ee": {
+    "$type": "other",
+    "$value": "#fff8ee",
+    "$description": "--figma-bg--fff8ee"
+  },
+  "--figma-h-116px": {
+    "$type": "other",
+    "$value": "116px",
+    "$description": "--figma-h-116px"
+  },
+  "--figma-text--9a5200": {
+    "$type": "other",
+    "$value": "#9a5200",
+    "$description": "--figma-text--9a5200"
+  },
+  "--figma-h-1258px": {
+    "$type": "other",
+    "$value": "1258px",
+    "$description": "--figma-h-1258px"
+  },
+  "--figma-color-9a5600": {
+    "$type": "other",
+    "$value": "#9a5600",
+    "$description": "--figma-color-9a5600"
+  },
+  "--figma-bg-var---color---warningsubtle--fcf0e0-": {
+    "$type": "other",
+    "$value": "var(--color\\\\/warningsubtle,#fcf0e0)",
+    "$description": "--figma-bg-var---color---warningsubtle--fcf0e0-"
+  },
+  "--figma-border-var---color--warning--e37e00-": {
+    "$type": "other",
+    "$value": "var(--color\\/warning,#e37e00)",
+    "$description": "--figma-border-var---color--warning--e37e00-"
+  },
+  "--figma-h-52px": {
+    "$type": "other",
+    "$value": "52px",
+    "$description": "--figma-h-52px"
+  },
+  "--figma-w-132px": {
+    "$type": "other",
+    "$value": "132px",
+    "$description": "--figma-w-132px"
+  },
+  "--figma-w-96px": {
+    "$type": "other",
+    "$value": "96px",
+    "$description": "--figma-w-96px"
+  },
+  "--figma-w-150px": {
+    "$type": "other",
+    "$value": "150px",
+    "$description": "--figma-w-150px"
+  },
+  "--figma-text--9a5600": {
+    "$type": "other",
+    "$value": "#9a5600",
+    "$description": "--figma-text--9a5600"
+  },
+  "--figma-h-1048px": {
+    "$type": "other",
+    "$value": "1048px",
+    "$description": "--figma-h-1048px"
+  },
+  "--figma-w-640px": {
+    "$type": "other",
+    "$value": "640px",
+    "$description": "--figma-w-640px"
+  },
+  "--figma-h-88px": {
+    "$type": "other",
+    "$value": "88px",
+    "$description": "--figma-h-88px"
+  }
+}

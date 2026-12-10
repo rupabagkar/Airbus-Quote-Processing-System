@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-10T16:36:04.931Z",
+  "screens": [
+    {
+      "key": "128:2",
+      "name": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "fingerprint": "d3d52bda3fda9516",
+      "status": "NEW"
+    },
+    {
+      "key": "131:2",
+      "name": "02 · RFQ Detail",
+      "route": "/rfq-detail",
+      "fingerprint": "66ddeeb0ac1be4ad",
+      "status": "NEW"
+    },
+    {
+      "key": "135:2",
+      "name": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "fingerprint": "ba0b3c6c7736701f",
+      "status": "NEW"
+    },
+    {
+      "key": "135:501",
+      "name": "03 · Edit Line",
+      "route": "/edit-line",
+      "fingerprint": "ddddb4e957ad6d63",
+      "status": "NEW"
+    },
+    {
+      "key": "139:142",
+      "name": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "fingerprint": "b7464343b9bb881e",
+      "status": "NEW"
+    },
+    {
+      "key": "139:701",
+      "name": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "fingerprint": "c599823b075ea431",
+      "status": "NEW"
+    },
+    {
+      "key": "176:941",
+      "name": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "fingerprint": "bac86857c9246963",
+      "status": "NEW"
+    },
+    {
+      "key": "180:142",
+      "name": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "fingerprint": "bd5b4ab62c6af5d0",
+      "status": "NEW"
+    },
+    {
+      "key": "180:631",
+      "name": "06 · Decision",
+      "route": "/decision",
+      "fingerprint": "b5fb93649be8d78c",
+      "status": "NEW"
+    }
+  ],
+  "summary": {
+    "total": 9,
+    "new": 9,
+    "contentChanged": 0,
+    "unchanged": 0,
+    "notInScopeThisRun": 0,
+    "removedFromSource": 0
+  }
+}

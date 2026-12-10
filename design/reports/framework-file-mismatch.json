@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "root": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "framework": "react"
+    },
+    {
+      "root": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "framework": "spring-boot"
+    }
+  ],
+  "findings": []
+}

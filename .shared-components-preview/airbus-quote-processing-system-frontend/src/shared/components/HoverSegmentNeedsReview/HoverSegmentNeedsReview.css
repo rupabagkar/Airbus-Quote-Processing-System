@@ -1,0 +1,26 @@
+.sc-hover-segment-needs-review, .sc-hover-segment-needs-review * {
+  box-sizing: border-box;
+}
+
+.sc-hover-segment-needs-review__n0 {
+  background-color: #ccd3d6;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 14px 6px 14px;
+}
+
+.sc-hover-segment-needs-review__n1 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+.sc-hover-segment-needs-review[data-state="Default"] {
+  background-color: #edf5f9;
+}

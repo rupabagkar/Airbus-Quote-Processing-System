@@ -1,0 +1,295 @@
+{
+  "$schema": "accessibility-report/2.0",
+  "generatedAt": "2026-12-10T16:12:52.523Z",
+  "standard": "WCAG 2.1 AA",
+  "summary": {
+    "total": 28,
+    "critical": 24,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+  },
+  "passed": false,
+  "issues": [
+    {
+      "id": "img-alt-0",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 50,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-1",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 51,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-2",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 52,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-3",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 53,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-4",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 54,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-5",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 55,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-6",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 57,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-7",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 58,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-8",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 59,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-9",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 60,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-10",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 61,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-11",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 83,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-12",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 91,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-13",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\AppShell\\AppShell.tsx",
+      "line": 97,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-14",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\DeltaChip\\DeltaChip.tsx",
+      "line": 17,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-15",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\HoverActionBar\\HoverActionBar.tsx",
+      "line": 31,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "click-handler-no-keyboard-16",
+      "rule": "click-handler-no-keyboard",
+      "severity": "serious",
+      "message": "<span> has onClick but no keyboard handler or ARIA role",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\HoverActionBar\\HoverActionBar.tsx",
+      "line": 35,
+      "suggestion": "onClick on non-interactive elements should also handle keyboard events",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/click-handler-no-keyboard"
+    },
+    {
+      "id": "click-handler-no-keyboard-17",
+      "rule": "click-handler-no-keyboard",
+      "severity": "serious",
+      "message": "<span> has onClick but no keyboard handler or ARIA role",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\HoverActionBar\\HoverActionBar.tsx",
+      "line": 38,
+      "suggestion": "onClick on non-interactive elements should also handle keyboard events",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/click-handler-no-keyboard"
+    },
+    {
+      "id": "img-alt-18",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\HoverOpen\\HoverOpen.tsx",
+      "line": 18,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "button-text-19",
+      "rule": "button-text",
+      "severity": "serious",
+      "message": "<button> has no discernible text or aria-label",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\IconButton\\IconButton.tsx",
+      "line": 21,
+      "suggestion": "Buttons must have discernible text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/button-text"
+    },
+    {
+      "id": "button-text-20",
+      "rule": "button-text",
+      "severity": "serious",
+      "message": "<button> has no discernible text or aria-label",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\IconButtonEarlier\\IconButtonEarlier.tsx",
+      "line": 23,
+      "suggestion": "Buttons must have discernible text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/button-text"
+    },
+    {
+      "id": "img-alt-21",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\LineStatus\\LineStatus.tsx",
+      "line": 15,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-22",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\RowRFQ\\RowRFQ.tsx",
+      "line": 53,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-23",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\RowRFQ\\RowRFQ.tsx",
+      "line": 69,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-24",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": ".shared-components-preview\\airbus-quote-processing-system-frontend\\src\\shared\\components\\Warehouse\\Warehouse.tsx",
+      "line": 18,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-25",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": "airbus-quote-processing-system-frontend\\src\\App.tsx",
+      "line": 14,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-26",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": "airbus-quote-processing-system-frontend\\src\\App.tsx",
+      "line": 45,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    },
+    {
+      "id": "img-alt-27",
+      "rule": "img-alt",
+      "severity": "critical",
+      "message": "<img> missing meaningful alt attribute",
+      "file": "airbus-quote-processing-system-frontend\\src\\App.tsx",
+      "line": 51,
+      "suggestion": "Images must have alt text",
+      "wcagRef": "https://www.w3.org/WAI/WCAG21/Understanding/img-alt"
+    }
+  ]
+}

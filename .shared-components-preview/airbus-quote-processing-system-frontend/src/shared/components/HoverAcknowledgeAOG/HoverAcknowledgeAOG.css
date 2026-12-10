@@ -1,0 +1,33 @@
+.sc-hover-acknowledge-aog, .sc-hover-acknowledge-aog * {
+  box-sizing: border-box;
+}
+
+.sc-hover-acknowledge-aog__n0 {
+  background-color: #0062b1;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px 12px 20px;
+  min-height: 48px;
+}
+
+.sc-hover-acknowledge-aog__n1 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-hover-acknowledge-aog__n2 {
+  color: #ffffff;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.sc-hover-acknowledge-aog[data-state="Default"] {
+  background-color: #0072ce;
+}

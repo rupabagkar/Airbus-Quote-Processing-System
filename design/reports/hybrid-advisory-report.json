@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-12-10T17:03:32.242Z",
+  "generationMode": "hybrid-advisory",
+  "llmAdvisoryEnabled": true,
+  "llmAvailable": false,
+  "screens": [
+    {
+      "project": "airbus-quote-processing-system-frontend",
+      "route": "/analyst-queue",
+      "visualScore": 0.9062,
+      "responsiveStatus": "not-run",
+      "macroStatus": "not-run",
+      "controlStatus": "fail",
+      "referenceScreenshot": null,
+      "renderedScreenshot": "design/screenshots/rendered/AnalystQueuePage.png",
+      "diffArtifact": "design/screenshots/rendered/AnalystQueuePage-diff.png",
+      "regionAlignmentSummary": {
+        "notRun": true,
+        "reason": "route not found in router or generated page file missing"
+      },
+      "dominantMismatch": null,
+      "llmClassification": null,
+      "likelyRootCause": null,
+      "genericFixCandidate": null,
+      "filesOrFunctionsToInspect": null,
+      "deterministicMetadataSupportsFix": null,
+      "validationRequired": null,
+      "risk": null,
+      "recommendedOutcome": null,
+      "llmAvailable": false,
+      "llmAdvisory": "skipped",
+      "accepted": false,
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "project": "airbus-quote-processing-system-frontend",
+      "route": "/edit-line",
+      "visualScore": 0.9636,
+      "responsiveStatus": "not-run",
+      "macroStatus": "not-run",
+      "controlStatus": "fail",
+      "referenceScreenshot": null,
+      "renderedScreenshot": "design/screenshots/rendered/EditLinePage.png",
+      "diffArtifact": "design/screenshots/rendered/EditLinePage-diff.png",
+      "regionAlignmentSummary": {
+        "notRun": true,
+        "reason": "route not found in router or generated page file missing"
+      },
+      "dominantMismatch": null,
+      "llmClassification": null,
+      "likelyRootCause": null,
+      "genericFixCandidate": null,
+      "filesOrFunctionsToInspect": null,
+      "deterministicMetadataSupportsFix": null,
+      "validationRequired": null,
+      "risk": null,
+      "recommendedOutcome": null,
+      "llmAvailable": false,
+      "llmAdvisory": "skipped",
+      "accepted": false,
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "project": "airbus-quote-processing-system-frontend",
+      "route": "/alternates-panel",
+      "visualScore": 0.9622,
+      "responsiveStatus": "not-run",
+      "macroStatus": "not-run",
+      "controlStatus": "fail",
+      "referenceScreenshot": null,
+      "renderedScreenshot": "design/screenshots/rendered/AlternatesPanelPage.png",
+      "diffArtifact": "design/screenshots/rendered/AlternatesPanelPage-diff.png",
+      "regionAlignmentSummary": {
+        "notRun": true,
+        "reason": "route not found in router or generated page file missing"
+      },
+      "dominantMismatch": null,
+      "llmClassification": null,
+      "likelyRootCause": null,
+      "genericFixCandidate": null,
+      "filesOrFunctionsToInspect": null,
+      "deterministicMetadataSupportsFix": null,
+      "validationRequired": null,
+      "risk": null,
+      "recommendedOutcome": null,
+      "llmAvailable": false,
+      "llmAdvisory": "skipped",
+      "accepted": false,
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    },
+    {
+      "project": "airbus-quote-processing-system-frontend",
+      "route": "/discount-approvals",
+      "visualScore": 0.8631,
+      "responsiveStatus": "not-run",
+      "macroStatus": "not-run",
+      "controlStatus": "pass",
+      "referenceScreenshot": null,
+      "renderedScreenshot": "design/screenshots/rendered/DiscountApprovalsPage.png",
+      "diffArtifact": "design/screenshots/rendered/DiscountApprovalsPage-diff.png",
+      "regionAlignmentSummary": {
+        "notRun": true,
+        "reason": "route not found in router or generated page file missing"
+      },
+      "dominantMismatch": null,
+      "llmClassification": null,
+      "likelyRootCause": null,
+      "genericFixCandidate": null,
+      "filesOrFunctionsToInspect": null,
+      "deterministicMetadataSupportsFix": null,
+      "validationRequired": null,
+      "risk": null,
+      "recommendedOutcome": null,
+      "llmAvailable": false,
+      "llmAdvisory": "skipped",
+      "accepted": false,
+      "reasons": [
+        "no LLM provider configured/reachable"
+      ]
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "accepted": 0,
+    "rejected": 0,
+    "skipped": 4,
+    "failed": 0
+  },
+  "llmProvider": "none",
+  "fallbackUsed": true,
+  "errors": []
+}

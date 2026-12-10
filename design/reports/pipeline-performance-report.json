@@ -1,0 +1,1166 @@
+{
+  "generatedAt": "2026-12-10T16:45:14.442Z",
+  "totalDurationMs": 2288022,
+  "totalDurationMinutes": 38.1,
+  "stageCount": 124,
+  "top20": [
+    {
+      "stage": "PostRun:ClosedLoopUIRepair",
+      "kind": "stage",
+      "elapsedMs": 455938,
+      "invocationCount": 1,
+      "elapsedSeconds": 455.9,
+      "percentOfTotal": 19.9
+    },
+    {
+      "stage": "UIBuilder",
+      "kind": "agent",
+      "elapsedMs": 418109,
+      "invocationCount": 1,
+      "elapsedSeconds": 418.1,
+      "percentOfTotal": 18.3
+    },
+    {
+      "stage": "SemanticContextExtractionAgent",
+      "kind": "agent",
+      "elapsedMs": 292507,
+      "invocationCount": 1,
+      "elapsedSeconds": 292.5,
+      "percentOfTotal": 12.8
+    },
+    {
+      "stage": "StoryPlanner",
+      "kind": "agent",
+      "elapsedMs": 264606,
+      "invocationCount": 1,
+      "elapsedSeconds": 264.6,
+      "percentOfTotal": 11.6
+    },
+    {
+      "stage": "VisualValidator",
+      "kind": "agent",
+      "elapsedMs": 138701,
+      "invocationCount": 1,
+      "elapsedSeconds": 138.7,
+      "percentOfTotal": 6.1
+    },
+    {
+      "stage": "SemanticFusionAgent",
+      "kind": "agent",
+      "elapsedMs": 132445,
+      "invocationCount": 1,
+      "elapsedSeconds": 132.4,
+      "percentOfTotal": 5.8
+    },
+    {
+      "stage": "V18-InteractiveComponentReadiness",
+      "kind": "gate",
+      "elapsedMs": 105515,
+      "invocationCount": 1,
+      "elapsedSeconds": 105.5,
+      "percentOfTotal": 4.6
+    },
+    {
+      "stage": "V45-InteractionReadinessValidator",
+      "kind": "gate",
+      "elapsedMs": 105209,
+      "invocationCount": 1,
+      "elapsedSeconds": 105.2,
+      "percentOfTotal": 4.6
+    },
+    {
+      "stage": "PostRun:FinalFidelityRescore",
+      "kind": "stage",
+      "elapsedMs": 93396,
+      "invocationCount": 1,
+      "elapsedSeconds": 93.4,
+      "percentOfTotal": 4.1
+    },
+    {
+      "stage": "TestingAgent",
+      "kind": "agent",
+      "elapsedMs": 85614,
+      "invocationCount": 1,
+      "elapsedSeconds": 85.6,
+      "percentOfTotal": 3.7
+    },
+    {
+      "stage": "V23-ZoomStability",
+      "kind": "gate",
+      "elapsedMs": 68175,
+      "invocationCount": 1,
+      "elapsedSeconds": 68.2,
+      "percentOfTotal": 3
+    },
+    {
+      "stage": "V0-Scaffold",
+      "kind": "gate",
+      "elapsedMs": 64927,
+      "invocationCount": 1,
+      "elapsedSeconds": 64.9,
+      "percentOfTotal": 2.8
+    },
+    {
+      "stage": "SecurityAuditor",
+      "kind": "agent",
+      "elapsedMs": 49145,
+      "invocationCount": 1,
+      "elapsedSeconds": 49.1,
+      "percentOfTotal": 2.1
+    },
+    {
+      "stage": "APIAgent",
+      "kind": "agent",
+      "elapsedMs": 25050,
+      "invocationCount": 1,
+      "elapsedSeconds": 25.1,
+      "percentOfTotal": 1.1
+    },
+    {
+      "stage": "APIContractPrepass",
+      "kind": "agent",
+      "elapsedMs": 24251,
+      "invocationCount": 1,
+      "elapsedSeconds": 24.3,
+      "percentOfTotal": 1.1
+    },
+    {
+      "stage": "V-Backend",
+      "kind": "gate",
+      "elapsedMs": 21502,
+      "invocationCount": 1,
+      "elapsedSeconds": 21.5,
+      "percentOfTotal": 0.9
+    },
+    {
+      "stage": "UIUXAnalyser",
+      "kind": "agent",
+      "elapsedMs": 16827,
+      "invocationCount": 1,
+      "elapsedSeconds": 16.8,
+      "percentOfTotal": 0.7
+    },
+    {
+      "stage": "V50-VisualFidelityRepair",
+      "kind": "gate",
+      "elapsedMs": 11561,
+      "invocationCount": 1,
+      "elapsedSeconds": 11.6,
+      "percentOfTotal": 0.5
+    },
+    {
+      "stage": "V19-RegionOwnershipDrift",
+      "kind": "gate",
+      "elapsedMs": 10532,
+      "invocationCount": 1,
+      "elapsedSeconds": 10.5,
+      "percentOfTotal": 0.5
+    },
+    {
+      "stage": "V-Standards",
+      "kind": "gate",
+      "elapsedMs": 9443,
+      "invocationCount": 1,
+      "elapsedSeconds": 9.4,
+      "percentOfTotal": 0.4
+    }
+  ],
+  "top20SharePercentOfTotal": 104.6,
+  "allStages": [
+    {
+      "stage": "PostRun:ClosedLoopUIRepair",
+      "kind": "stage",
+      "elapsedMs": 455938,
+      "invocationCount": 1,
+      "elapsedSeconds": 455.9,
+      "percentOfTotal": 19.9
+    },
+    {
+      "stage": "UIBuilder",
+      "kind": "agent",
+      "elapsedMs": 418109,
+      "invocationCount": 1,
+      "elapsedSeconds": 418.1,
+      "percentOfTotal": 18.3
+    },
+    {
+      "stage": "SemanticContextExtractionAgent",
+      "kind": "agent",
+      "elapsedMs": 292507,
+      "invocationCount": 1,
+      "elapsedSeconds": 292.5,
+      "percentOfTotal": 12.8
+    },
+    {
+      "stage": "StoryPlanner",
+      "kind": "agent",
+      "elapsedMs": 264606,
+      "invocationCount": 1,
+      "elapsedSeconds": 264.6,
+      "percentOfTotal": 11.6
+    },
+    {
+      "stage": "VisualValidator",
+      "kind": "agent",
+      "elapsedMs": 138701,
+      "invocationCount": 1,
+      "elapsedSeconds": 138.7,
+      "percentOfTotal": 6.1
+    },
+    {
+      "stage": "SemanticFusionAgent",
+      "kind": "agent",
+      "elapsedMs": 132445,
+      "invocationCount": 1,
+      "elapsedSeconds": 132.4,
+      "percentOfTotal": 5.8
+    },
+    {
+      "stage": "V18-InteractiveComponentReadiness",
+      "kind": "gate",
+      "elapsedMs": 105515,
+      "invocationCount": 1,
+      "elapsedSeconds": 105.5,
+      "percentOfTotal": 4.6
+    },
+    {
+      "stage": "V45-InteractionReadinessValidator",
+      "kind": "gate",
+      "elapsedMs": 105209,
+      "invocationCount": 1,
+      "elapsedSeconds": 105.2,
+      "percentOfTotal": 4.6
+    },
+    {
+      "stage": "PostRun:FinalFidelityRescore",
+      "kind": "stage",
+      "elapsedMs": 93396,
+      "invocationCount": 1,
+      "elapsedSeconds": 93.4,
+      "percentOfTotal": 4.1
+    },
+    {
+      "stage": "TestingAgent",
+      "kind": "agent",
+      "elapsedMs": 85614,
+      "invocationCount": 1,
+      "elapsedSeconds": 85.6,
+      "percentOfTotal": 3.7
+    },
+    {
+      "stage": "V23-ZoomStability",
+      "kind": "gate",
+      "elapsedMs": 68175,
+      "invocationCount": 1,
+      "elapsedSeconds": 68.2,
+      "percentOfTotal": 3
+    },
+    {
+      "stage": "V0-Scaffold",
+      "kind": "gate",
+      "elapsedMs": 64927,
+      "invocationCount": 1,
+      "elapsedSeconds": 64.9,
+      "percentOfTotal": 2.8
+    },
+    {
+      "stage": "SecurityAuditor",
+      "kind": "agent",
+      "elapsedMs": 49145,
+      "invocationCount": 1,
+      "elapsedSeconds": 49.1,
+      "percentOfTotal": 2.1
+    },
+    {
+      "stage": "APIAgent",
+      "kind": "agent",
+      "elapsedMs": 25050,
+      "invocationCount": 1,
+      "elapsedSeconds": 25.1,
+      "percentOfTotal": 1.1
+    },
+    {
+      "stage": "APIContractPrepass",
+      "kind": "agent",
+      "elapsedMs": 24251,
+      "invocationCount": 1,
+      "elapsedSeconds": 24.3,
+      "percentOfTotal": 1.1
+    },
+    {
+      "stage": "V-Backend",
+      "kind": "gate",
+      "elapsedMs": 21502,
+      "invocationCount": 1,
+      "elapsedSeconds": 21.5,
+      "percentOfTotal": 0.9
+    },
+    {
+      "stage": "UIUXAnalyser",
+      "kind": "agent",
+      "elapsedMs": 16827,
+      "invocationCount": 1,
+      "elapsedSeconds": 16.8,
+      "percentOfTotal": 0.7
+    },
+    {
+      "stage": "V50-VisualFidelityRepair",
+      "kind": "gate",
+      "elapsedMs": 11561,
+      "invocationCount": 1,
+      "elapsedSeconds": 11.6,
+      "percentOfTotal": 0.5
+    },
+    {
+      "stage": "V19-RegionOwnershipDrift",
+      "kind": "gate",
+      "elapsedMs": 10532,
+      "invocationCount": 1,
+      "elapsedSeconds": 10.5,
+      "percentOfTotal": 0.5
+    },
+    {
+      "stage": "V-Standards",
+      "kind": "gate",
+      "elapsedMs": 9443,
+      "invocationCount": 1,
+      "elapsedSeconds": 9.4,
+      "percentOfTotal": 0.4
+    },
+    {
+      "stage": "V15-LiveDomGeometry",
+      "kind": "gate",
+      "elapsedMs": 8985,
+      "invocationCount": 1,
+      "elapsedSeconds": 9,
+      "percentOfTotal": 0.4
+    },
+    {
+      "stage": "V25-LayoutOwnership",
+      "kind": "gate",
+      "elapsedMs": 8058,
+      "invocationCount": 1,
+      "elapsedSeconds": 8.1,
+      "percentOfTotal": 0.4
+    },
+    {
+      "stage": "V31-LayoutOwnershipRepair",
+      "kind": "gate",
+      "elapsedMs": 7399,
+      "invocationCount": 1,
+      "elapsedSeconds": 7.4,
+      "percentOfTotal": 0.3
+    },
+    {
+      "stage": "V29-IconFidelity",
+      "kind": "gate",
+      "elapsedMs": 7041,
+      "invocationCount": 1,
+      "elapsedSeconds": 7,
+      "percentOfTotal": 0.3
+    },
+    {
+      "stage": "V8",
+      "kind": "gate",
+      "elapsedMs": 7015,
+      "invocationCount": 1,
+      "elapsedSeconds": 7,
+      "percentOfTotal": 0.3
+    },
+    {
+      "stage": "V12-Startup",
+      "kind": "gate",
+      "elapsedMs": 5981,
+      "invocationCount": 1,
+      "elapsedSeconds": 6,
+      "percentOfTotal": 0.3
+    },
+    {
+      "stage": "V16-RelativeGeometry",
+      "kind": "gate",
+      "elapsedMs": 5607,
+      "invocationCount": 1,
+      "elapsedSeconds": 5.6,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V32-RegionOwnershipReconciliation",
+      "kind": "gate",
+      "elapsedMs": 5567,
+      "invocationCount": 1,
+      "elapsedSeconds": 5.6,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V21-HierarchyOrderDrift",
+      "kind": "gate",
+      "elapsedMs": 5564,
+      "invocationCount": 1,
+      "elapsedSeconds": 5.6,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V22-SpacingFidelity",
+      "kind": "gate",
+      "elapsedMs": 5403,
+      "invocationCount": 1,
+      "elapsedSeconds": 5.4,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "PostRun:UIQualityGates",
+      "kind": "stage",
+      "elapsedMs": 5312,
+      "invocationCount": 1,
+      "elapsedSeconds": 5.3,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V26-ActiveScreenStateBoundary",
+      "kind": "gate",
+      "elapsedMs": 4477,
+      "invocationCount": 1,
+      "elapsedSeconds": 4.5,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V17-MacroLayout",
+      "kind": "gate",
+      "elapsedMs": 4166,
+      "invocationCount": 1,
+      "elapsedSeconds": 4.2,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V11-Build",
+      "kind": "gate",
+      "elapsedMs": 3945,
+      "invocationCount": 1,
+      "elapsedSeconds": 3.9,
+      "percentOfTotal": 0.2
+    },
+    {
+      "stage": "V10-CSS",
+      "kind": "gate",
+      "elapsedMs": 2732,
+      "invocationCount": 1,
+      "elapsedSeconds": 2.7,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "DependencyInstaller",
+      "kind": "agent",
+      "elapsedMs": 2614,
+      "invocationCount": 1,
+      "elapsedSeconds": 2.6,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "V49-RepeatedRowHeightRepair",
+      "kind": "gate",
+      "elapsedMs": 2574,
+      "invocationCount": 1,
+      "elapsedSeconds": 2.6,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "V30-ComponentPositionRepair",
+      "kind": "gate",
+      "elapsedMs": 2554,
+      "invocationCount": 1,
+      "elapsedSeconds": 2.6,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "V48-ContainerHeightRepair",
+      "kind": "gate",
+      "elapsedMs": 2139,
+      "invocationCount": 1,
+      "elapsedSeconds": 2.1,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "AngularModernizer",
+      "kind": "agent",
+      "elapsedMs": 1594,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.6,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "UIQualityGate:routeCompletenessValidator",
+      "kind": "validator",
+      "elapsedMs": 1477,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.5,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "UIQualityGate:tableVisualCellIntegrityValidator",
+      "kind": "validator",
+      "elapsedMs": 1413,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.4,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "NavigationGraphValidator",
+      "kind": "agent",
+      "elapsedMs": 1397,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.4,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "UIQualityGate:componentBusinessReadinessValidator",
+      "kind": "validator",
+      "elapsedMs": 1357,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.4,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "HierarchyPreservationAgent",
+      "kind": "agent",
+      "elapsedMs": 1342,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.3,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "V42-ComponentIntentDriftDetector",
+      "kind": "gate",
+      "elapsedMs": 1287,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.3,
+      "percentOfTotal": 0.1
+    },
+    {
+      "stage": "UIQualityGate:tabFilterChipReadinessValidator",
+      "kind": "validator",
+      "elapsedMs": 1120,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:radioGroupReadinessValidator",
+      "kind": "validator",
+      "elapsedMs": 1086,
+      "invocationCount": 1,
+      "elapsedSeconds": 1.1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:headerFooterIntelligenceValidator",
+      "kind": "validator",
+      "elapsedMs": 1024,
+      "invocationCount": 1,
+      "elapsedSeconds": 1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:styleDriftValidator",
+      "kind": "validator",
+      "elapsedMs": 1001,
+      "invocationCount": 1,
+      "elapsedSeconds": 1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:typographyFidelityValidator",
+      "kind": "validator",
+      "elapsedMs": 987,
+      "invocationCount": 1,
+      "elapsedSeconds": 1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V44-InterSectionSpacingDetector",
+      "kind": "gate",
+      "elapsedMs": 908,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.9,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:interactionStateFidelityValidator",
+      "kind": "validator",
+      "elapsedMs": 823,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.8,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:controlCoverageValidator",
+      "kind": "validator",
+      "elapsedMs": 818,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.8,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "QualityAgent",
+      "kind": "agent",
+      "elapsedMs": 799,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.8,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V47-InteractionAudit",
+      "kind": "gate",
+      "elapsedMs": 789,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.8,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:structuralCompletenessGate",
+      "kind": "validator",
+      "elapsedMs": 783,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.8,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "ConfidenceAuditor",
+      "kind": "agent",
+      "elapsedMs": 743,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.7,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:labelMisclassificationValidator",
+      "kind": "validator",
+      "elapsedMs": 718,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.7,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:visibilityRelationshipDeltaDetector",
+      "kind": "validator",
+      "elapsedMs": 700,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.7,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V43-PaginationOwnershipDetector",
+      "kind": "gate",
+      "elapsedMs": 697,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.7,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V-Trace",
+      "kind": "gate",
+      "elapsedMs": 658,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.7,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "GeometryCorrector",
+      "kind": "agent",
+      "elapsedMs": 547,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "NavigationPatcher",
+      "kind": "agent",
+      "elapsedMs": 525,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:responsiveReflowValidator",
+      "kind": "validator",
+      "elapsedMs": 514,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:tableStateInteractionValidator",
+      "kind": "validator",
+      "elapsedMs": 509,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V46-StructuralCompleteness",
+      "kind": "gate",
+      "elapsedMs": 481,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:tabletViewportCoverage",
+      "kind": "validator",
+      "elapsedMs": 471,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:scrollContainerAuthenticityValidator",
+      "kind": "validator",
+      "elapsedMs": 470,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:b9SmokeSuite",
+      "kind": "validator",
+      "elapsedMs": 470,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:catastrophicWhitespaceGate",
+      "kind": "validator",
+      "elapsedMs": 451,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.5,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V27-AssetResolution",
+      "kind": "gate",
+      "elapsedMs": 441,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V39-IconTextStackingDetector",
+      "kind": "gate",
+      "elapsedMs": 400,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V40-RowVariantStructureDetector",
+      "kind": "gate",
+      "elapsedMs": 400,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:interactionReadinessValidator",
+      "kind": "validator",
+      "elapsedMs": 373,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "ProjectArchitect",
+      "kind": "agent",
+      "elapsedMs": 369,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V20-LayoutIntentDiagnostics",
+      "kind": "gate",
+      "elapsedMs": 368,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "SEOOptimizationAgent",
+      "kind": "agent",
+      "elapsedMs": 362,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "VisualRegressionTestingAgent",
+      "kind": "agent",
+      "elapsedMs": 353,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.4,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V13-Routes",
+      "kind": "gate",
+      "elapsedMs": 322,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.3,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PerformanceOptimizationAgent",
+      "kind": "agent",
+      "elapsedMs": 299,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.3,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V28-ContainerLeafCollapse",
+      "kind": "gate",
+      "elapsedMs": 292,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.3,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V51-IconTextStackingRepair",
+      "kind": "gate",
+      "elapsedMs": 278,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.3,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:shellUniquenessGate",
+      "kind": "validator",
+      "elapsedMs": 256,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.3,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "AccessibilityAuditorAgent",
+      "kind": "agent",
+      "elapsedMs": 251,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.3,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "BrownfieldRouteManager",
+      "kind": "agent",
+      "elapsedMs": 247,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGate:scaleValidityGate",
+      "kind": "validator",
+      "elapsedMs": 243,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "AssetManager",
+      "kind": "agent",
+      "elapsedMs": 239,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "ErrorRecoveryAgent",
+      "kind": "agent",
+      "elapsedMs": 233,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V2-API",
+      "kind": "gate",
+      "elapsedMs": 227,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:DriftCheck",
+      "kind": "stage",
+      "elapsedMs": 214,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V14-Freshness",
+      "kind": "gate",
+      "elapsedMs": 185,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V1",
+      "kind": "gate",
+      "elapsedMs": 175,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.2,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V1.2",
+      "kind": "gate",
+      "elapsedMs": 135,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V-Fresh",
+      "kind": "gate",
+      "elapsedMs": 110,
+      "invocationCount": 1,
+      "elapsedSeconds": 0.1,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V52-InterSectionSpacingRepair",
+      "kind": "gate",
+      "elapsedMs": 25,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V33-VisualDeltaEngine",
+      "kind": "gate",
+      "elapsedMs": 19,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "Setup:PreflightAndPlanning",
+      "kind": "stage",
+      "elapsedMs": 18,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:SelfHealingPass",
+      "kind": "stage",
+      "elapsedMs": 14,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V37-PatchValidation",
+      "kind": "gate",
+      "elapsedMs": 11,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V38-RepairEffectivenessLearning",
+      "kind": "gate",
+      "elapsedMs": 11,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V35-LLMRepairPlanner",
+      "kind": "gate",
+      "elapsedMs": 10,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V41-LLMControlledPatchExecution",
+      "kind": "gate",
+      "elapsedMs": 9,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V2-UI",
+      "kind": "gate",
+      "elapsedMs": 8,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V5-Visual",
+      "kind": "gate",
+      "elapsedMs": 6,
+      "invocationCount": 2,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V3",
+      "kind": "gate",
+      "elapsedMs": 3,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V9",
+      "kind": "gate",
+      "elapsedMs": 3,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:MandatoryCompilation",
+      "kind": "stage",
+      "elapsedMs": 2,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V5-Repair",
+      "kind": "gate",
+      "elapsedMs": 2,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V4",
+      "kind": "gate",
+      "elapsedMs": 2,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V7",
+      "kind": "gate",
+      "elapsedMs": 2,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V6",
+      "kind": "gate",
+      "elapsedMs": 2,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "Setup:PlaywrightBootstrap",
+      "kind": "stage",
+      "elapsedMs": 1,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V24-ProjectCorpusRegression",
+      "kind": "gate",
+      "elapsedMs": 1,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V34-LLMDeltaClassifier",
+      "kind": "gate",
+      "elapsedMs": 1,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "V36-LLMPatchCandidateGenerator",
+      "kind": "gate",
+      "elapsedMs": 1,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:ConfidenceEnforcement",
+      "kind": "stage",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:TypeScriptWarningCleanup",
+      "kind": "stage",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:MissingPropsScan",
+      "kind": "stage",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:ShrinkExceptionScan",
+      "kind": "stage",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:EvidenceDrivenShrinkFix",
+      "kind": "stage",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "PostRun:ReportsAndMemory",
+      "kind": "stage",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "UIQualityGates",
+      "kind": "agent",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    },
+    {
+      "stage": "ClosedLoopUIRepair",
+      "kind": "agent",
+      "elapsedMs": 0,
+      "invocationCount": 1,
+      "elapsedSeconds": 0,
+      "percentOfTotal": 0
+    }
+  ],
+  "knownGaps": [
+    "CPU Time and I/O Time are not captured. Each agent/gate runs as a spawned child process with no per-child CPU/IO breakdown exposed by Node's child_process API without additional OS-specific instrumentation — not built in this pass; disclosed rather than fabricated."
+  ]
+}

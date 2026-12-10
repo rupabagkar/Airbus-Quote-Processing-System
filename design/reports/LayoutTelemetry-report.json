@@ -1,0 +1,1063 @@
+{
+  "generatedAt": "2026-12-10T16:27:45.435Z",
+  "summary": {
+    "totalEngineSelections": 11,
+    "totalWidthCalculations": 112,
+    "distinctSitesFired": [
+      "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "synthesis.mjs:top-of-synthesize:maxContentWidth",
+      "synthesis.mjs:top-of-synthesize:standardCanvasWidth",
+      "synthesis.mjs:P2-container-wrap-eligibility"
+    ],
+    "distinctEnginesFired": [
+      "hierarchy-aware-generator",
+      "form-validation-generator",
+      "ir-fingerprint-cache"
+    ]
+  },
+  "engineSelections": [
+    {
+      "timestamp": "2026-12-10T16:20:56.730Z",
+      "screen": "01 · Analyst Queue",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 546,
+      "containerCount": 396,
+      "confidence": 0.8992673992673992
+    },
+    {
+      "timestamp": "2026-12-10T16:21:13.260Z",
+      "screen": "02 · RFQ Detail",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 402,
+      "containerCount": 297,
+      "confidence": 0.899004975124378
+    },
+    {
+      "timestamp": "2026-12-10T16:21:32.629Z",
+      "screen": "03 · Extracted Lines",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 508,
+      "containerCount": 383,
+      "confidence": 0.8992125984251969
+    },
+    {
+      "timestamp": "2026-12-10T16:21:46.099Z",
+      "screen": "03 · Edit Line",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 576,
+      "containerCount": 431,
+      "confidence": 0.8993055555555556
+    },
+    {
+      "timestamp": "2026-12-10T16:22:04.188Z",
+      "screen": "04 · Part Resolution",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 560,
+      "containerCount": 409,
+      "confidence": 0.8992857142857142
+    },
+    {
+      "timestamp": "2026-12-10T16:22:19.324Z",
+      "screen": "04 · Alternates Panel",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 669,
+      "containerCount": 484,
+      "confidence": 0.8994020926756352
+    },
+    {
+      "timestamp": "2026-12-10T16:22:38.492Z",
+      "screen": "05 · Availability & Pricing",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 486,
+      "containerCount": 349,
+      "confidence": 0.8991769547325104
+    },
+    {
+      "timestamp": "2026-12-10T16:22:53.531Z",
+      "screen": "06 · Discount Approvals",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 490,
+      "containerCount": 353,
+      "confidence": 0.8991836734693877
+    },
+    {
+      "timestamp": "2026-12-10T16:23:06.574Z",
+      "screen": "06 · Decision",
+      "engine": "hierarchy-aware-generator",
+      "reasonCode": "hierarchyTree-present",
+      "hierarchyAwareGenerationEnabled": true,
+      "nodeCount": 591,
+      "containerCount": 422,
+      "confidence": 0.8993231810490694
+    },
+    {
+      "timestamp": "2026-12-10T16:23:22.929Z",
+      "screen": "(all-screens)",
+      "engine": "form-validation-generator",
+      "reasonCode": "no-forms-detected",
+      "schemaCount": 0,
+      "note": "always-on unless enableFormValidation===false; detectFormsInScreen reads screen.code as it currently exists this run, not the raw Figma source (see PLATFORM_ARCHITECTURAL_REMEDIATION_PLAN.md §4)"
+    },
+    {
+      "timestamp": "2026-12-10T16:23:57.276Z",
+      "screen": "(run-level)",
+      "engine": "ir-fingerprint-cache",
+      "reasonCode": "no-previous-manifest",
+      "manifestExisted": false,
+      "fingerprintMatched": false,
+      "allExist": null,
+      "skipWrites": false
+    }
+  ],
+  "widthCalculations": [
+    {
+      "timestamp": "2026-12-10T16:20:51.138Z",
+      "screen": "01 · Analyst Queue",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:51.831Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1192
+    },
+    {
+      "timestamp": "2026-12-10T16:20:51.895Z",
+      "screen": "02 · RFQ Detail",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:52.116Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1192
+    },
+    {
+      "timestamp": "2026-12-10T16:20:52.157Z",
+      "screen": "03 · Extracted Lines",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:52.458Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1192
+    },
+    {
+      "timestamp": "2026-12-10T16:20:52.525Z",
+      "screen": "03 · Edit Line",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:52.835Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1440
+    },
+    {
+      "timestamp": "2026-12-10T16:20:52.912Z",
+      "screen": "04 · Part Resolution",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:53.332Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1192
+    },
+    {
+      "timestamp": "2026-12-10T16:20:53.424Z",
+      "screen": "05 · Availability & Pricing",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:53.851Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1192
+    },
+    {
+      "timestamp": "2026-12-10T16:20:53.925Z",
+      "screen": "06 · Discount Approvals",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:54.522Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1192
+    },
+    {
+      "timestamp": "2026-12-10T16:20:54.606Z",
+      "screen": "06 · Decision",
+      "site": "synthesis.mjs:adaptFigmaMcpCodeForReact:standardCanvasWidth-param",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:20:55.064Z",
+      "screen": "unknown",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 1440
+    },
+    {
+      "timestamp": "2026-12-10T16:20:55.158Z",
+      "screen": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\App.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:20:56.401Z",
+      "screen": "(run-level)",
+      "site": "synthesis.mjs:top-of-synthesize:maxContentWidth",
+      "value": 1440,
+      "usedDefault": false
+    },
+    {
+      "timestamp": "2026-12-10T16:20:56.401Z",
+      "screen": "(run-level)",
+      "site": "synthesis.mjs:top-of-synthesize:standardCanvasWidth",
+      "value": 1440,
+      "usedDefault": true
+    },
+    {
+      "timestamp": "2026-12-10T16:21:13.093Z",
+      "screen": "01 · Analyst Queue",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:21:32.397Z",
+      "screen": "02 · RFQ Detail",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "870",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [
+        870
+      ],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:21:45.985Z",
+      "screen": "03 · Extracted Lines",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:22:04.034Z",
+      "screen": "03 · Edit Line",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:22:19.126Z",
+      "screen": "04 · Part Resolution",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "1094",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [
+        1094
+      ],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:22:38.320Z",
+      "screen": "04 · Alternates Panel",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "1094",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [
+        1094
+      ],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:22:53.395Z",
+      "screen": "05 · Availability & Pricing",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:23:06.486Z",
+      "screen": "06 · Discount Approvals",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "1128",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [
+        1128
+      ],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:23:22.757Z",
+      "screen": "06 · Decision",
+      "site": "synthesis.mjs:P2-container-wrap-eligibility",
+      "value": "1128",
+      "usedDefault": false,
+      "canvasWidth": 1440,
+      "safeWrapWidths": [
+        1128
+      ],
+      "excludedByRepetition": [],
+      "excludedByRatio": [],
+      "appliedChange": false
+    },
+    {
+      "timestamp": "2026-12-10T16:23:57.330Z",
+      "screen": "src/components/types.ts",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.370Z",
+      "screen": "src/components/PillEarlier.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.380Z",
+      "screen": "src/components/IconFile.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.411Z",
+      "screen": "src/components/IconList.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.426Z",
+      "screen": "src/components/IconClock.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.434Z",
+      "screen": "src/components/IconChevronDown.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.441Z",
+      "screen": "src/components/IconSearch.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.455Z",
+      "screen": "src/components/HoverSegmentNonRfq.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.463Z",
+      "screen": "src/components/HoverSegmentFollowUp.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.472Z",
+      "screen": "src/components/AppShellSatairQuoteDeskSidebarHeader.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.490Z",
+      "screen": "src/components/AppShellSatairQuoteDeskSidebar.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.505Z",
+      "screen": "src/components/Screen01AnalystQueue.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.528Z",
+      "screen": "src/components/HoverOpen.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.538Z",
+      "screen": "src/components/IconTag.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.545Z",
+      "screen": "src/components/IconMail.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.552Z",
+      "screen": "src/components/HoverAcknowledgeAog.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.558Z",
+      "screen": "src/components/IconRefresh.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.564Z",
+      "screen": "src/components/IconChevronRight.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.574Z",
+      "screen": "src/components/Screen02RfqDetail.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.579Z",
+      "screen": "src/components/IconInfo.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.586Z",
+      "screen": "src/components/HoverSegmentNeedsReview.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.595Z",
+      "screen": "src/components/Screen03ExtractedLines.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.602Z",
+      "screen": "src/components/Screen03EditLine.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.608Z",
+      "screen": "src/components/HoverColumn.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.614Z",
+      "screen": "src/components/HoverNoMatchChip.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.623Z",
+      "screen": "src/components/HoverRow.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.630Z",
+      "screen": "src/components/Screen04PartResolution.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.637Z",
+      "screen": "src/components/HoverActionBar.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.644Z",
+      "screen": "src/components/Screen05AvailabilityPricing.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.650Z",
+      "screen": "src/components/Screen06DiscountApprovals.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:58.661Z",
+      "screen": "src/components/Screen06Decision.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:59.048Z",
+      "screen": "src/pages/AnalystQueuePage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:59.678Z",
+      "screen": "src/pages/RfqDetailPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:23:59.980Z",
+      "screen": "src/pages/ExtractedLinesPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:00.450Z",
+      "screen": "src/pages/EditLinePage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:00.923Z",
+      "screen": "src/pages/PartResolutionPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:01.400Z",
+      "screen": "src/pages/AlternatesPanelPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:01.785Z",
+      "screen": "src/pages/AvailabilityPricingPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:02.206Z",
+      "screen": "src/pages/DiscountApprovalsPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:02.841Z",
+      "screen": "src/pages/DecisionPage.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.037Z",
+      "screen": "src/pages/routes.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.053Z",
+      "screen": "src/lib/dialogOverlay.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.067Z",
+      "screen": "src/lib/outcome.ts",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.087Z",
+      "screen": "src/components/IconFallbacks.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.149Z",
+      "screen": "src/components/PillEarlier.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.153Z",
+      "screen": "src/components/IconFile.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.158Z",
+      "screen": "src/components/IconList.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.162Z",
+      "screen": "src/components/IconClock.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.168Z",
+      "screen": "src/components/IconChevronDown.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.175Z",
+      "screen": "src/components/IconSearch.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.180Z",
+      "screen": "src/components/HoverSegmentNonRfq.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.185Z",
+      "screen": "src/components/HoverSegmentFollowUp.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.191Z",
+      "screen": "src/components/AppShellSatairQuoteDeskSidebarHeader.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.197Z",
+      "screen": "src/components/AppShellSatairQuoteDeskSidebar.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.204Z",
+      "screen": "src/components/Screen01AnalystQueue.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.210Z",
+      "screen": "src/components/HoverOpen.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.216Z",
+      "screen": "src/components/IconTag.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.220Z",
+      "screen": "src/components/IconMail.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.233Z",
+      "screen": "src/components/HoverAcknowledgeAog.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.238Z",
+      "screen": "src/components/IconRefresh.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.244Z",
+      "screen": "src/components/IconChevronRight.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.249Z",
+      "screen": "src/components/Screen02RfqDetail.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.255Z",
+      "screen": "src/components/IconInfo.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.262Z",
+      "screen": "src/components/HoverSegmentNeedsReview.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.268Z",
+      "screen": "src/components/Screen03ExtractedLines.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.276Z",
+      "screen": "src/components/Screen03EditLine.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.280Z",
+      "screen": "src/components/HoverColumn.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.285Z",
+      "screen": "src/components/HoverNoMatchChip.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.290Z",
+      "screen": "src/components/HoverRow.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.294Z",
+      "screen": "src/components/Screen04PartResolution.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.299Z",
+      "screen": "src/components/HoverActionBar.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.303Z",
+      "screen": "src/components/Screen05AvailabilityPricing.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.312Z",
+      "screen": "src/components/Screen06DiscountApprovals.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.318Z",
+      "screen": "src/components/Screen06Decision.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.324Z",
+      "screen": "src/pages/AnalystQueuePage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.330Z",
+      "screen": "src/pages/RfqDetailPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.337Z",
+      "screen": "src/pages/ExtractedLinesPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.344Z",
+      "screen": "src/pages/EditLinePage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.355Z",
+      "screen": "src/pages/PartResolutionPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.365Z",
+      "screen": "src/pages/AlternatesPanelPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.382Z",
+      "screen": "src/pages/AvailabilityPricingPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.391Z",
+      "screen": "src/pages/DiscountApprovalsPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.399Z",
+      "screen": "src/pages/DecisionPage.test.tsx",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:24:03.410Z",
+      "screen": "src/i18n/index.ts",
+      "site": "genericUIFixes.mjs:Fix31:effectiveCanvasW",
+      "value": 1440,
+      "usedDefault": true,
+      "detectedCanvasW": 0
+    }
+  ]
+}

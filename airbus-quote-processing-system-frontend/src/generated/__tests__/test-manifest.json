@@ -1,0 +1,1914 @@
+{
+  "files": [
+    {
+      "path": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+      "type": "config",
+      "writeMode": "patched"
+    },
+    {
+      "kind": "setup",
+      "scenarios": [],
+      "path": "src/generated/__tests__/setup.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/analyst-queue",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "01 · Analyst Queue",
+      "path": "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/rfq-detail",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "02 · RFQ Detail",
+      "path": "src/generated/__tests__/pages/Screen02RFQDetailPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/extracted-lines",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "03 · Extracted Lines",
+      "path": "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/edit-line",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "03 · Edit Line",
+      "path": "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/part-resolution",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "04 · Part Resolution",
+      "path": "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/alternates-panel",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "04 · Alternates Panel",
+      "path": "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/availability-pricing",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "05 · Availability & Pricing",
+      "path": "src/generated/__tests__/pages/Screen05AvailabilityPricingPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/discount-approvals",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "06 · Discount Approvals",
+      "path": "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/decision",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "06 · Decision",
+      "path": "src/generated/__tests__/pages/Screen06DecisionPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "apiClient behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/apiClient.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "errorFormatter behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "errorLogger behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "SEO behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/SEO.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ErrorBoundary behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "IconFallbacks behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/IconFallbacks.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "useFocusTrap behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/useFocusTrap.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "FileUpload behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ThemeProvider behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ThemeProvider.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "analytics behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/analytics.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "pagination behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/pagination.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "filtering behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/filtering.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ToastContext behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ToastContext.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "LayoutNormalizer behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/LayoutNormalizer.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "env behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/env.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "CardSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/CardSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "FormSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/FormSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "PageSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/PageSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ListSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "TableSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "Spinner behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/Spinner.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ThemeToggle behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ThemeToggle.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "Layout behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/Layout.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "queryClient behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/queryClient.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "seo behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/seo.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "i18nConfig behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/i18nConfig.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "i18nIndex behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/i18nIndex.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "useSocket behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/useSocket.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "webVitals behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/webVitals.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "routes behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/routes.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "App behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/App.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/alternateService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/alternateService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/aogAcknowledgementService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/aogPendingService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/aogPendingService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/aogTimerService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/availabilityPricingService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/availabilityPricingService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/decisionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/decisionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/discountApprovalService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/lineService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/partResolutionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/permissionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/permissionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/releaseService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/releaseService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/rfqService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/summaryService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/summaryService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResultsTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResultsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/RequestFieldsTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestFieldsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/DesignDataTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/DesignDataTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/SessionTokensTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/SessionTokensTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/PagingTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ApiExceptionTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiExceptionTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/GlobalExceptionHandlerTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/GlobalExceptionHandlerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ApiSupportTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiSupportTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/DateOrderTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/DateOrderTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandlerTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandlerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/ApplicationTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/ApplicationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesEdgesTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesEdgesTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreRulesTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreRulesTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/controller/HealthControllerRootTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/controller/HealthControllerRootTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentConfigurationTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentConfigurationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationKindsTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationKindsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java"
+      ],
+      "path": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "path": "e2e/support/forms.ts",
+      "type": "e2e"
+    },
+    {
+      "path": "e2e/app.spec.ts",
+      "type": "e2e"
+    },
+    {
+      "path": "playwright.config.ts",
+      "type": "e2e"
+    }
+  ],
+  "framework": "react",
+  "testRunner": "vitest",
+  "skipped": [
+    {
+      "kind": "component",
+      "componentName": "Pill-Earlier",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/PillEarlier (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-File",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconFile (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-List",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconList (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Clock",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconClock (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Chevron-Down",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconChevronDown (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Search",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconSearch (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Segment-Non-Rfq",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverSegmentNonRfq (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Segment-Follow-Up",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverSegmentFollowUp (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/AppShellSatairQuoteDeskSidebarHeader (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "App-Shell-Satair-Quote-Desk-Sidebar",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/AppShellSatairQuoteDeskSidebar (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "01Analyst-Queue",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen01AnalystQueue (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Open",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverOpen (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Tag",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconTag (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Mail",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconMail (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Acknowledge-Aog",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverAcknowledgeAog (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Refresh",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconRefresh (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Chevron-Right",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconChevronRight (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "02Rfq-Detail",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen02RfqDetail (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Icon-Info",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/IconInfo (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Segment-Needs-Review",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverSegmentNeedsReview (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "03Extracted-Lines",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen03ExtractedLines (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "03Edit-Line",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen03EditLine (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Column",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverColumn (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-No-Match-Chip",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverNoMatchChip (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "04Part-Resolution",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen04PartResolution (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Action-Bar",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverActionBar (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "05Availability-Pricing",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen05AvailabilityPricing (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "06Discount-Approvals",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen06DiscountApprovals (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "06Decision",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen06Decision (the component is part of its page)"
+    }
+  ],
+  "backendTestRun": {
+    "ran": true,
+    "passed": 93,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 27198,
+    "error": null,
+    "command": "mvnw test",
+    "framework": "spring-boot",
+    "coverage": {
+      "statements": 62.25,
+      "branches": 50.45,
+      "functions": 68.98,
+      "lines": 66,
+      "thresholdMet": false
+    },
+    "coverageThresholds": {
+      "statements": 90,
+      "branches": 80,
+      "functions": 90,
+      "lines": 90
+    }
+  },
+  "dependencySetup": {
+    "status": "installed",
+    "packages": [
+      "@vitest/coverage-v8"
+    ]
+  },
+  "sanitizer": {
+    "filesScanned": 54,
+    "filesFixed": 0,
+    "fixCount": 0
+  },
+  "testRun": {
+    "ran": true,
+    "passed": 177,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 40366,
+    "error": "Command failed: npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailure\n\u001b[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - `__dirname` (vitest.config.ts:34:25). Use `import.meta.dirname` instead\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\u001b[39m\n(node:31548) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15364) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15944) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35380) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:1188) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29232) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16348) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:42632) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:50024) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16832) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:32952) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:1788) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:18544) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33524) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:45476) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:43928) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35808) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14792) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25684) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:17264) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:46992) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19972) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:32232) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:39548) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:2528) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38176) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\nError: Not implemented: window.alert\n    at module.exports (C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\jsdom\\lib\\jsdom\\browser\\not-implemented.js:9:17)\n    at C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\jsdom\\lib\\jsdom\\browser\\Window.js:898:7\n    at handleUpload (C:/Users/a823496/Documents/Demo/Airbus-Working/Airbus-Quote-Processing-System/airbus-quote-processing-system-frontend/src/components/FileUpload.tsx:9:7)\n    at onChange (C:/Users/a823496/Documents/Demo/Airbus-Working/Airbus-Quote-Processing-System/airbus-quote-processing-system-frontend/src/components/FileUpload.tsx:40:13)\n    at executeDispatch (C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:20804:9)\n    at runWithFiberInDEV (C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:1048:13)\n    at processDispatchQueue (C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:20854:19)\n    at C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:21423:9\n    at batchedUpdates$1 (C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:3437:40)\n    at dispatchEventForPluginEventSystem (C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:21008:7) undefined\n(node:41032) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40864) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36964) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34720) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40272) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:32260) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23528) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:50168) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40152) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:44048) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26376) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:18440) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28252) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:4068) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19132) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37764) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14612) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:44732) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:49544) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20348) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:46348) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30848) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:43968) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:10276) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26996) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:10184) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:7756) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:32460) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:48548) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:39700) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35060) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:9388) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37548) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:5820) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38032) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25264) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:13416) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:9620) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23176) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23392) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:21352) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22260) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:45608) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:2532) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30824) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:21960) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30160) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:39588) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20320) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:17884) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:45392) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28652) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33940) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:928) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25008) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:46112) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28880) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:528) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:41168) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:18712) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40612) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:44440) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14416) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38284) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34608) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31664) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27224) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+    "coverage": {
+      "statements": 32.58,
+      "branches": 31.07,
+      "functions": 23.84,
+      "lines": 33.69,
+      "raw": {
+        "statements": {
+          "covered": 1553,
+          "total": 4766
+        },
+        "branches": {
+          "covered": 1469,
+          "total": 4728
+        },
+        "functions": {
+          "covered": 366,
+          "total": 1535
+        },
+        "lines": {
+          "covered": 1453,
+          "total": 4312
+        }
+      },
+      "files": {
+        "src/App.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/client.ts": {
+          "statements": 97.43,
+          "branches": 87.5,
+          "functions": 100,
+          "lines": 97.43
+        },
+        "src/api/types.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/utils/filtering.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/utils/pagination.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/utils/queryKeys.ts": {
+          "statements": 0,
+          "branches": 100,
+          "functions": 100,
+          "lines": 0
+        },
+        "src/components/AppShellSatairQuoteDeskSidebar.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/AppShellSatairQuoteDeskSidebarHeader.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/ErrorBoundary.tsx": {
+          "statements": 93.33,
+          "branches": 92.3,
+          "functions": 100,
+          "lines": 93.33
+        },
+        "src/components/FileUpload.tsx": {
+          "statements": 100,
+          "branches": 90,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverAcknowledgeAog.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverActionBar.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverColumn.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverNoMatchChip.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverOpen.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverSegmentFollowUp.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverSegmentNeedsReview.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverSegmentNonRfq.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/IconChevronDown.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconChevronRight.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconClock.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconFallbacks.tsx": {
+          "statements": 97.77,
+          "branches": 100,
+          "functions": 100,
+          "lines": 96.55
+        },
+        "src/components/IconFile.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/IconInfo.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconList.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconMail.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconRefresh.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/IconSearch.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/IconTag.tsx": {
+          "statements": 20,
+          "branches": 0,
+          "functions": 50,
+          "lines": 20
+        },
+        "src/components/PillEarlier.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/SEO.tsx": {
+          "statements": 100,
+          "branches": 89.65,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen01AnalystQueue.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen02RfqDetail.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen03EditLine.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen03ExtractedLines.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen04PartResolution.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen05AvailabilityPricing.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen06Decision.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen06DiscountApprovals.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Spinner.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/ThemeProvider.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 80,
+          "lines": 100
+        },
+        "src/components/ThemeToggle.tsx": {
+          "statements": 100,
+          "branches": 75,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/index.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/types.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Button/Button.tsx": {
+          "statements": 0,
+          "branches": 0,
+          "functions": 0,
+          "lines": 0
+        },
+        "src/components/Button/index.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/layout/Layout.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/layout/LayoutNormalizer.tsx": {
+          "statements": 100,
+          "branches": 94.73,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/CardSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/FormSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/ListSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/PageSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/TableSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/config/env.ts": {
+          "statements": 71.42,
+          "branches": 87.5,
+          "functions": 100,
+          "lines": 71.42
+        },
+        "src/config/seo.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/contexts/ToastContext.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/hooks/useFocusTrap.ts": {
+          "statements": 100,
+          "branches": 91.3,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/hooks/useSocket.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/i18n/config.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/i18n/index.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/lib/analytics.ts": {
+          "statements": 82.35,
+          "branches": 81.25,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/lib/dialogOverlay.tsx": {
+          "statements": 30.9,
+          "branches": 20.83,
+          "functions": 31.25,
+          "lines": 29.78
+        },
+        "src/lib/outcome.ts": {
+          "statements": 3.4,
+          "branches": 0,
+          "functions": 0,
+          "lines": 3.75
+        },
+        "src/lib/queryClient.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/lib/web-vitals.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/pages/AlternatesPanelPage.tsx": {
+          "statements": 25.1,
+          "branches": 35.63,
+          "functions": 13.92,
+          "lines": 26.43
+        },
+        "src/pages/AnalystQueuePage.tsx": {
+          "statements": 50.22,
+          "branches": 41.51,
+          "functions": 54.42,
+          "lines": 52.1
+        },
+        "src/pages/AvailabilityPricingPage.tsx": {
+          "statements": 18.28,
+          "branches": 17.97,
+          "functions": 7.4,
+          "lines": 19.36
+        },
+        "src/pages/DecisionPage.tsx": {
+          "statements": 20.25,
+          "branches": 19.31,
+          "functions": 9.81,
+          "lines": 21.6
+        },
+        "src/pages/DiscountApprovalsPage.tsx": {
+          "statements": 25.42,
+          "branches": 19.91,
+          "functions": 13.53,
+          "lines": 26.8
+        },
+        "src/pages/EditLinePage.tsx": {
+          "statements": 21.27,
+          "branches": 27.96,
+          "functions": 10.73,
+          "lines": 22.91
+        },
+        "src/pages/ExtractedLinesPage.tsx": {
+          "statements": 20.49,
+          "branches": 19.89,
+          "functions": 7.69,
+          "lines": 21.88
+        },
+        "src/pages/PartResolutionPage.tsx": {
+          "statements": 21.91,
+          "branches": 21.92,
+          "functions": 9.8,
+          "lines": 22.93
+        },
+        "src/pages/RfqDetailPage.tsx": {
+          "statements": 17.85,
+          "branches": 27.22,
+          "functions": 9.02,
+          "lines": 18.81
+        },
+        "src/pages/api-docs.tsx": {
+          "statements": 0,
+          "branches": 100,
+          "functions": 0,
+          "lines": 0
+        },
+        "src/pages/routes.tsx": {
+          "statements": 61.9,
+          "branches": 75,
+          "functions": 20,
+          "lines": 100
+        },
+        "src/services/alternateService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/aogAcknowledgementService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/aogPendingService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/aogTimerService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/apiClient.ts": {
+          "statements": 84.84,
+          "branches": 66.66,
+          "functions": 66.66,
+          "lines": 100
+        },
+        "src/services/availabilityPricingService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/decisionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/discountApprovalService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/lineService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/partResolutionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/permissionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/releaseService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/rfqService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/summaryService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/utils/errorFormatter.ts": {
+          "statements": 95.74,
+          "branches": 89.13,
+          "functions": 100,
+          "lines": 95.65
+        },
+        "src/utils/errorLogger.ts": {
+          "statements": 64.7,
+          "branches": 46.15,
+          "functions": 100,
+          "lines": 64.7
+        }
+      },
+      "sourceFile": "coverage/coverage-summary.json"
+    },
+    "command": "npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailure",
+    "coverageEnabled": true,
+    "exitReason": "9 test file(s) failed to run (load/compile error) — 0 individual test failures",
+    "outputTail": "(node:21960) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30160) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:39588) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20320) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:17884) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:45392) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28652) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33940) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:928) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25008) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:46112) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28880) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:528) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:41168) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:18712) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40612) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:44440) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14416) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38284) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34608) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31664) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27224) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+    "outputExcerpt": "JSON report written to C:/Users/a823496/Documents/Demo/Airbus-Working/Airbus-Quote-Processing-System/airbus-quote-processing-system-frontend/design/reports/vitest-results.json\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - `__dirname` (vitest.config.ts:34:25). Use `import.meta.dirname` instead\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n(node:31548) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15364) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15944) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35380) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:1188) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29232) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.…"
+  },
+  "acTraceability": {
+    "totalCriteria": 90,
+    "mappedCriteria": 85,
+    "unmappedCriteria": 5,
+    "coveragePct": 94
+  },
+  "qualityGates": {
+    "total": 4,
+    "passed": 4,
+    "warned": 0
+  },
+  "confidence": {
+    "timestamp": "2026-12-10T16:30:17.794Z",
+    "overall": 99,
+    "band": "high",
+    "breakdown": {
+      "generation": 25,
+      "execution": 35,
+      "sanitizer": 15,
+      "traceability": 19,
+      "qualityGates": 5
+    },
+    "signals": {
+      "testsGenerated": 91,
+      "testsRan": true,
+      "testFailures": 0,
+      "sanitizerFixCount": 0,
+      "acCoveragePct": 94,
+      "gatePassRatio": 1
+    }
+  },
+  "flakyDetection": {
+    "suspectCount": 0,
+    "historyWindow": 5,
+    "runVariance": 0
+  },
+  "apiContractChecks": {
+    "expectedContracts": 18,
+    "matchedContracts": 0,
+    "missingContracts": 18,
+    "coveragePct": 0
+  },
+  "mutationLane": {
+    "enabled": false,
+    "ran": false,
+    "status": "skipped",
+    "score": null
+  }
+}

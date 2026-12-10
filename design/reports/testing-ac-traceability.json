@@ -1,0 +1,1133 @@
+{
+  "timestamp": "2026-12-10T16:30:17.787Z",
+  "totalCriteria": 90,
+  "mappedCriteria": 85,
+  "unmappedCriteria": 5,
+  "coveragePct": 94,
+  "matrix": [
+    {
+      "id": "AC-001",
+      "criterion": "Story part sides: Frontend + Backend (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-002",
+      "criterion": "Clicking View Alternates on a resolved line calls GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates and shows a loading indicator. (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/alternateService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-003",
+      "criterion": "The panel lists Part Number, Description and Approval Reference for each alternate. (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/alternateService.test.ts",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-004",
+      "criterion": "Only alternates approved for the customer's fleet are listed",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/alternateService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-005",
+      "criterion": "alternates not approved for that fleet are never shown. (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/alternateService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-006",
+      "criterion": "When no approved alternates exist, the panel shows 'No approved alternates for this fleet'. (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/alternateService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-007",
+      "criterion": "If the API fails, an error message is shown and the analyst can retry. (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-008",
+      "criterion": "Story part end (#198)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-009",
+      "criterion": "Story part sides: Frontend + Backend (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-010",
+      "criterion": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/aogPendingService.test.ts",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-011",
+      "criterion": "A held line is not released for quoting until a Sales Manager approves the discount. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-012",
+      "criterion": "On page load, the Discount Approvals table calls GET /api/v1/discount-approvals with status Pending and shows a loading indicator. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/aogPendingService.test.ts",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-013",
+      "criterion": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-014",
+      "criterion": "Clicking Approve or Reject calls POST /api/v1/discount-approvals/{approvalId}/decision, records who decided and when, and shows 'Decision saved'. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DecisionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/decisionService.test.ts",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-015",
+      "criterion": "An approved discount releases the line",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/releaseService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-016",
+      "criterion": "a rejected discount keeps the line held with the contract discount. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-017",
+      "criterion": "The decision comment is optional and limited to 500 characters. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen06DecisionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/decisionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-018",
+      "criterion": "Only users with the Sales Manager role can see the Approve and Reject actions. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-019",
+      "criterion": "If loading or saving fails, an error message is shown, the comment is kept and a Retry option is offered. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-020",
+      "criterion": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/summaryService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-021",
+      "criterion": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen05AvailabilityPricingPage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/availabilityPricingService.test.ts",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-022",
+      "criterion": "Dismiss hides the notice. (#196)",
+      "status": "uncovered",
+      "linkedTests": [],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-023",
+      "criterion": "Requested Discount % shows the difference from the contract discount in points, for example '+6.5 pts'. (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-024",
+      "criterion": "Story part end (#196)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-025",
+      "criterion": "Story part sides: Frontend + Backend (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-026",
+      "criterion": "On page load, the Resolved Lines table calls GET /api/v1/rfqs/{rfqId}/part-resolution and shows a loading indicator until the response returns. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-027",
+      "criterion": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-028",
+      "criterion": "A line whose requested part is superseded is shown as Superseded, and the replacement part is shown as the quoted part number. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-029",
+      "criterion": "The requested part number stays visible next to the quoted replacement part. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-030",
+      "criterion": "A line with no catalogue match is shown as No Match and flagged for analyst review. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-031",
+      "criterion": "The Match Status filter offers All, Matched, Superseded and No Match, and defaults to All. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-032",
+      "criterion": "If the API fails, an error message and a Retry button are shown. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-033",
+      "criterion": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/summaryService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-034",
+      "criterion": "Story part end (#199)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-035",
+      "criterion": "Story part sides: Frontend + Backend (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-036",
+      "criterion": "When an RFQ is flagged as AOG, a 15-minute timer starts from the RFQ received time. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-037",
+      "criterion": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen02RFQDetailPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-038",
+      "criterion": "Clicking Acknowledge AOG calls POST /api/v1/rfqs/{rfqId}/aog-acknowledgement, stops the timer and records who acknowledged it and when. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-039",
+      "criterion": "An acknowledgement within 15 minutes is recorded as Within target. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-040",
+      "criterion": "If 15 minutes pass without acknowledgement, the timer state changes to Breached and the banner and queue row are shown in the breach style. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-041",
+      "criterion": "Acknowledge AOG is shown only for RFQs flagged as AOG. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-042",
+      "criterion": "If acknowledging fails, an error message is shown, the timer keeps running and the analyst can retry. (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-043",
+      "criterion": "Story part end (#200)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-044",
+      "criterion": "Story part sides: Frontend + Backend (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-045",
+      "criterion": "On page load, the Analyst Queue calls GET /api/v1/rfqs and shows a loading indicator until the response returns. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-046",
+      "criterion": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-047",
+      "criterion": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown. (#201)",
+      "status": "uncovered",
+      "linkedTests": [],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-048",
+      "criterion": "AOG RFQs are always listed above routine RFQs",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-049",
+      "criterion": "within each group, the oldest received RFQ is listed first. (#201)",
+      "status": "uncovered",
+      "linkedTests": [],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-050",
+      "criterion": "An RFQ with no urgency indicator is not flagged as AOG and keeps its normal queue position. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/infrastructure/LayoutNormalizer.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-051",
+      "criterion": "The Classification filter offers All, RFQ, Follow-up and Non-RFQ, defaults to RFQ, and re-queries the API on change. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-052",
+      "criterion": "Server-side pagination shows 25 rows per page and uses totalCount for the page count. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/pagination.test.ts",
+        "src/generated/__tests__/infrastructure/useSocket.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-053",
+      "criterion": "Clicking a row opens the RFQ Detail page for that RFQ. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen02RFQDetailPage.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-054",
+      "criterion": "If the API fails, an error message and a Retry button are shown and filter and sort selections are kept. (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+        "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-055",
+      "criterion": "Story part end (#201)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-056",
+      "criterion": "Story part sides: Frontend + Backend (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-057",
+      "criterion": "On opening an RFQ, the Extracted Lines table calls GET /api/v1/rfqs/{rfqId}/lines and shows a loading indicator until the response returns. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-058",
+      "criterion": "The customer name and code are shown above the table with their confidence score. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-059",
+      "criterion": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-060",
+      "criterion": "Lines with a confidence score below the review threshold are marked Needs Review and highlighted. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-061",
+      "criterion": "The Review Status filter offers All, Needs Review and Confirmed, and defaults to All. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-062",
+      "criterion": "Part Number (max 40 characters) and Quantity are required",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-063",
+      "criterion": "Save Line is disabled until they are valid. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandlerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationKindsTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-064",
+      "criterion": "Saving a line calls PUT /api/v1/rfqs/{rfqId}/lines/{lineId}, shows 'Line saved' and changes the line to Confirmed. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-065",
+      "criterion": "Extraction works for email body, Excel, PDF and scanned RFQs. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-066",
+      "criterion": "If loading or saving fails, an error message is shown, the analyst's input is kept and a Retry option is offered. (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-067",
+      "criterion": "Story part end (#202)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-068",
+      "criterion": "Story part sides: Frontend + Backend (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-069",
+      "criterion": "On page load, the table calls GET /api/v1/rfqs/{rfqId}/availability-pricing and shows a loading indicator until the response returns. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen05AvailabilityPricingPage.test.tsx",
+        "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+        "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "src/generated/__tests__/infrastructure/services/availabilityPricingService.test.ts",
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-070",
+      "criterion": "Each resolved line shows warehouse, condition code, available quantity and lead time in days",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-071",
+      "criterion": "a part held in several warehouses shows one row per warehouse. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-072",
+      "criterion": "When the customer has a contract price for the part, the contract price is applied and Price Source shows Contract with the contract reference. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-073",
+      "criterion": "When no contract price exists, the list price is applied and Price Source shows List. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-074",
+      "criterion": "When no stock is available, Available Quantity shows 0 and the lead time is still shown. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-075",
+      "criterion": "The Price Source filter offers All, Contract and List, and defaults to All. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+        "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-076",
+      "criterion": "Unit prices are shown in the RFQ currency with two decimals. (#197)",
+      "status": "uncovered",
+      "linkedTests": [],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-077",
+      "criterion": "A held line shows Discount Status Held and a View Discount Status button",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-078",
+      "criterion": "other lines show —. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-079",
+      "criterion": "The action bar shows how many lines are ready and how many are held",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-080",
+      "criterion": "Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "src/generated/__tests__/infrastructure/services/releaseService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-081",
+      "criterion": "Story part end (#197)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-082",
+      "criterion": "Story part sides: Frontend + Backend (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-083",
+      "criterion": "When a message arrives in the shared mailbox, an RFQ record is created through POST /api/v1/rfqs with channel SharedMailbox and the body and every attachment linked. (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-084",
+      "criterion": "When an RFQ is submitted through the customer portal, an RFQ record is created with channel CustomerPortal and appears in the same analyst queue. (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-085",
+      "criterion": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record. (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-086",
+      "criterion": "If an attachment cannot be read, the RFQ record is still created and flagged for manual review. (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+        "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-087",
+      "criterion": "The same message is never captured twice: a repeated externalMessageId returns the existing rfqId. (#203)",
+      "status": "uncovered",
+      "linkedTests": [],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-088",
+      "criterion": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+        "src/test/java/com/airbusquoteprocessingsystem/api/support/DesignDataTest.java"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-089",
+      "criterion": "If capture fails, the message stays unprocessed for the next intake run and the error is logged. (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx"
+      ],
+      "matchedEntities": []
+    },
+    {
+      "id": "AC-090",
+      "criterion": "Story part end (#203)",
+      "status": "covered",
+      "linkedTests": [
+        "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts"
+      ],
+      "matchedEntities": []
+    }
+  ]
+}

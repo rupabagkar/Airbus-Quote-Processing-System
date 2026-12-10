@@ -1,0 +1,3536 @@
+{
+  "projectDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "routes": [
+    "/analyst-queue",
+    "/rfq-detail",
+    "/extracted-lines",
+    "/edit-line",
+    "/part-resolution",
+    "/alternates-panel",
+    "/availability-pricing",
+    "/discount-approvals",
+    "/decision"
+  ],
+  "totalFindings": 73,
+  "blockingCount": 6,
+  "warningCount": 5,
+  "findings": [
+    {
+      "category": "hidden-interactive-control",
+      "severity": "blocking",
+      "el": {
+        "id": "128:635",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "button",
+        "accessibleName": "Go to page null",
+        "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+        "boundingRegion": "0,0,0x0",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "visibility": "visible",
+      "display": "none",
+      "opacity": "1",
+      "route": "/analyst-queue"
+    },
+    {
+      "category": "hidden-interactive-control",
+      "severity": "blocking",
+      "el": {
+        "id": "128:635",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "button",
+        "accessibleName": "Go to page null",
+        "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+        "boundingRegion": "0,0,0x0",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "visibility": "visible",
+      "display": "none",
+      "opacity": "1",
+      "route": "/rfq-detail"
+    },
+    {
+      "category": "hidden-interactive-control",
+      "severity": "blocking",
+      "el": {
+        "id": "128:635",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "button",
+        "accessibleName": "Go to page null",
+        "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+        "boundingRegion": "0,0,0x0",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "visibility": "visible",
+      "display": "none",
+      "opacity": "1",
+      "route": "/extracted-lines"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I135:503;174:24908",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Discount Approvals",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(0)>button:nth(0)",
+        "boundingRegion": "12,186,223x38",
+        "classSignature": "flex.flex-row.gap-3"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I135:503;174:24912",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Customers",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(0)>button:nth(1)",
+        "boundingRegion": "12,226,223x40",
+        "classSignature": "flex.flex-row.gap-3"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I135:503;174:24921",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Reports",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(0)>button:nth(2)",
+        "boundingRegion": "12,311,223x40",
+        "classSignature": "flex.flex-row.gap-3"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I135:505;174:25928",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Updated 09 Dec 2026, 09:42 UTC",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>header>button",
+        "boundingRegion": "923,17,270x30",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I135:505;179:178",
+        "idSource": "data-node-id",
+        "tag": "img",
+        "role": "button",
+        "accessibleName": "bell",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>header>img",
+        "boundingRegion": "1206,14,36x36",
+        "classSignature": "cursor-pointer.flex-shrink-0.w-[36px]"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I135:505;179:184",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Profile menu",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>header>div:nth(2)>button",
+        "boundingRegion": "1267,15,32x34",
+        "classSignature": "flex.flex-row.justify-center"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:508",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Analyst Queue",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>nav>button:nth(0)",
+        "boundingRegion": "280,96,90x19",
+        "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:510",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "RFQ-2026-04817",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>nav>button:nth(1)",
+        "boundingRegion": "396,96,107x19",
+        "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:512",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Extracted Lines",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>nav>button:nth(2)",
+        "boundingRegion": "529,96,96x19",
+        "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:516",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Back to RFQ Detail",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>header>div:nth(0)>div:nth(0)>button",
+        "boundingRegion": "280,139,139x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:527",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Part Resolution",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>header>div:nth(1)>button",
+        "boundingRegion": "1251,171,157x45",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:567",
+        "idSource": "data-node-id",
+        "tag": "img",
+        "role": "button",
+        "accessibleName": "alert",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(0)>div>section>div:nth(1)>img",
+        "boundingRegion": "963,312,34x34",
+        "classSignature": "flex-shrink-0.max-w-full.w-[34px]"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:595",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "All",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(1)>div:nth(0)>div>button:nth(0)",
+        "boundingRegion": "384,469,65x31",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:598",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "Needs Review (3)",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(1)>div:nth(0)>div>button:nth(1)",
+        "boundingRegion": "453,470,137x29",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "135:831",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Extracted value · Qty",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(0)>div:nth(0)",
+        "boundingRegion": "481,450,88x40",
+        "classSignature": "flex.flex-col.gap-[2px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:600",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "Confirmed (7)",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(1)>div:nth(0)>div>button:nth(2)",
+        "boundingRegion": "594,470,114x29",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "135:830",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Extracted value · Qty  ·",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(0)",
+        "boundingRegion": "481,450,478x40",
+        "classSignature": "flex.flex-row.justify-between"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Line:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(0)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Line",
+        "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(0)>button",
+        "boundingRegion": "293,540,64x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Part Number:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(1)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Part Number",
+        "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(1)>button",
+        "boundingRegion": "381,540,402x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "135:844",
+        "idSource": "data-node-id",
+        "tag": "p",
+        "role": "",
+        "accessibleName": "\"…pls quote 4 ea P/N 3214552-2 (or -3) A",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(1)>div>p:nth(1)",
+        "boundingRegion": "518,534,428x19",
+        "classSignature": "w-full.min-w-0.break-words"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Quantity:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(2)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Quantity",
+        "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(2)>button",
+        "boundingRegion": "807,540,96x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "135:844",
+        "idSource": "data-node-id",
+        "tag": "p",
+        "role": "",
+        "accessibleName": "\"…pls quote 4 ea P/N 3214552-2 (or -3) A",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(1)>div>p:nth(1)",
+        "boundingRegion": "518,534,428x19",
+        "classSignature": "w-full.min-w-0.break-words"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Confidence Score:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(3)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Confidence Score",
+        "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(3)>button",
+        "boundingRegion": "927,540,196x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Review Status:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(4)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Review Status",
+        "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(4)>button",
+        "boundingRegion": "1147,540,136x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:631",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "1 D5326001000100 2 EA 98% Confirmed Edit",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(0)",
+        "boundingRegion": "281,570,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "135:819",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)",
+        "boundingRegion": "440,340,560x562",
+        "classSignature": "flex.flex-col.gap-5"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:647",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Edit",
+        "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(0)>td:nth(5)>div>button",
+        "boundingRegion": "1346,582,49x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:648",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "2 3214552-2Email also mentions \"-3\" 4 EA",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(1)",
+        "boundingRegion": "281,625,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "135:849",
+        "idSource": "data-node-id",
+        "tag": "input",
+        "role": "",
+        "accessibleName": "Part Number *",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>form>div>div:nth(0)>input",
+        "boundingRegion": "464,624,512x45",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:647",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Edit",
+        "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(1)>td:nth(5)>div>button",
+        "boundingRegion": "1346,638,49x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:666",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "3 MS21042L3 50 EA 95% Confirmed Edit",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(2)",
+        "boundingRegion": "281,680,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "135:854",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Quantity *Required. Whole number, 1 or m",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>form>div>div:nth(1)>div:nth(0)",
+        "boundingRegion": "464,708,421x89",
+        "classSignature": "flex.flex-col.gap-[6px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:647",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Edit",
+        "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(2)>td:nth(5)>div>button",
+        "boundingRegion": "1346,693,49x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:683",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "4 NAS1149F0363P 100 EA 93% Confirmed Edi",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(3)",
+        "boundingRegion": "281,735,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "135:856",
+        "idSource": "data-node-id",
+        "tag": "input",
+        "role": "",
+        "accessibleName": "Quantity *",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>form>div>div:nth(1)>div:nth(0)>input",
+        "boundingRegion": "464,731,421x43",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:647",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Edit",
+        "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(3)>td:nth(5)>div>button",
+        "boundingRegion": "1346,748,49x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:700",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "5 2117-40-1Dash number unclear in email ",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(4)",
+        "boundingRegion": "281,790,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "135:867",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(1)",
+        "boundingRegion": "464,817,512x1",
+        "classSignature": "w-full.h-[1px].flex-shrink-0"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:647",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Edit",
+        "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(4)>td:nth(5)>div>button",
+        "boundingRegion": "1346,803,49x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:718",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "6 C20512000-3 2 EA 96% Confirmed Edit",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(5)",
+        "boundingRegion": "281,845,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "135:875",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Cancel",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>footer>div:nth(1)>button:nth(0)",
+        "boundingRegion": "765,838,82x40",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "135:647",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Edit",
+        "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(5)>td:nth(5)>div>button",
+        "boundingRegion": "1346,858,49x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "135:818",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+      },
+      "route": "/edit-line"
+    },
+    {
+      "category": "container-height-mismatch",
+      "severity": "warning",
+      "el": {
+        "id": "fallback:div:Edit Line  · Extracted value · Qty  · Fr:html>body>div",
+        "idSource": "fallback",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+        "domPath": "html>body>div",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": ""
+      },
+      "scrollHeight": 1251,
+      "clientHeight": 1241,
+      "route": "/edit-line"
+    },
+    {
+      "category": "container-height-mismatch",
+      "severity": "warning",
+      "el": {
+        "id": "fallback:div:Edit Line  · Extracted value · Qty  · Fr:html>body>div>div:nth(0)",
+        "idSource": "fallback",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+        "domPath": "html>body>div>div:nth(0)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "min-h-screen.grid.grid-cols-1"
+      },
+      "scrollHeight": 1251,
+      "clientHeight": 1241,
+      "route": "/edit-line"
+    },
+    {
+      "category": "container-height-mismatch",
+      "severity": "warning",
+      "el": {
+        "id": "135:501",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+        "domPath": "html>body>div>div:nth(0)>div",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "flex.flex-col.justify-center"
+      },
+      "scrollHeight": 1251,
+      "clientHeight": 1241,
+      "route": "/edit-line"
+    },
+    {
+      "category": "container-height-mismatch",
+      "severity": "warning",
+      "el": {
+        "id": "135:502",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "QUOTESatair Quote DeskSalesAnalyst Queue",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)",
+        "boundingRegion": "0,0,1440x1241",
+        "classSignature": "-z-10.flex.flex-row"
+      },
+      "scrollHeight": 1251,
+      "clientHeight": 1241,
+      "route": "/edit-line"
+    },
+    {
+      "category": "hidden-interactive-control",
+      "severity": "blocking",
+      "el": {
+        "id": "128:635",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "button",
+        "accessibleName": "Go to page null",
+        "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+        "boundingRegion": "0,0,0x0",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "visibility": "visible",
+      "display": "none",
+      "opacity": "1",
+      "route": "/part-resolution"
+    },
+    {
+      "category": "text-clipping",
+      "severity": "warning",
+      "el": {
+        "id": "fallback:td:Valve, Pressure Regulating, Bleed Air:div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(4)>td:nth(3)",
+        "idSource": "fallback",
+        "tag": "td",
+        "role": "",
+        "accessibleName": "Valve, Pressure Regulating, Bleed Air",
+        "domPath": "div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(4)>td:nth(3)",
+        "boundingRegion": "717,900,222x55",
+        "classSignature": "align-middle.overflow-hidden"
+      },
+      "scrollHeight": 54,
+      "clientHeight": 54,
+      "scrollWidth": 239,
+      "clientWidth": 222,
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:703;174:24908",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Discount Approvals",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>nav>button:nth(0)",
+        "boundingRegion": "12,186,223x38",
+        "classSignature": "flex.flex-row.gap-3"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:703;174:24912",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Customers",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>nav>button:nth(1)",
+        "boundingRegion": "12,226,223x40",
+        "classSignature": "flex.flex-row.gap-3"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:703;174:24921",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Reports",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>nav>button:nth(2)",
+        "boundingRegion": "12,311,223x40",
+        "classSignature": "flex.flex-row.gap-3"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:705;174:25928",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Updated 09 Dec 2026, 09:42 UTC",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>header>button",
+        "boundingRegion": "923,17,270x30",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1085",
+        "idSource": "data-node-id",
+        "tag": "h2",
+        "role": "",
+        "accessibleName": "Approved Alternates",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>header>div>h2",
+        "boundingRegion": "944,20,200x26",
+        "classSignature": "flex-shrink-0.w-fit.max-w-full"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:705;179:178",
+        "idSource": "data-node-id",
+        "tag": "img",
+        "role": "button",
+        "accessibleName": "bell",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>header>img",
+        "boundingRegion": "1206,14,36x36",
+        "classSignature": "cursor-pointer.flex-shrink-0.w-[36px]"
+      },
+      "obstructedBy": {
+        "id": "139:1084",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Approved AlternatesLine  ·",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>header>div",
+        "boundingRegion": "944,20,432x49",
+        "classSignature": "flex.flex-col.gap-1"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:705;179:184",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Profile menu",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>header>div:nth(2)>button",
+        "boundingRegion": "1267,15,32x34",
+        "classSignature": "flex.flex-row.justify-center"
+      },
+      "obstructedBy": {
+        "id": "139:1084",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "Approved AlternatesLine  ·",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>header>div",
+        "boundingRegion": "944,20,432x49",
+        "classSignature": "flex.flex-col.gap-1"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:708",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Analyst Queue",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>nav>button:nth(0)",
+        "boundingRegion": "280,96,90x19",
+        "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:710",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "RFQ-2026-04817",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>nav>button:nth(1)",
+        "boundingRegion": "396,96,107x19",
+        "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:712",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Part Resolution",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>nav>button:nth(2)",
+        "boundingRegion": "529,96,94x19",
+        "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:716",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Back to Extracted Lines",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>header>div>div:nth(0)>button",
+        "boundingRegion": "305,164,173x31",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:757",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Matched7Exact catalogue match",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>section>button:nth(0)",
+        "boundingRegion": "566,342,270x114",
+        "classSignature": "flex.flex-col.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:767",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Superseded3replaced by current part",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>section>button:nth(1)",
+        "boundingRegion": "852,342,270x114",
+        "classSignature": "flex.flex-col.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:777",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "No Match2Needs analyst review",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>section>button:nth(2)",
+        "boundingRegion": "1138,342,270x114",
+        "classSignature": "flex.flex-col.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:797",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "All10",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(0)",
+        "boundingRegion": "300,557,73x33",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:801",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "Matched5",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(1)",
+        "boundingRegion": "375,557,104x31",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:805",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "Superseded3",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(2)",
+        "boundingRegion": "481,557,125x31",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:809",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "tab",
+        "accessibleName": "No Match2",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(3)",
+        "boundingRegion": "608,557,110x31",
+        "classSignature": "flex.flex-row.gap-[6px]"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "I139:814;127:721",
+        "idSource": "data-node-id",
+        "tag": "input",
+        "role": "",
+        "accessibleName": "Search part number or description",
+        "domPath": "div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(1)>form>input",
+        "boundingRegion": "1174,550,217x43",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Line:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(0)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Line",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(0)>button",
+        "boundingRegion": "293,650,40x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Requested Part No.:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(1)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Requested Part No.",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(1)>button",
+        "boundingRegion": "357,650,180x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Quoted Part No.:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(2)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Quoted Part No.",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(2)>button",
+        "boundingRegion": "561,650,144x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "fallback:button:Match Status:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(5)>button",
+        "idSource": "fallback",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "Match Status",
+        "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(5)>button",
+        "boundingRegion": "1023,650,188x17",
+        "classSignature": "inline-flex.items-center.w-full"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:841",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "1 D5327101100000 D5327101100000 Bracket,",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(0)",
+        "boundingRegion": "281,680,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:860",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "View Alternates",
+        "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(0)>td:nth(6)>div>button",
+        "boundingRegion": "1235,692,148x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:861",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "2 ABS0367-030Superseded ABS0367-030ACurr",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(1)",
+        "boundingRegion": "281,735,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:860",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "View Alternates",
+        "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(1)>td:nth(6)>div>button",
+        "boundingRegion": "1235,748,148x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:883",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "3 NAS1149F0363P NAS1149F0363P Washer, Fl",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(2)",
+        "boundingRegion": "281,790,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:860",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "View Alternates",
+        "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(2)>td:nth(6)>div>button",
+        "boundingRegion": "1235,803,148x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:903",
+        "idSource": "data-node-id",
+        "tag": "tr",
+        "role": "",
+        "accessibleName": "4 D2917-55X-01 — Not found in Satair cat",
+        "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(3)",
+        "boundingRegion": "281,845,1126x55",
+        "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+      },
+      "obstructedBy": {
+        "id": "139:1081",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+        "boundingRegion": "0,0,1440x1431",
+        "classSignature": "max-w-[1440px].h-[1431px].absolute"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "modal-backdrop-covers-control",
+      "severity": "info",
+      "el": {
+        "id": "139:860",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "",
+        "accessibleName": "View Alternates",
+        "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(3)>td:nth(6)>div>button",
+        "boundingRegion": "1235,858,148x29",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "obstructedBy": {
+        "id": "139:1091",
+        "idSource": "data-node-id",
+        "tag": "div",
+        "role": "",
+        "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+        "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+        "boundingRegion": "920,90,520x1268",
+        "classSignature": "flex.flex-col.gap-4"
+      },
+      "route": "/alternates-panel"
+    },
+    {
+      "category": "hidden-interactive-control",
+      "severity": "blocking",
+      "el": {
+        "id": "128:635",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "button",
+        "accessibleName": "Go to page null",
+        "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+        "boundingRegion": "0,0,0x0",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "visibility": "visible",
+      "display": "none",
+      "opacity": "1",
+      "route": "/availability-pricing"
+    },
+    {
+      "category": "hidden-interactive-control",
+      "severity": "blocking",
+      "el": {
+        "id": "128:635",
+        "idSource": "data-node-id",
+        "tag": "button",
+        "role": "button",
+        "accessibleName": "Go to page null",
+        "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+        "boundingRegion": "0,0,0x0",
+        "classSignature": "flex.flex-row.gap-2"
+      },
+      "visibility": "visible",
+      "display": "none",
+      "opacity": "1",
+      "route": "/decision"
+    }
+  ],
+  "perRoute": [
+    {
+      "route": "/analyst-queue",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "hidden-interactive-control",
+          "severity": "blocking",
+          "el": {
+            "id": "128:635",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Go to page null",
+            "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+            "boundingRegion": "0,0,0x0",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "visibility": "visible",
+          "display": "none",
+          "opacity": "1"
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 192,
+      "interactiveCount": 25
+    },
+    {
+      "route": "/rfq-detail",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "hidden-interactive-control",
+          "severity": "blocking",
+          "el": {
+            "id": "128:635",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Go to page null",
+            "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+            "boundingRegion": "0,0,0x0",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "visibility": "visible",
+          "display": "none",
+          "opacity": "1"
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 192,
+      "interactiveCount": 25
+    },
+    {
+      "route": "/extracted-lines",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "hidden-interactive-control",
+          "severity": "blocking",
+          "el": {
+            "id": "128:635",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Go to page null",
+            "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+            "boundingRegion": "0,0,0x0",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "visibility": "visible",
+          "display": "none",
+          "opacity": "1"
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 192,
+      "interactiveCount": 25
+    },
+    {
+      "route": "/edit-line",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I135:503;174:24908",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Discount Approvals",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(0)>button:nth(0)",
+            "boundingRegion": "12,186,223x38",
+            "classSignature": "flex.flex-row.gap-3"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I135:503;174:24912",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Customers",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(0)>button:nth(1)",
+            "boundingRegion": "12,226,223x40",
+            "classSignature": "flex.flex-row.gap-3"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I135:503;174:24921",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Reports",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(0)>button:nth(2)",
+            "boundingRegion": "12,311,223x40",
+            "classSignature": "flex.flex-row.gap-3"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I135:505;174:25928",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Updated 09 Dec 2026, 09:42 UTC",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>header>button",
+            "boundingRegion": "923,17,270x30",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I135:505;179:178",
+            "idSource": "data-node-id",
+            "tag": "img",
+            "role": "button",
+            "accessibleName": "bell",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>header>img",
+            "boundingRegion": "1206,14,36x36",
+            "classSignature": "cursor-pointer.flex-shrink-0.w-[36px]"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I135:505;179:184",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Profile menu",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>header>div:nth(2)>button",
+            "boundingRegion": "1267,15,32x34",
+            "classSignature": "flex.flex-row.justify-center"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:508",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Analyst Queue",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>nav>button:nth(0)",
+            "boundingRegion": "280,96,90x19",
+            "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:510",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "RFQ-2026-04817",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>nav>button:nth(1)",
+            "boundingRegion": "396,96,107x19",
+            "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:512",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Extracted Lines",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>nav>button:nth(2)",
+            "boundingRegion": "529,96,96x19",
+            "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:516",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Back to RFQ Detail",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>header>div:nth(0)>div:nth(0)>button",
+            "boundingRegion": "280,139,139x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:527",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Part Resolution",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>header>div:nth(1)>button",
+            "boundingRegion": "1251,171,157x45",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:567",
+            "idSource": "data-node-id",
+            "tag": "img",
+            "role": "button",
+            "accessibleName": "alert",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(0)>div>section>div:nth(1)>img",
+            "boundingRegion": "963,312,34x34",
+            "classSignature": "flex-shrink-0.max-w-full.w-[34px]"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:595",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "All",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(1)>div:nth(0)>div>button:nth(0)",
+            "boundingRegion": "384,469,65x31",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:598",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "Needs Review (3)",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(1)>div:nth(0)>div>button:nth(1)",
+            "boundingRegion": "453,470,137x29",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "135:831",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Extracted value · Qty",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(0)>div:nth(0)",
+            "boundingRegion": "481,450,88x40",
+            "classSignature": "flex.flex-col.gap-[2px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:600",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "Confirmed (7)",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(1)>div:nth(0)>div>button:nth(2)",
+            "boundingRegion": "594,470,114x29",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "135:830",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Extracted value · Qty  ·",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(0)",
+            "boundingRegion": "481,450,478x40",
+            "classSignature": "flex.flex-row.justify-between"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Line:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(0)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Line",
+            "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(0)>button",
+            "boundingRegion": "293,540,64x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Part Number:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(1)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Part Number",
+            "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(1)>button",
+            "boundingRegion": "381,540,402x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "135:844",
+            "idSource": "data-node-id",
+            "tag": "p",
+            "role": "",
+            "accessibleName": "\"…pls quote 4 ea P/N 3214552-2 (or -3) A",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(1)>div>p:nth(1)",
+            "boundingRegion": "518,534,428x19",
+            "classSignature": "w-full.min-w-0.break-words"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Quantity:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(2)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Quantity",
+            "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(2)>button",
+            "boundingRegion": "807,540,96x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "135:844",
+            "idSource": "data-node-id",
+            "tag": "p",
+            "role": "",
+            "accessibleName": "\"…pls quote 4 ea P/N 3214552-2 (or -3) A",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(0)>div:nth(1)>div>p:nth(1)",
+            "boundingRegion": "518,534,428x19",
+            "classSignature": "w-full.min-w-0.break-words"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Confidence Score:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(3)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Confidence Score",
+            "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(3)>button",
+            "boundingRegion": "927,540,196x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Review Status:div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(4)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Review Status",
+            "domPath": "div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>thead>tr>th:nth(4)>button",
+            "boundingRegion": "1147,540,136x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:631",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "1 D5326001000100 2 EA 98% Confirmed Edit",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(0)",
+            "boundingRegion": "281,570,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "135:819",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)",
+            "boundingRegion": "440,340,560x562",
+            "classSignature": "flex.flex-col.gap-5"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:647",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Edit",
+            "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(0)>td:nth(5)>div>button",
+            "boundingRegion": "1346,582,49x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:648",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "2 3214552-2Email also mentions \"-3\" 4 EA",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(1)",
+            "boundingRegion": "281,625,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "135:849",
+            "idSource": "data-node-id",
+            "tag": "input",
+            "role": "",
+            "accessibleName": "Part Number *",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>form>div>div:nth(0)>input",
+            "boundingRegion": "464,624,512x45",
+            "classSignature": "flex.flex-row.gap-2"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:647",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Edit",
+            "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(1)>td:nth(5)>div>button",
+            "boundingRegion": "1346,638,49x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:666",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "3 MS21042L3 50 EA 95% Confirmed Edit",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(2)",
+            "boundingRegion": "281,680,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "135:854",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Quantity *Required. Whole number, 1 or m",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>form>div>div:nth(1)>div:nth(0)",
+            "boundingRegion": "464,708,421x89",
+            "classSignature": "flex.flex-col.gap-[6px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:647",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Edit",
+            "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(2)>td:nth(5)>div>button",
+            "boundingRegion": "1346,693,49x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:683",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "4 NAS1149F0363P 100 EA 93% Confirmed Edi",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(3)",
+            "boundingRegion": "281,735,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "135:856",
+            "idSource": "data-node-id",
+            "tag": "input",
+            "role": "",
+            "accessibleName": "Quantity *",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>form>div>div:nth(1)>div:nth(0)>input",
+            "boundingRegion": "464,731,421x43",
+            "classSignature": "flex.flex-row.gap-2"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:647",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Edit",
+            "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(3)>td:nth(5)>div>button",
+            "boundingRegion": "1346,748,49x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:700",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "5 2117-40-1Dash number unclear in email ",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(4)",
+            "boundingRegion": "281,790,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "135:867",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div:nth(1)",
+            "boundingRegion": "464,817,512x1",
+            "classSignature": "w-full.h-[1px].flex-shrink-0"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:647",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Edit",
+            "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(4)>td:nth(5)>div>button",
+            "boundingRegion": "1346,803,49x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:718",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "6 C20512000-3 2 EA 96% Confirmed Edit",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(5)",
+            "boundingRegion": "281,845,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "135:875",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Cancel",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>footer>div:nth(1)>button:nth(0)",
+            "boundingRegion": "765,838,82x40",
+            "classSignature": "flex.flex-row.gap-2"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "135:647",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Edit",
+            "domPath": "div>div:nth(1)>div:nth(1)>div>div:nth(2)>div:nth(0)>table>tbody>tr:nth(5)>td:nth(5)>div>button",
+            "boundingRegion": "1346,858,49x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "135:818",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.max-w-[1440px].h-[1241px]"
+          }
+        },
+        {
+          "category": "container-height-mismatch",
+          "severity": "warning",
+          "el": {
+            "id": "fallback:div:Edit Line  · Extracted value · Qty  · Fr:html>body>div",
+            "idSource": "fallback",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+            "domPath": "html>body>div",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": ""
+          },
+          "scrollHeight": 1251,
+          "clientHeight": 1241
+        },
+        {
+          "category": "container-height-mismatch",
+          "severity": "warning",
+          "el": {
+            "id": "fallback:div:Edit Line  · Extracted value · Qty  · Fr:html>body>div>div:nth(0)",
+            "idSource": "fallback",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+            "domPath": "html>body>div>div:nth(0)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "min-h-screen.grid.grid-cols-1"
+          },
+          "scrollHeight": 1251,
+          "clientHeight": 1241
+        },
+        {
+          "category": "container-height-mismatch",
+          "severity": "warning",
+          "el": {
+            "id": "135:501",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Edit Line  · Extracted value · Qty  · Fr",
+            "domPath": "html>body>div>div:nth(0)>div",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "flex.flex-col.justify-center"
+          },
+          "scrollHeight": 1251,
+          "clientHeight": 1241
+        },
+        {
+          "category": "container-height-mismatch",
+          "severity": "warning",
+          "el": {
+            "id": "135:502",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "QUOTESatair Quote DeskSalesAnalyst Queue",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)",
+            "boundingRegion": "0,0,1440x1241",
+            "classSignature": "-z-10.flex.flex-row"
+          },
+          "scrollHeight": 1251,
+          "clientHeight": 1241
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 511,
+      "interactiveCount": 50
+    },
+    {
+      "route": "/part-resolution",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "hidden-interactive-control",
+          "severity": "blocking",
+          "el": {
+            "id": "128:635",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Go to page null",
+            "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+            "boundingRegion": "0,0,0x0",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "visibility": "visible",
+          "display": "none",
+          "opacity": "1"
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 192,
+      "interactiveCount": 25
+    },
+    {
+      "route": "/alternates-panel",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "text-clipping",
+          "severity": "warning",
+          "el": {
+            "id": "fallback:td:Valve, Pressure Regulating, Bleed Air:div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(4)>td:nth(3)",
+            "idSource": "fallback",
+            "tag": "td",
+            "role": "",
+            "accessibleName": "Valve, Pressure Regulating, Bleed Air",
+            "domPath": "div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(4)>td:nth(3)",
+            "boundingRegion": "717,900,222x55",
+            "classSignature": "align-middle.overflow-hidden"
+          },
+          "scrollHeight": 54,
+          "clientHeight": 54,
+          "scrollWidth": 239,
+          "clientWidth": 222
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:703;174:24908",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Discount Approvals",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>nav>button:nth(0)",
+            "boundingRegion": "12,186,223x38",
+            "classSignature": "flex.flex-row.gap-3"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:703;174:24912",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Customers",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>nav>button:nth(1)",
+            "boundingRegion": "12,226,223x40",
+            "classSignature": "flex.flex-row.gap-3"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:703;174:24921",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Reports",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>nav>button:nth(2)",
+            "boundingRegion": "12,311,223x40",
+            "classSignature": "flex.flex-row.gap-3"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:705;174:25928",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Updated 09 Dec 2026, 09:42 UTC",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>header>button",
+            "boundingRegion": "923,17,270x30",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1085",
+            "idSource": "data-node-id",
+            "tag": "h2",
+            "role": "",
+            "accessibleName": "Approved Alternates",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>header>div>h2",
+            "boundingRegion": "944,20,200x26",
+            "classSignature": "flex-shrink-0.w-fit.max-w-full"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:705;179:178",
+            "idSource": "data-node-id",
+            "tag": "img",
+            "role": "button",
+            "accessibleName": "bell",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>header>img",
+            "boundingRegion": "1206,14,36x36",
+            "classSignature": "cursor-pointer.flex-shrink-0.w-[36px]"
+          },
+          "obstructedBy": {
+            "id": "139:1084",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Approved AlternatesLine  ·",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>header>div",
+            "boundingRegion": "944,20,432x49",
+            "classSignature": "flex.flex-col.gap-1"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:705;179:184",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Profile menu",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>header>div:nth(2)>button",
+            "boundingRegion": "1267,15,32x34",
+            "classSignature": "flex.flex-row.justify-center"
+          },
+          "obstructedBy": {
+            "id": "139:1084",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "Approved AlternatesLine  ·",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>header>div",
+            "boundingRegion": "944,20,432x49",
+            "classSignature": "flex.flex-col.gap-1"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:708",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Analyst Queue",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>nav>button:nth(0)",
+            "boundingRegion": "280,96,90x19",
+            "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:710",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "RFQ-2026-04817",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>nav>button:nth(1)",
+            "boundingRegion": "396,96,107x19",
+            "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:712",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Part Resolution",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>nav>button:nth(2)",
+            "boundingRegion": "529,96,94x19",
+            "classSignature": "xl:whitespace-nowrap.min-w-0.break-words"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:716",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Back to Extracted Lines",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>header>div>div:nth(0)>button",
+            "boundingRegion": "305,164,173x31",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:757",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Matched7Exact catalogue match",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>section>button:nth(0)",
+            "boundingRegion": "566,342,270x114",
+            "classSignature": "flex.flex-col.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:767",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Superseded3replaced by current part",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>section>button:nth(1)",
+            "boundingRegion": "852,342,270x114",
+            "classSignature": "flex.flex-col.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:777",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "No Match2Needs analyst review",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(1)>div>div>section>button:nth(2)",
+            "boundingRegion": "1138,342,270x114",
+            "classSignature": "flex.flex-col.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:797",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "All10",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(0)",
+            "boundingRegion": "300,557,73x33",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:801",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "Matched5",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(1)",
+            "boundingRegion": "375,557,104x31",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:805",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "Superseded3",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(2)",
+            "boundingRegion": "481,557,125x31",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:809",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "tab",
+            "accessibleName": "No Match2",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(0)>div>div>button:nth(3)",
+            "boundingRegion": "608,557,110x31",
+            "classSignature": "flex.flex-row.gap-[6px]"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "I139:814;127:721",
+            "idSource": "data-node-id",
+            "tag": "input",
+            "role": "",
+            "accessibleName": "Search part number or description",
+            "domPath": "div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(0)>div:nth(1)>div:nth(1)>form>input",
+            "boundingRegion": "1174,550,217x43",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Line:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(0)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Line",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(0)>button",
+            "boundingRegion": "293,650,40x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Requested Part No.:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(1)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Requested Part No.",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(1)>button",
+            "boundingRegion": "357,650,180x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Quoted Part No.:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(2)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Quoted Part No.",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(2)>button",
+            "boundingRegion": "561,650,144x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "fallback:button:Match Status:div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(5)>button",
+            "idSource": "fallback",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "Match Status",
+            "domPath": "div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>thead>tr>th:nth(5)>button",
+            "boundingRegion": "1023,650,188x17",
+            "classSignature": "inline-flex.items-center.w-full"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:841",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "1 D5327101100000 D5327101100000 Bracket,",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(0)",
+            "boundingRegion": "281,680,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:860",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "View Alternates",
+            "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(0)>td:nth(6)>div>button",
+            "boundingRegion": "1235,692,148x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:861",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "2 ABS0367-030Superseded ABS0367-030ACurr",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(1)",
+            "boundingRegion": "281,735,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:860",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "View Alternates",
+            "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(1)>td:nth(6)>div>button",
+            "boundingRegion": "1235,748,148x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:883",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "3 NAS1149F0363P NAS1149F0363P Washer, Fl",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(2)",
+            "boundingRegion": "281,790,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:860",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "View Alternates",
+            "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(2)>td:nth(6)>div>button",
+            "boundingRegion": "1235,803,148x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:903",
+            "idSource": "data-node-id",
+            "tag": "tr",
+            "role": "",
+            "accessibleName": "4 D2917-55X-01 — Not found in Satair cat",
+            "domPath": "body>div>div:nth(0)>div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(3)",
+            "boundingRegion": "281,845,1126x55",
+            "classSignature": "cursor-pointer.hover:bg-black/[0.03].focus-visible:outline"
+          },
+          "obstructedBy": {
+            "id": "139:1081",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(2)",
+            "boundingRegion": "0,0,1440x1431",
+            "classSignature": "max-w-[1440px].h-[1431px].absolute"
+          }
+        },
+        {
+          "category": "modal-backdrop-covers-control",
+          "severity": "info",
+          "el": {
+            "id": "139:860",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "",
+            "accessibleName": "View Alternates",
+            "domPath": "div>div:nth(1)>div>div>div:nth(0)>div:nth(1)>table>tbody>tr:nth(3)>td:nth(6)>div>button",
+            "boundingRegion": "1235,858,148x29",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "obstructedBy": {
+            "id": "139:1091",
+            "idSource": "data-node-id",
+            "tag": "div",
+            "role": "",
+            "accessibleName": "RequestedQuotedQty 1 · Fleet-approved al",
+            "domPath": "html>body>div>div:nth(0)>div>div:nth(0)>div",
+            "boundingRegion": "920,90,520x1268",
+            "classSignature": "flex.flex-col.gap-4"
+          }
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 425,
+      "interactiveCount": 44
+    },
+    {
+      "route": "/availability-pricing",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "hidden-interactive-control",
+          "severity": "blocking",
+          "el": {
+            "id": "128:635",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Go to page null",
+            "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+            "boundingRegion": "0,0,0x0",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "visibility": "visible",
+          "display": "none",
+          "opacity": "1"
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 192,
+      "interactiveCount": 25
+    },
+    {
+      "route": "/discount-approvals",
+      "pageErrors": [],
+      "findings": [],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 170,
+      "interactiveCount": 24
+    },
+    {
+      "route": "/decision",
+      "pageErrors": [],
+      "findings": [
+        {
+          "category": "hidden-interactive-control",
+          "severity": "blocking",
+          "el": {
+            "id": "128:635",
+            "idSource": "data-node-id",
+            "tag": "button",
+            "role": "button",
+            "accessibleName": "Go to page null",
+            "domPath": "html>body>div>div:nth(0)>div>div>div>div:nth(1)>div:nth(2)>div:nth(1)>button:nth(1)",
+            "boundingRegion": "0,0,0x0",
+            "classSignature": "flex.flex-row.gap-2"
+          },
+          "visibility": "visible",
+          "display": "none",
+          "opacity": "1"
+        }
+      ],
+      "pageOverflowX": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "elementCount": 192,
+      "interactiveCount": 25
+    }
+  ]
+}

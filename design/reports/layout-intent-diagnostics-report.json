@@ -1,0 +1,206 @@
+[
+  {
+    "screen": "01 · Analyst Queue",
+    "route": "/analyst-queue",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "128:55",
+        "detail": "Node \"128:55\" claims scroll axis \"y\", but ancestor \"128:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "128:166",
+        "detail": "Node \"128:166\" claims scroll axis \"y\", but ancestor \"128:55\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "128:166",
+        "detail": "Node \"128:166\" claims scroll axis \"y\", but ancestor \"128:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "02 · RFQ Detail",
+    "route": "/rfq-detail",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:55",
+        "detail": "Node \"131:55\" claims scroll axis \"y\", but ancestor \"131:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:101",
+        "detail": "Node \"131:101\" claims scroll axis \"y\", but ancestor \"131:55\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:101",
+        "detail": "Node \"131:101\" claims scroll axis \"y\", but ancestor \"131:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:164",
+        "detail": "Node \"131:164\" claims scroll axis \"y\", but ancestor \"131:55\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:164",
+        "detail": "Node \"131:164\" claims scroll axis \"y\", but ancestor \"131:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:233",
+        "detail": "Node \"131:233\" claims scroll axis \"y\", but ancestor \"131:164\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:233",
+        "detail": "Node \"131:233\" claims scroll axis \"y\", but ancestor \"131:55\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:233",
+        "detail": "Node \"131:233\" claims scroll axis \"y\", but ancestor \"131:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:236",
+        "detail": "Node \"131:236\" claims scroll axis \"y\", but ancestor \"131:233\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:236",
+        "detail": "Node \"131:236\" claims scroll axis \"y\", but ancestor \"131:164\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:236",
+        "detail": "Node \"131:236\" claims scroll axis \"y\", but ancestor \"131:55\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "131:236",
+        "detail": "Node \"131:236\" claims scroll axis \"y\", but ancestor \"131:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "03 · Extracted Lines",
+    "route": "/extracted-lines",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "135:55",
+        "detail": "Node \"135:55\" claims scroll axis \"y\", but ancestor \"135:2\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "03 · Edit Line",
+    "route": "/edit-line",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "135:506",
+        "detail": "Node \"135:506\" claims scroll axis \"y\", but ancestor \"135:501\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "04 · Part Resolution",
+    "route": "/part-resolution",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:195",
+        "detail": "Node \"139:195\" claims scroll axis \"y\", but ancestor \"139:142\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:294",
+        "detail": "Node \"139:294\" claims scroll axis \"y\", but ancestor \"139:195\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:294",
+        "detail": "Node \"139:294\" claims scroll axis \"y\", but ancestor \"139:142\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:297",
+        "detail": "Node \"139:297\" claims scroll axis \"y\", but ancestor \"139:294\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:297",
+        "detail": "Node \"139:297\" claims scroll axis \"y\", but ancestor \"139:195\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:297",
+        "detail": "Node \"139:297\" claims scroll axis \"y\", but ancestor \"139:142\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "04 · Alternates Panel",
+    "route": "/alternates-panel",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:1091",
+        "detail": "Node \"139:1091\" claims scroll axis \"y\", but ancestor \"139:701\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "139:706",
+        "detail": "Node \"139:706\" claims scroll axis \"y\", but ancestor \"139:701\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "05 · Availability & Pricing",
+    "route": "/availability-pricing",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "176:992",
+        "detail": "Node \"176:992\" claims scroll axis \"y\", but ancestor \"176:941\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "06 · Discount Approvals",
+    "route": "/discount-approvals",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "180:197",
+        "detail": "Node \"180:197\" claims scroll axis \"y\", but ancestor \"180:142\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "180:290",
+        "detail": "Node \"180:290\" claims scroll axis \"y\", but ancestor \"180:197\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      },
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "180:290",
+        "detail": "Node \"180:290\" claims scroll axis \"y\", but ancestor \"180:142\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  },
+  {
+    "screen": "06 · Decision",
+    "route": "/decision",
+    "diagnostics": [
+      {
+        "type": "duplicate-scroll-owner",
+        "nodeId": "180:961",
+        "detail": "Node \"180:961\" claims scroll axis \"y\", but ancestor \"180:631\" already independently claims scroll axis \"y\" for the same subtree — exactly one owner per axis is required."
+      }
+    ]
+  }
+]

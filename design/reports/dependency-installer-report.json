@@ -1,0 +1,52 @@
+{
+  "status": "success",
+  "timestamp": "2026-12-10T16:31:15.491Z",
+  "location": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "framework": "react",
+  "conflictsDetected": 2,
+  "conflicts": [
+    {
+      "name": "tailwindcss-v3-v4",
+      "issue": "Both tailwindcss v3 and @tailwindcss/vite v4 present",
+      "packages": [
+        "tailwindcss",
+        "@tailwindcss/vite"
+      ]
+    },
+    {
+      "name": "react-version-mismatch",
+      "issue": "Multiple React-related packages detected",
+      "packages": [
+        "@tanstack/react-query@^5.104.1",
+        "react@^19.3.0",
+        "react-dom@^19.3.0",
+        "react-i18next@^14.0.0",
+        "react-router-dom@^7.18.4",
+        "swagger-ui-react@^5.0.0",
+        "@testing-library/react@^16.3.3",
+        "@types/react@^19.3.0",
+        "@types/react-dom@^19.3.0",
+        "@types/swagger-ui-react@^5.18.0",
+        "@vitejs/plugin-react@^6.3.0"
+      ]
+    }
+  ],
+  "conflictsFixed": 3,
+  "fixes": [
+    "tailwindcss v3 removed (keeping @tailwindcss/vite v4)",
+    "tailwindcss v4 (^4.3.5) added as direct devDependency so it hoists alongside @tailwindcss/vite",
+    "React version compatibility flagged (npm will resolve)"
+  ],
+  "npmCommand": "npm install --legacy-peer-deps",
+  "usedLegacyPeerDeps": true,
+  "installSuccess": true,
+  "packageCount": 311,
+  "criticalDependencies": [
+    "react",
+    "react-dom",
+    "vite",
+    "@tailwindcss/vite",
+    "typescript",
+    "react-router-dom"
+  ]
+}

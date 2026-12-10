@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-10T16:30:21.850Z",
+    "screens": 9,
+    "edges": 35,
+    "codeRoutesFound": 11,
+    "totalFindings": 0,
+    "failures": 0,
+    "warnings": 0,
+    "info": 0,
+    "passed": true
+  },
+  "findings": []
+}

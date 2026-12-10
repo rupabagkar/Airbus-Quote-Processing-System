@@ -1,0 +1,629 @@
+{
+  "projectDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "repairsApplied": 0,
+  "repairs": [],
+  "unrepairableCount": 124,
+  "unrepairable": [
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:2",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:3",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "I128:3;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:40",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "I128:41;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:71",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:79",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:92",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:105",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:166",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/analyst-queue",
+      "nodeId": "128:203",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:2",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:3",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "I128:3;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:40",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "I128:41;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:71",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:79",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:92",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:105",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:166",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/rfq-detail",
+      "nodeId": "128:203",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:2",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:3",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "I128:3;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:40",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "I128:41;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:71",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:79",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:92",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:105",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:166",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/extracted-lines",
+      "nodeId": "128:203",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:501",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:820",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:830",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:831",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:861",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:868",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:502",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:503",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "I135:503;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:504",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "I135:505;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:513",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:563",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:569",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:575",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:582",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:586",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:591",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:609",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:652",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:652",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:652",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/edit-line",
+      "nodeId": "135:804",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:2",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:3",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "I128:3;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:40",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "I128:41;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:71",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:79",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:92",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:105",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:166",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/part-resolution",
+      "nodeId": "128:203",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:701",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1082",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1094",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1099",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1112",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1116",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:702",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:703",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "I139:703;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:704",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "I139:705;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:714",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:748",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:758",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:768",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:778",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:787",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:792",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:796",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:845",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:850",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:845",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:850",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1061",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1070",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/alternates-panel",
+      "nodeId": "139:1075",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:2",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:3",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "I128:3;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:40",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "I128:41;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:71",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:79",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:92",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:105",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:166",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/availability-pricing",
+      "nodeId": "128:203",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:142",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:143",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "I180:143;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:182",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "I180:183;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:219",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:263",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:290",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/discount-approvals",
+      "nodeId": "180:610",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:2",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:3",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "I128:3;174:24484",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:40",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "I128:41;179:186",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:71",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:79",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:92",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:105",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:166",
+      "reason": "SPACING_REPAIR: source tag not found"
+    },
+    {
+      "route": "/decision",
+      "nodeId": "128:203",
+      "reason": "SPACING_REPAIR: source tag not found"
+    }
+  ],
+  "status": "completed"
+}

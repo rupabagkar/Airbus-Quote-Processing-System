@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="2" failures="0" skipped="0" time="132.44">
+  <testsuite name="SemanticFusionAgent" tests="2" failures="0" skipped="0">
+    <testcase name="design-ir-exists" classname="SemanticFusionAgent.design-ir-exists">
+    </testcase>
+    <testcase name="semantic-fusion-all-screens-tagged" classname="SemanticFusionAgent.semantic-fusion-all-screens-tagged">
+    </testcase>
+  </testsuite>
+</testsuites>

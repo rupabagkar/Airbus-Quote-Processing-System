@@ -1,0 +1,1018 @@
+{
+  "RfqsService.getRfqIdLinesLineIdAlternates": {
+    "example": {
+      "partNumber": "3291238-5",
+      "description": "Valve, Pressure Regulating, Bleed Air (Mod B)",
+      "approvalReference": "Airbus SB A320-36-1078",
+      "approvedForFleet": true
+    },
+    "answer": {
+      "lineId": "LN-1",
+      "customerCode": "SKY01",
+      "fleet": "A320ceo",
+      "alternates": [
+        {
+          "partNumber": "C20195000-2",
+          "description": "Brake assembly (carbon)",
+          "approvalReference": "IPC 32-42-27",
+          "approvedForFleet": true
+        }
+      ]
+    }
+  },
+  "RfqsService.getRfqIdPartResolution": {
+    "example": {
+      "lineId": "Sample Line Id",
+      "lineNumber": 1,
+      "requestedPartNumber": "Sample Requested Part Number",
+      "quotedPartNumber": "Sample Quoted Part Number",
+      "description": "Sample Description",
+      "matchStatus": "✓",
+      "supersededBy": "Sample Superseded By"
+    },
+    "answer": {
+      "rfqId": "RFQ-20261208-00417",
+      "lines": [
+        {
+          "lineId": "LN-1",
+          "lineNumber": 1,
+          "requestedPartNumber": "C20195000",
+          "quotedPartNumber": "C20195000",
+          "description": "Brake assembly",
+          "matchStatus": "Matched",
+          "supersededBy": null
+        },
+        {
+          "lineId": "LN-2",
+          "lineNumber": 2,
+          "requestedPartNumber": "D23189000-7",
+          "quotedPartNumber": "D23189000-9",
+          "description": "Wheel bearing",
+          "matchStatus": "Superseded",
+          "supersededBy": "D23189000-9"
+        },
+        {
+          "lineId": "LN-3",
+          "lineNumber": 3,
+          "requestedPartNumber": "XX-11022",
+          "quotedPartNumber": null,
+          "description": null,
+          "matchStatus": "No Match",
+          "supersededBy": null
+        }
+      ]
+    }
+  },
+  "RfqsService.postRfqIdAogAcknowledgement": {
+    "action": {
+      "table": "rfqs",
+      "keyField": "rfqId",
+      "action": "aog-acknowledgement",
+      "allowed": [
+        "acknowledgedBy",
+        "priorityHandlingStarted"
+      ],
+      "answer": [
+        "rfqId",
+        "state",
+        "acknowledgedAt",
+        "acknowledgedBy",
+        "withinTarget"
+      ],
+      "now": [
+        "acknowledgedAt"
+      ],
+      "actors": [],
+      "status": {
+        "fields": [
+          "state"
+        ],
+        "choiceField": null,
+        "map": {},
+        "fixed": "Acknowledged",
+        "listed": true
+      },
+      "window": {
+        "field": "withinTarget",
+        "ms": 900000,
+        "start": [
+          "timerStartedAt",
+          "receivedAt"
+        ]
+      }
+    },
+    "sample": {
+      "rfqId": "RFQ-20261208-00417",
+      "channel": "SharedMailbox",
+      "receivedAt": "2026-12-08T08:42:10Z",
+      "senderEmail": "spares.buyer@skyline-airways.example",
+      "subject": "RFQ - A320 brake assemblies",
+      "body": "Please quote 4 x P/N C20195000 for delivery to TLS.",
+      "status": "Captured",
+      "readableAttachments": true,
+      "attachments": [
+        {
+          "attachmentId": "ATT-77120",
+          "fileName": "RFQ-SKY-88213.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 248331,
+          "readable": true
+        }
+      ]
+    },
+    "types": {
+      "acknowledgedBy": "string",
+      "priorityHandlingStarted": "boolean"
+    }
+  },
+  "RfqsService.get": {
+    "mock": [
+      {
+        "rfqId": "RFQ-2026-04790",
+        "priority": "Routine",
+        "aogIndicator": "Subject contains 'AOG'",
+        "classification": "RFQ",
+        "customerName": "Qatar Airways Technics",
+        "subject": "RFQ: seals and O-rings kit, A350 fleet",
+        "channel": "Mailbox",
+        "receivedAt": "07:05 UTC",
+        "status": "In Progress"
+      },
+      {
+        "rfqId": "RFQ-2026-04798",
+        "priority": "Routine",
+        "aogIndicator": null,
+        "classification": "Follow-up",
+        "customerName": "Iberia Maintenance",
+        "subject": "Quote request – cabin lighting units (12 pcs)",
+        "channel": "CustomerPortal",
+        "receivedAt": "07:51 UTC",
+        "status": "New"
+      },
+      {
+        "rfqId": "RFQ-2026-04803",
+        "priority": "Routine",
+        "aogIndicator": "",
+        "classification": "Non-RFQ",
+        "customerName": "SAS Technical Services",
+        "subject": "Price & availability: P/N 201587001, 201587002",
+        "channel": "Mailbox",
+        "receivedAt": "08:14 UTC",
+        "status": "Needs Review"
+      },
+      {
+        "rfqId": "RFQ-2026-04806",
+        "priority": "Routine",
+        "aogIndicator": "",
+        "classification": "RFQ",
+        "customerName": "Swiss AviationTraining",
+        "subject": "A220 spares – quarterly stock replenishment",
+        "channel": "CustomerPortal",
+        "receivedAt": "08:47 UTC",
+        "status": "Held"
+      },
+      {
+        "rfqId": "RFQ-2026-04809",
+        "priority": "Routine",
+        "aogIndicator": "",
+        "classification": "Follow-up",
+        "customerName": "Wizz Air Technical",
+        "subject": "RFQ wheel and tyre assemblies",
+        "channel": "Mailbox",
+        "receivedAt": "09:02 UTC",
+        "status": "New"
+      },
+      {
+        "rfqId": "RFQ-20261208-00421",
+        "priority": "AOG",
+        "aogIndicator": "Subject contains 'AOG'",
+        "classification": "RFQ",
+        "customerName": "Skyline Airways",
+        "subject": "AOG - hydraulic pump quote needed",
+        "channel": "CustomerPortal",
+        "receivedAt": "2026-12-08T08:55:03Z",
+        "status": "Captured"
+      }
+    ],
+    "collectionKey": "items",
+    "siblings": {
+      "page": 1,
+      "pageSize": 25,
+      "totalCount": 38
+    },
+    "mockSiblings": {
+      "page": 1,
+      "pageSize": 25,
+      "totalCount": 6
+    },
+    "storyFilters": [
+      {
+        "param": "classification",
+        "values": {
+          "all": {
+            "all": true
+          },
+          "rfq": {
+            "field": "classification",
+            "stems": [
+              "rfq"
+            ],
+            "not": [
+              [
+                "non",
+                "rfq"
+              ]
+            ]
+          },
+          "follow-up": {
+            "field": "classification",
+            "stems": [
+              "follow",
+              "up"
+            ]
+          },
+          "non-rfq": {
+            "field": "classification",
+            "stems": [
+              "non",
+              "rfq"
+            ]
+          },
+          "follow up": {
+            "field": "classification",
+            "stems": [
+              "follow",
+              "up"
+            ]
+          },
+          "follow_up": {
+            "field": "classification",
+            "stems": [
+              "follow",
+              "up"
+            ]
+          },
+          "followup": {
+            "field": "classification",
+            "stems": [
+              "follow",
+              "up"
+            ]
+          },
+          "non rfq": {
+            "field": "classification",
+            "stems": [
+              "non",
+              "rfq"
+            ]
+          },
+          "non_rfq": {
+            "field": "classification",
+            "stems": [
+              "non",
+              "rfq"
+            ]
+          },
+          "nonrfq": {
+            "field": "classification",
+            "stems": [
+              "non",
+              "rfq"
+            ]
+          }
+        }
+      }
+    ],
+    "filterParams": [
+      "classification"
+    ],
+    "queryKeys": [
+      "search",
+      "priority"
+    ],
+    "searchKeys": [
+      "search"
+    ],
+    "listQuery": {
+      "size": "pageSize",
+      "page": "page",
+      "base": 1,
+      "sortBy": "sortBy",
+      "sortOrder": "sortOrder"
+    }
+  },
+  "RfqsService.getRfqIdLines": {
+    "answer": {
+      "rfqId": "RFQ-20261208-00417",
+      "customer": {
+        "name": "Skyline Airways",
+        "customerCode": "SKY01",
+        "confidenceScore": 0.97
+      },
+      "reviewThreshold": 0.8,
+      "lines": [
+        {
+          "lineId": "LN-1",
+          "lineNumber": 1,
+          "partNumber": "C20195000",
+          "quantity": 4,
+          "confidenceScore": 0.93,
+          "reviewStatus": "Confirmed"
+        },
+        {
+          "lineId": "LN-2",
+          "lineNumber": 2,
+          "partNumber": "D23189000-7",
+          "quantity": 2,
+          "confidenceScore": 0.61,
+          "reviewStatus": "Needs Review"
+        }
+      ]
+    },
+    "sampleRows": [
+      {
+        "lineId": "LN-1",
+        "lineNumber": 1,
+        "partNumber": "C20195000",
+        "quantity": 4,
+        "confidenceScore": 0.93,
+        "reviewStatus": "Confirmed"
+      },
+      {
+        "lineId": "LN-2",
+        "lineNumber": 2,
+        "partNumber": "D23189000-7",
+        "quantity": 2,
+        "confidenceScore": 0.61,
+        "reviewStatus": "Needs Review"
+      }
+    ]
+  },
+  "RfqsService.putRfqIdLinesLineId": {
+    "allowed": [
+      "partNumber",
+      "quantity",
+      "reviewStatus"
+    ],
+    "shown": {},
+    "types": {
+      "partNumber": "string",
+      "quantity": "number",
+      "reviewStatus": "string"
+    },
+    "rules": [
+      {
+        "name": "partNumber",
+        "label": "Part Number",
+        "checks": [
+          {
+            "type": "required",
+            "value": null
+          },
+          {
+            "type": "maxLength",
+            "value": 40
+          }
+        ],
+        "base": "string"
+      },
+      {
+        "name": "quantity",
+        "label": "Quantity",
+        "checks": [
+          {
+            "type": "required",
+            "value": null
+          }
+        ],
+        "base": "any"
+      }
+    ],
+    "sampleRows": [
+      {
+        "lineId": "LN-1",
+        "lineNumber": 1,
+        "partNumber": "C20195000",
+        "quantity": 4,
+        "confidenceScore": 0.93,
+        "reviewStatus": "Confirmed"
+      },
+      {
+        "lineId": "LN-2",
+        "lineNumber": 2,
+        "partNumber": "D23189000-7",
+        "quantity": 2,
+        "confidenceScore": 0.61,
+        "reviewStatus": "Needs Review"
+      }
+    ]
+  },
+  "RfqsService.getRfqIdAvailabilityPricing": {
+    "example": {
+      "lineId": "Sample Line Id",
+      "lineNumber": 1,
+      "quotedPartNumber": "Sample Quoted Part Number",
+      "warehouse": "Sample Warehouse",
+      "conditionCode": "Sample Condition Code",
+      "availableQuantity": 1,
+      "leadTimeDays": 1,
+      "priceSource": "All",
+      "contractReference": "Sample Contract Reference",
+      "unitPrice": 1,
+      "discountStatus": "Sample Discount Status"
+    },
+    "answer": {
+      "rfqId": "RFQ-20261208-00417",
+      "currency": "USD",
+      "lines": [
+        {
+          "lineId": "LN-1",
+          "lineNumber": 1,
+          "quotedPartNumber": "C20195000",
+          "warehouse": "TLS",
+          "conditionCode": "NE",
+          "availableQuantity": 6,
+          "leadTimeDays": 2,
+          "priceSource": "Contract",
+          "contractReference": "CTR-SKY-2026",
+          "unitPrice": 18450,
+          "discountStatus": null
+        },
+        {
+          "lineId": "LN-2",
+          "lineNumber": 2,
+          "quotedPartNumber": "D23189000-9",
+          "warehouse": "HAM",
+          "conditionCode": "OH",
+          "availableQuantity": 0,
+          "leadTimeDays": 21,
+          "priceSource": "List",
+          "contractReference": null,
+          "unitPrice": 940,
+          "discountStatus": "Held"
+        }
+      ]
+    },
+    "rowsFromRecord": "__rows:availability-pricing:lines"
+  },
+  "RfqsService.post": {
+    "payload": {
+      "status": "ok"
+    },
+    "types": {
+      "channel": "string",
+      "externalMessageId": "string",
+      "receivedAt": "string",
+      "senderEmail": "email",
+      "subject": "string",
+      "body": "string",
+      "attachments": "array"
+    }
+  },
+  "RfqsService.postRfqIdRelease": {
+    "action": {
+      "table": "rfqs",
+      "keyField": "rfqId",
+      "action": "release",
+      "allowed": [
+        "releasedBy"
+      ],
+      "answer": [
+        "rfqId",
+        "releasedCount",
+        "heldCount",
+        "releasedAt"
+      ],
+      "now": [
+        "releasedAt"
+      ],
+      "actors": [],
+      "rows": {
+        "read": "/api/rfqs/:rfqId/availability-pricing",
+        "listField": "lines",
+        "storedAs": "__rows:availability-pricing:lines",
+        "statusField": "discountStatus",
+        "state": "Released",
+        "exclude": [
+          "Held"
+        ],
+        "changed": [
+          "releasedCount"
+        ],
+        "skipped": [
+          "heldCount"
+        ],
+        "sample": [
+          {
+            "lineId": "LN-1",
+            "lineNumber": 1,
+            "quotedPartNumber": "C20195000",
+            "warehouse": "TLS",
+            "conditionCode": "NE",
+            "availableQuantity": 6,
+            "leadTimeDays": 2,
+            "priceSource": "Contract",
+            "contractReference": "CTR-SKY-2026",
+            "unitPrice": 18450,
+            "discountStatus": null
+          },
+          {
+            "lineId": "LN-2",
+            "lineNumber": 2,
+            "quotedPartNumber": "D23189000-9",
+            "warehouse": "HAM",
+            "conditionCode": "OH",
+            "availableQuantity": 0,
+            "leadTimeDays": 21,
+            "priceSource": "List",
+            "contractReference": null,
+            "unitPrice": 940,
+            "discountStatus": "Held"
+          }
+        ]
+      }
+    },
+    "sample": {
+      "rfqId": "RFQ-20261208-00417",
+      "channel": "SharedMailbox",
+      "receivedAt": "2026-12-08T08:42:10Z",
+      "senderEmail": "spares.buyer@skyline-airways.example",
+      "subject": "RFQ - A320 brake assemblies",
+      "body": "Please quote 4 x P/N C20195000 for delivery to TLS.",
+      "status": "Captured",
+      "readableAttachments": true,
+      "attachments": [
+        {
+          "attachmentId": "ATT-77120",
+          "fileName": "RFQ-SKY-88213.pdf",
+          "contentType": "application/pdf",
+          "sizeBytes": 248331,
+          "readable": true
+        }
+      ]
+    },
+    "types": {
+      "releasedBy": "string"
+    }
+  },
+  "RfqsService.getRfqIdPartResolutionSummary": {
+    "example": {
+      "rfqId": "RFQ-2026-04817",
+      "totalLines": "12",
+      "matchedCount": 1,
+      "supersededCount": 1,
+      "noMatchCount": 1
+    },
+    "lookups": [
+      {
+        "match": [
+          "D5328301000000",
+          "Jonas Becker",
+          "2026-12-09T07:42:00",
+          "Pending",
+          "RFQ-2026-04817",
+          "Lufthansa Technik AG",
+          "12.0%",
+          "+6.5 pts",
+          "APP-0001",
+          "LIN-0001"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04817"
+        }
+      },
+      {
+        "match": [
+          "S3300-7A",
+          "Priya Nair",
+          "2026-12-09T08:05:00",
+          "Pending",
+          "RFQ-2026-04821",
+          "Air France Industries",
+          "8.0%",
+          "+4.0 pts",
+          "APP-0002",
+          "LIN-0002"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04821"
+        }
+      },
+      {
+        "match": [
+          "A2721100100",
+          "Lukas Vogel",
+          "2026-12-09T08:31:00",
+          "Pending",
+          "RFQ-2026-04823",
+          "easyJet Engineering",
+          "10.0%",
+          "+5.0 pts",
+          "APP-0003",
+          "LIN-0003"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04823"
+        }
+      },
+      {
+        "match": [
+          "D2347001000200",
+          "Jonas Becker",
+          "2026-12-09T09:14:00",
+          "Pending",
+          "RFQ-2026-04826",
+          "Qatar Airways Engineering",
+          "5.0%",
+          "+4.5 pts",
+          "APP-0004",
+          "LIN-0004"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04826"
+        }
+      },
+      {
+        "match": [
+          "F5231066000000",
+          "Priya Nair",
+          "2026-12-09T09:58:00",
+          "Pending",
+          "RFQ-2026-04830",
+          "Iberia Maintenance",
+          "15.0%",
+          "+5.0 pts",
+          "APP-0005",
+          "LIN-0005"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04830"
+        }
+      },
+      {
+        "match": [
+          "NSA5050-3",
+          "Lukas Vogel",
+          "2026-12-09T10:20:00",
+          "Pending",
+          "RFQ-2026-04834",
+          "SAS Technical Operations",
+          "7.5%",
+          "+3.5 pts",
+          "APP-0006",
+          "LIN-0006"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04834"
+        }
+      },
+      {
+        "match": [
+          "ABS0604-4",
+          "Jonas Becker",
+          "2026-12-09T10:47:00",
+          "Pending",
+          "RFQ-2026-04839",
+          "Lufthansa Technik AG",
+          "6.0%",
+          "+4.0 pts",
+          "APP-0007",
+          "LIN-0007"
+        ],
+        "record": {
+          "rfqId": "RFQ-2026-04839"
+        }
+      }
+    ]
+  },
+  "RfqsService.getRfqIdAogTimer": {
+    "example": {
+      "rfqId": "RFQ-2026-04817",
+      "timerStartedAt": "2026-12-10T16:20:00.000Z",
+      "dueAt": "2026-12-10T16:35:00.000Z",
+      "remainingSeconds": 900,
+      "state": "Running",
+      "acknowledgedAt": null,
+      "acknowledgedBy": null
+    },
+    "fromRecord": [
+      "acknowledgedBy",
+      "acknowledgedAt",
+      "state"
+    ],
+    "clock": {
+      "ms": 900000,
+      "start": [
+        "timerStartedAt",
+        "receivedAt"
+      ],
+      "startField": "timerStartedAt",
+      "dueField": "dueAt",
+      "remainingField": "remainingSeconds",
+      "remainingUnit": "s",
+      "stoppedBy": {
+        "fields": [
+          "acknowledgedAt"
+        ],
+        "states": [
+          "Acknowledged"
+        ]
+      },
+      "stateField": "state",
+      "running": "Running",
+      "breach": "Breached"
+    }
+  },
+  "RfqsService.getSummary": {
+    "payload": {
+      "aogAwaitingCount": 3,
+      "oldestAogDueInSeconds": 72,
+      "openRfqCount": 47,
+      "followUpCount": 9,
+      "followUpsWaitingOver2h": 2,
+      "receivedTodayCount": 62,
+      "receivedTodayMailbox": 41,
+      "receivedTodayPortal": 21
+    }
+  },
+  "RfqsService.getAogPending": {
+    "mock": [
+      {
+        "rfqId": "RFQ-20261208-00421",
+        "subject": "AOG - hydraulic pump quote needed",
+        "customerName": "Skyline Airways",
+        "partNumber": "D23189000-5",
+        "status": "Captured",
+        "remainingSeconds": 72,
+        "priority": "AOG",
+        "aogIndicator": "Subject contains 'AOG'",
+        "classification": "RFQ",
+        "channel": "CustomerPortal",
+        "receivedAt": "2026-12-08T08:55:03Z"
+      }
+    ],
+    "collectionKey": "items",
+    "siblings": {},
+    "mockSiblings": {},
+    "storyFilters": [
+      {
+        "param": "__group",
+        "fixed": "group",
+        "values": {
+          "group": {
+            "field": "priority",
+            "stems": [
+              "aog"
+            ]
+          }
+        }
+      }
+    ],
+    "filterParams": [
+      "__group"
+    ],
+    "queryKeys": [],
+    "listQuery": {
+      "size": "pageSize",
+      "page": "page",
+      "base": 1,
+      "sortBy": "sortBy",
+      "sortOrder": "sortOrder"
+    }
+  },
+  "RfqsService.getRfqId": {
+    "example": {
+      "rfqId": "RFQ-2026-04817",
+      "channel": "Shared mailbox (rfq@satair.com)",
+      "receivedAt": "09 Dec 2026, 10:14 CET",
+      "senderEmail": "Sample Sender Email",
+      "subject": "AOG – D-AIZQ A320 – urgent quote request",
+      "body": "Sample Body",
+      "status": "New – Captured",
+      "readableAttachments": true,
+      "attachments": "Sample Attachments"
+    }
+  },
+  "DiscountApprovalsService.get": {
+    "mock": [
+      {
+        "approvalId": "APP-0001",
+        "rfqId": "RFQ-2026-04817",
+        "lineId": "LIN-0001",
+        "customerName": "Lufthansa Technik AG",
+        "partNumber": "D5328301000000",
+        "contractDiscountPercent": "12.0%",
+        "discountPercent": "+6.5 pts",
+        "requestedBy": "Jonas Becker",
+        "requestedAt": "2026-12-09T07:42:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0002",
+        "rfqId": "RFQ-2026-04821",
+        "lineId": "LIN-0002",
+        "customerName": "Air France Industries",
+        "partNumber": "S3300-7A",
+        "contractDiscountPercent": "8.0%",
+        "discountPercent": "+4.0 pts",
+        "requestedBy": "Priya Nair",
+        "requestedAt": "2026-12-09T08:05:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0003",
+        "rfqId": "RFQ-2026-04823",
+        "lineId": "LIN-0003",
+        "customerName": "easyJet Engineering",
+        "partNumber": "A2721100100",
+        "contractDiscountPercent": "10.0%",
+        "discountPercent": "+5.0 pts",
+        "requestedBy": "Lukas Vogel",
+        "requestedAt": "2026-12-09T08:31:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0004",
+        "rfqId": "RFQ-2026-04826",
+        "lineId": "LIN-0004",
+        "customerName": "Qatar Airways Engineering",
+        "partNumber": "D2347001000200",
+        "contractDiscountPercent": "5.0%",
+        "discountPercent": "+4.5 pts",
+        "requestedBy": "Jonas Becker",
+        "requestedAt": "2026-12-09T09:14:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0005",
+        "rfqId": "RFQ-2026-04830",
+        "lineId": "LIN-0005",
+        "customerName": "Iberia Maintenance",
+        "partNumber": "F5231066000000",
+        "contractDiscountPercent": "15.0%",
+        "discountPercent": "+5.0 pts",
+        "requestedBy": "Priya Nair",
+        "requestedAt": "2026-12-09T09:58:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0006",
+        "rfqId": "RFQ-2026-04834",
+        "lineId": "LIN-0006",
+        "customerName": "SAS Technical Operations",
+        "partNumber": "NSA5050-3",
+        "contractDiscountPercent": "7.5%",
+        "discountPercent": "+3.5 pts",
+        "requestedBy": "Lukas Vogel",
+        "requestedAt": "2026-12-09T10:20:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0007",
+        "rfqId": "RFQ-2026-04839",
+        "lineId": "LIN-0007",
+        "customerName": "Lufthansa Technik AG",
+        "partNumber": "ABS0604-4",
+        "contractDiscountPercent": "6.0%",
+        "discountPercent": "+4.0 pts",
+        "requestedBy": "Jonas Becker",
+        "requestedAt": "2026-12-09T10:47:00",
+        "status": "Pending"
+      },
+      {
+        "approvalId": "APP-0008",
+        "rfqId": "RFQ-2026-04840",
+        "lineId": "LIN-0008",
+        "customerName": "Lufthansa Technik AG",
+        "partNumber": "D5328301000000",
+        "contractDiscountPercent": "12.0%",
+        "discountPercent": "+6.5 pts",
+        "requestedBy": "Jonas Becker",
+        "requestedAt": "2026-12-09T07:42:00",
+        "status": "Approved"
+      },
+      {
+        "approvalId": "APP-0009",
+        "rfqId": "RFQ-2026-04841",
+        "lineId": "LIN-0009",
+        "customerName": "Lufthansa Technik AG",
+        "partNumber": "D5328301000000",
+        "contractDiscountPercent": "12.0%",
+        "discountPercent": "+6.5 pts",
+        "requestedBy": "Jonas Becker",
+        "requestedAt": "2026-12-09T07:42:00",
+        "status": "Rejected"
+      }
+    ],
+    "collectionKey": "items",
+    "siblings": {
+      "page": 1,
+      "pageSize": 10,
+      "totalCount": 3
+    },
+    "mockSiblings": {
+      "page": 1,
+      "pageSize": 10,
+      "totalCount": 9
+    },
+    "storyFilters": [
+      {
+        "param": "status",
+        "values": {
+          "pending": {
+            "field": "status",
+            "stems": [
+              "pend"
+            ]
+          },
+          "approved": {
+            "field": "status",
+            "stems": [
+              "approv"
+            ]
+          },
+          "rejected": {
+            "field": "status",
+            "stems": [
+              "reject"
+            ]
+          }
+        }
+      }
+    ],
+    "filterParams": [
+      "status"
+    ],
+    "queryKeys": [
+      "rfqId",
+      "lineId"
+    ],
+    "listQuery": {
+      "size": "pageSize",
+      "page": "page",
+      "base": 1,
+      "sortBy": "sortBy",
+      "sortOrder": "sortOrder"
+    }
+  },
+  "DiscountApprovalsService.postApprovalIdDecision": {
+    "action": {
+      "table": "discount-approvals",
+      "keyField": "approvalId",
+      "action": "decision",
+      "allowed": [
+        "decision",
+        "comment"
+      ],
+      "answer": [
+        "approvalId",
+        "status",
+        "decidedBy",
+        "decidedAt",
+        "lineReleased"
+      ],
+      "now": [
+        "decidedAt"
+      ],
+      "actors": [
+        {
+          "field": "decidedBy",
+          "from": null
+        }
+      ],
+      "status": {
+        "fields": [
+          "status"
+        ],
+        "choiceField": "decision",
+        "map": {
+          "approved": "Approved",
+          "approve": "Approved",
+          "approv": "Approved",
+          "rejected": "Rejected",
+          "rejecte": "Rejected",
+          "reject": "Rejected",
+          "approve or reject approve sends decision approved": "Approved"
+        },
+        "fixed": null
+      }
+    },
+    "types": {
+      "decision": "string",
+      "comment": "string"
+    }
+  },
+  "DiscountApprovalsService.getSummary": {
+    "payload": {
+      "pendingCount": 7,
+      "oldestWaitingMinutes": 192,
+      "approvedTodayCount": 4,
+      "rejectedTodayCount": 1
+    }
+  },
+  "UsersService.getMePermissions": {
+    "payload": {
+      "canDecideDiscounts": true
+    }
+  }
+}

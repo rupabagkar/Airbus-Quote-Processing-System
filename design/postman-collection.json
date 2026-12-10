@@ -1,0 +1,1904 @@
+{
+  "info": {
+    "name": "airbus-quote-processing-system-frontend API",
+    "description": "Auto-generated API documentation for airbus-quote-processing-system-frontend.\n\n**Statistics:**\n- 18 endpoints\n- 0 business rules enforced\n- Generated from Figma design + JIRA stories\n\n**Authentication:**\nAll endpoints (except public ones) require Bearer token authentication.\n\n**Rate Limiting:**\nAPI requests are rate-limited. See individual endpoint documentation for limits.\n\n**Versioning:**\nThis API follows semantic versioning (v1.0.0).",
+    "version": "1.0.0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{authToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "04 · Alternates Panel",
+      "description": "Operations related to 04 · Alternates Panel",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "lines",
+                "{lineId}",
+                "alternates"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                },
+                {
+                  "key": "lineId",
+                  "value": "value",
+                  "description": "LineId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06 · Discount Approvals",
+      "description": "Operations related to 06 · Discount Approvals",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/discount-approvals",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "discount-approvals"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get users me permissions",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/me/permissions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "users",
+                "me",
+                "permissions"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for permissions"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get discount approvals summary",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/discount-approvals/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "discount-approvals",
+                "summary"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for summary"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06 · Decision",
+      "description": "Operations related to 06 · Decision",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/discount-approvals/{approvalId}/decision",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "discount-approvals",
+                "{approvalId}",
+                "decision"
+              ],
+              "query": [],
+              "variable": [
+                {
+                  "key": "approvalId",
+                  "value": "value",
+                  "description": "ApprovalId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"decision\": null,\n  \"comment\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04 · Part Resolution",
+      "description": "Operations related to 04 · Part Resolution",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/part-resolution",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "part-resolution"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get rfq part resolution summary",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/part-resolution/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "part-resolution",
+                "summary"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for summary"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aog Acknowledgement",
+      "description": "Operations related to Aog Acknowledgement",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "aog-acknowledgement"
+              ],
+              "query": [],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"acknowledgedBy\": null,\n  \"priorityHandlingStarted\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "01 · Analyst Queue",
+      "description": "Operations related to 01 · Analyst Queue",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get rfqs summary",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "summary"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for summary"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get rfqs aog pending",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/aog-pending",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "aog-pending"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for aog-pending"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rfqs",
+      "description": "Operations related to Rfqs",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"channel\": null,\n  \"externalMessageId\": null,\n  \"receivedAt\": null,\n  \"senderEmail\": null,\n  \"subject\": null,\n  \"body\": null,\n  \"attachments\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03 · Extracted Lines",
+      "description": "Operations related to 03 · Extracted Lines",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/lines",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "lines"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{lineId}",
+      "description": "Operations related to {lineId}",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/lines/{lineId}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "lines",
+                "{lineId}"
+              ],
+              "query": [],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                },
+                {
+                  "key": "lineId",
+                  "value": "value",
+                  "description": "LineId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"partNumber\": null,\n  \"quantity\": null,\n  \"reviewStatus\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05 · Availability & Pricing",
+      "description": "Operations related to 05 · Availability & Pricing",
+      "item": [
+        {
+          "name": "Derived from acceptance criteria",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/availability-pricing",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "availability-pricing"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] Derived from acceptance criteria"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Release",
+      "description": "Operations related to Release",
+      "item": [
+        {
+          "name": "Submit rfq release",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/release",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "release"
+              ],
+              "query": [],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] POST operation for release",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"releasedBy\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02 · RFQ Detail",
+      "description": "Operations related to 02 · RFQ Detail",
+      "item": [
+        {
+          "name": "Get rfq aog timer",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}/aog-timer",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}",
+                "aog-timer"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for aog-timer"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get rfq",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/rfqs/{rfqId}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "rfqs",
+                "{rfqId}"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "Filter by status",
+                  "disabled": true
+                },
+                {
+                  "key": "createdAfter",
+                  "value": "",
+                  "description": "Filter by creation date (after this date)",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "rfqId",
+                  "value": "value",
+                  "description": "RfqId identifier"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{authToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "description": "[story] GET operation for {rfqId}"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Validate response status",
+                  "pm.test(\"Status code is successful\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  "",
+                  "// Validate response has JSON body",
+                  "if (pm.response.code !== 204) {",
+                  "    pm.test(\"Response has JSON body\", function () {",
+                  "        pm.response.to.be.json;",
+                  "    });",
+                  "",
+                  "    // Parse and validate response structure",
+                  "    const jsonData = pm.response.json();",
+                  "    ",
+                  "    pm.test(\"Response has success field\", function () {",
+                  "        pm.expect(jsonData).to.have.property(\"success\");",
+                  "    });",
+                  "}",
+                  "",
+                  "// Save auth token if login endpoint",
+                  "if (pm.request.url.path.includes('auth') && pm.request.url.path.includes('login')) {",
+                  "    const jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.token) {",
+                  "        pm.collectionVariables.set(\"authToken\", jsonData.data.token);",
+                  "        console.log(\"✓ Auth token saved to collection variables\");",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://api.example.com",
+      "type": "string",
+      "description": "Base URL for API requests"
+    },
+    {
+      "key": "authToken",
+      "value": "",
+      "type": "string",
+      "description": "Bearer authentication token (obtain from /api/auth/login)"
+    },
+    {
+      "key": "apiKey",
+      "value": "",
+      "type": "string",
+      "description": "API key for machine-to-machine authentication"
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Auto-refresh token if expired",
+          "const authToken = pm.collectionVariables.get(\"authToken\");",
+          "if (!authToken) {",
+          "    console.log(\"No auth token set. Please login first.\");",
+          "}"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Log response time",
+          "console.log(`Response time: ${pm.response.responseTime}ms`);",
+          "",
+          "// Check for successful response",
+          "if (pm.response.code >= 200 && pm.response.code < 300) {",
+          "    console.log(\"✓ Request successful\");",
+          "} else {",
+          "    console.log(\"✗ Request failed:\", pm.response.code);",
+          "}"
+        ]
+      }
+    }
+  ]
+}

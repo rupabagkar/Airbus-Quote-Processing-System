@@ -1,0 +1,28 @@
+{
+  "runId": "fad8c06a-1504-40e3-aac2-567601e9b66e",
+  "timestamp": "2026-12-10T16:07:06.435Z",
+  "runFingerprint": "5c737bd659c456f27c41b1a8288a7f4d",
+  "deterministic": null,
+  "previousFingerprint": null,
+  "inputHashes": {
+    "agent-config.json": "2d8a2d629598be46",
+    "design/decision-memory.json": null,
+    "design/design.ir.json": null,
+    "design/manual-overrides.json": null,
+    "design/validation-policy.json": null,
+    "design/run-context.json": "c59dea20ff89394c",
+    "design/data-classification.json": null
+  },
+  "outputHashes": {
+    "SemanticContextExtractionAgent": "98b59bfca639e0a9"
+  },
+  "inputFiles": [
+    "agent-config.json",
+    "design/decision-memory.json",
+    "design/design.ir.json",
+    "design/manual-overrides.json",
+    "design/validation-policy.json",
+    "design/run-context.json",
+    "design/data-classification.json"
+  ]
+}

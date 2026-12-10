@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="39" failures="0" skipped="1" time="418.11">
+  <testsuite name="UIBuilder" tests="39" failures="0" skipped="1">
+    <testcase name="config-present" classname="UIBuilder.config-present">
+    </testcase>
+    <testcase name="assumption-threshold" classname="UIBuilder.assumption-threshold">
+    </testcase>
+    <testcase name="component-reuse-registry" classname="UIBuilder.component-reuse-registry">
+    </testcase>
+    <testcase name="no-invented-patterns" classname="UIBuilder.no-invented-patterns">
+    </testcase>
+    <testcase name="no-orphan-components" classname="UIBuilder.no-orphan-components">
+      <system-out>WARNING: 01Analyst-Queue, 02Rfq-Detail, 03Extracted-Lines, 03Edit-Line, 04Part-Resolution, 05Availability-Pricing, 06Discount-Approvals, 06Decision</system-out>
+    </testcase>
+    <testcase name="convention-compliance" classname="UIBuilder.convention-compliance">
+    </testcase>
+    <testcase name="files-synthesized" classname="UIBuilder.files-synthesized">
+    </testcase>
+    <testcase name="no-security-violations" classname="UIBuilder.no-security-violations">
+    </testcase>
+    <testcase name="token-usage" classname="UIBuilder.token-usage">
+      <system-out>WARNING: 24 raw value(s) detected — prefer design tokens</system-out>
+    </testcase>
+    <testcase name="compile-safety-framework" classname="UIBuilder.compile-safety-framework">
+    </testcase>
+    <testcase name="architecture-conformance" classname="UIBuilder.architecture-conformance">
+    </testcase>
+    <testcase name="type-coverage" classname="UIBuilder.type-coverage">
+    </testcase>
+    <testcase name="no-forbidden-patterns" classname="UIBuilder.no-forbidden-patterns">
+    </testcase>
+    <testcase name="a11y-attributes" classname="UIBuilder.a11y-attributes">
+      <system-out>WARNING: 30 a11y issues found</system-out>
+    </testcase>
+    <testcase name="route-consistency" classname="UIBuilder.route-consistency">
+    </testcase>
+    <testcase name="import-consistency" classname="UIBuilder.import-consistency">
+    </testcase>
+    <testcase name="token-usage" classname="UIBuilder.token-usage">
+      <system-out>WARNING: 361 raw value(s) found</system-out>
+    </testcase>
+    <testcase name="angular-api-integration-wiring" classname="UIBuilder.angular-api-integration-wiring">
+    </testcase>
+    <testcase name="angular-template-binding-integrity" classname="UIBuilder.angular-template-binding-integrity">
+    </testcase>
+    <testcase name="validation-overall" classname="UIBuilder.validation-overall">
+    </testcase>
+    <testcase name="tsc-compile-check" classname="UIBuilder.tsc-compile-check">
+      <system-out>WARNING: tsc --noEmit reported 18 error(s); declared but not installed yet: msw, @testing-library/react, @tanstack/react-query, socket.io-client, i18next, react-i18next, web-vitals, swagger-ui-react. First errors: src/__tests__/utils/testUtils.tsx(8,31): error TS2307: Cannot find module '@/contexts/ToastContext' or its corresponding type declarations.
+src/pages/AlternatesPanelPage.tsx(12,30): error TS2307: Cannot find module '../services/alternateService' or its corresponding type declarations.
+src/pages/Alte</system-out>
+    </testcase>
+    <testcase name="no-api-changes" classname="UIBuilder.no-api-changes">
+    </testcase>
+    <testcase name="optimization-suggestions" classname="UIBuilder.optimization-suggestions">
+    </testcase>
+    <testcase name="no-ux-regressions" classname="UIBuilder.no-ux-regressions">
+    </testcase>
+    <testcase name="vision-validation" classname="UIBuilder.vision-validation">
+      <skipped message="Skipped" />
+    </testcase>
+    <testcase name="repair-scope-guard" classname="UIBuilder.repair-scope-guard">
+    </testcase>
+    <testcase name="reports-generated" classname="UIBuilder.reports-generated">
+    </testcase>
+    <testcase name="confidence-threshold" classname="UIBuilder.confidence-threshold">
+    </testcase>
+    <testcase name="assumptions-documented" classname="UIBuilder.assumptions-documented">
+    </testcase>
+    <testcase name="tailwind-v4-deps-installed" classname="UIBuilder.tailwind-v4-deps-installed">
+    </testcase>
+    <testcase name="manifest-written" classname="UIBuilder.manifest-written">
+    </testcase>
+    <testcase name="patches-written" classname="UIBuilder.patches-written">
+    </testcase>
+    <testcase name="patches-context-updated" classname="UIBuilder.patches-context-updated">
+    </testcase>
+    <testcase name="patches-built" classname="UIBuilder.patches-built">
+    </testcase>
+    <testcase name="compatibility-artifacts-written" classname="UIBuilder.compatibility-artifacts-written">
+    </testcase>
+    <testcase name="pipeline-complete" classname="UIBuilder.pipeline-complete">
+    </testcase>
+    <testcase name="runtime-entrypoint-guaranteed" classname="UIBuilder.runtime-entrypoint-guaranteed">
+    </testcase>
+    <testcase name="verify-manifest-written" classname="UIBuilder.verify-manifest-written">
+    </testcase>
+    <testcase name="verify-manifest-has-files" classname="UIBuilder.verify-manifest-has-files">
+    </testcase>
+  </testsuite>
+</testsuites>

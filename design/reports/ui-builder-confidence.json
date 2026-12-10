@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T16:25:48.260Z"
+  },
+  "overall": 0.7955,
+  "phases": {
+    "interpretation": 0.97,
+    "architecture": 0.7,
+    "synthesis": 1,
+    "validation": 0.5,
+    "optimization": 0.9
+  },
+  "perComponent": {
+    "Pill-Earlier": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-File": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-List": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Clock": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Chevron-Down": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Search": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Segment-Non-Rfq": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Segment-Follow-Up": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "App-Shell-Satair-Quote-Desk-Sidebar-Header": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "App-Shell-Satair-Quote-Desk-Sidebar": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "01Analyst-Queue": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Open": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Tag": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Mail": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Acknowledge-Aog": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Refresh": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Chevron-Right": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "02Rfq-Detail": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Icon-Info": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Segment-Needs-Review": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "03Extracted-Lines": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "03Edit-Line": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Column": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-No-Match-Chip": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Row": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "04Part-Resolution": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "Hover-Action-Bar": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "05Availability-Pricing": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "06Discount-Approvals": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    },
+    "06Decision": {
+      "score": 0.6,
+      "type": "new",
+      "generated": true
+    }
+  },
+  "thresholds": {
+    "minimum": 0.6,
+    "target": 0.8
+  }
+}

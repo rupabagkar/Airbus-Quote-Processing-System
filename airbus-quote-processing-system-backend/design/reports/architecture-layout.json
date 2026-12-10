@@ -1,0 +1,12 @@
+{
+  "architecture": "layered",
+  "framework": "spring-boot",
+  "base": "com.airbusquoteprocessingsystem.api",
+  "modules": [],
+  "classes": {
+    "com.airbusquoteprocessingsystem.api.persistence.DiscountApprovalsRecord": "com.airbusquoteprocessingsystem.api.model.DiscountApprovalsRecord",
+    "com.airbusquoteprocessingsystem.api.persistence.LinesRecord": "com.airbusquoteprocessingsystem.api.model.LinesRecord",
+    "com.airbusquoteprocessingsystem.api.persistence.RfqsRecord": "com.airbusquoteprocessingsystem.api.model.RfqsRecord",
+    "com.airbusquoteprocessingsystem.api.persistence.UsersRecord": "com.airbusquoteprocessingsystem.api.model.UsersRecord"
+  }
+}

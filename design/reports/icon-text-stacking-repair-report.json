@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-10T16:34:12.660Z",
+  "screens": [
+    {
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "findings": [
+        {
+          "nodeId": "I128:3;174:24485",
+          "hasStackingFinding": false,
+          "hasAlignmentFinding": true,
+          "confidence": "medium",
+          "reason": "alignment finding present but not high-confidence — a real flex mechanism may already exist without fully explaining the measured offset",
+          "repaired": false
+        },
+        {
+          "nodeId": "128:92",
+          "hasStackingFinding": false,
+          "hasAlignmentFinding": true,
+          "confidence": "medium",
+          "reason": "alignment finding present but not high-confidence — a real flex mechanism may already exist without fully explaining the measured offset",
+          "repaired": false
+        }
+      ],
+      "summary": {
+        "total": 2,
+        "high": 0,
+        "medium": 2,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "findings": [
+        {
+          "nodeId": "I135:503;174:24485",
+          "hasStackingFinding": false,
+          "hasAlignmentFinding": true,
+          "confidence": "medium",
+          "reason": "alignment finding present but not high-confidence — a real flex mechanism may already exist without fully explaining the measured offset",
+          "repaired": false
+        }
+      ],
+      "summary": {
+        "total": 1,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "findings": [
+        {
+          "nodeId": "I139:703;174:24485",
+          "hasStackingFinding": false,
+          "hasAlignmentFinding": true,
+          "confidence": "medium",
+          "reason": "alignment finding present but not high-confidence — a real flex mechanism may already exist without fully explaining the measured offset",
+          "repaired": false
+        }
+      ],
+      "summary": {
+        "total": 1,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "findings": [
+        {
+          "nodeId": "I180:143;174:24485",
+          "hasStackingFinding": false,
+          "hasAlignmentFinding": true,
+          "confidence": "medium",
+          "reason": "alignment finding present but not high-confidence — a real flex mechanism may already exist without fully explaining the measured offset",
+          "repaired": false
+        }
+      ],
+      "summary": {
+        "total": 1,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "repaired": 0
+      }
+    }
+  ]
+}

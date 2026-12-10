@@ -1,0 +1,14 @@
+{
+  "agent": "AccessibilityAuditorAgent",
+  "success": true,
+  "duration": 251,
+  "code": 0,
+  "safetyNet": {
+    "agentId": "AccessibilityAuditorAgent",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "version": "3.0.0"
+}

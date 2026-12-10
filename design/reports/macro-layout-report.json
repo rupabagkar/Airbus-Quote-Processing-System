@@ -1,0 +1,413 @@
+{
+  "projectDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "baseUrl": "http://localhost:5173",
+  "routes": [
+    {
+      "route": "/analyst-queue",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/rfq-detail",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/extracted-lines",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/edit-line",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/part-resolution",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/alternates-panel",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/availability-pricing",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/discount-approvals",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    },
+    {
+      "route": "/decision",
+      "severity": "minor",
+      "dominantFailureClass": "oversized-icon",
+      "siblingOverlap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "oversizedIcon": {
+        "count": 1,
+        "samples": [
+          {
+            "tag": "IMG",
+            "alt": "Vector",
+            "iconSize": {
+              "w": 42,
+              "h": 33
+            },
+            "parentSize": {
+              "w": 42,
+              "h": 33
+            }
+          }
+        ],
+        "status": "fail"
+      },
+      "tableColumnImbalance": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      },
+      "verticalCenteringGap": {
+        "detected": false,
+        "gapPx": 0,
+        "contentHeightPx": 0,
+        "viewportHeightPx": 900,
+        "status": "pass"
+      },
+      "detachedContentGap": {
+        "count": 0,
+        "samples": [],
+        "status": "pass"
+      }
+    }
+  ],
+  "status": "fail",
+  "browserMode": "shared"
+}

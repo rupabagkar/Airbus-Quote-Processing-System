@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-10T16:07:05.734Z",
+  "backend": {
+    "framework": "spring-boot",
+    "id": "layered",
+    "label": "Layered monolith",
+    "requested": null,
+    "fellBack": false,
+    "reason": null
+  },
+  "frontend": {
+    "framework": "react",
+    "id": "layered",
+    "label": "Layer-based",
+    "requested": null,
+    "fellBack": false,
+    "reason": null,
+    "stateManagement": {
+      "id": "local",
+      "label": "Component state + services",
+      "requested": null,
+      "fellBack": false,
+      "reason": null
+    },
+    "rendering": {
+      "id": "csr",
+      "label": "Client-side rendering",
+      "requested": null,
+      "fellBack": false,
+      "reason": null
+    }
+  }
+}

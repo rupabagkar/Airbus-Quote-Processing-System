@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="19" failures="0" skipped="1" time="85.61">
+  <testsuite name="TestingAgent" tests="19" failures="0" skipped="1">
+    <testcase name="design-ir-exists" classname="TestingAgent.design-ir-exists">
+    </testcase>
+    <testcase name="has-agent-outputs" classname="TestingAgent.has-agent-outputs">
+    </testcase>
+    <testcase name="backend-tests-ran" classname="TestingAgent.backend-tests-ran">
+    </testcase>
+    <testcase name="backend-coverage-collected" classname="TestingAgent.backend-coverage-collected">
+    </testcase>
+    <testcase name="tests-generated" classname="TestingAgent.tests-generated">
+    </testcase>
+    <testcase name="test-deps-installed" classname="TestingAgent.test-deps-installed">
+    </testcase>
+    <testcase name="pre-test-sanitize" classname="TestingAgent.pre-test-sanitize">
+    </testcase>
+    <testcase name="tests-ran" classname="TestingAgent.tests-ran">
+      <system-out>WARNING: Command failed: npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailu</system-out>
+    </testcase>
+    <testcase name="coverage-collected" classname="TestingAgent.coverage-collected">
+    </testcase>
+    <testcase name="ac-traceability" classname="TestingAgent.ac-traceability">
+    </testcase>
+    <testcase name="qg-generation-coverage" classname="TestingAgent.qg-generation-coverage">
+    </testcase>
+    <testcase name="qg-sanitizer-health" classname="TestingAgent.qg-sanitizer-health">
+    </testcase>
+    <testcase name="qg-run-health" classname="TestingAgent.qg-run-health">
+    </testcase>
+    <testcase name="qg-traceability" classname="TestingAgent.qg-traceability">
+    </testcase>
+    <testcase name="confidence-score" classname="TestingAgent.confidence-score">
+    </testcase>
+    <testcase name="flaky-detection" classname="TestingAgent.flaky-detection">
+    </testcase>
+    <testcase name="api-contract-checks" classname="TestingAgent.api-contract-checks">
+      <system-out>WARNING: 0/18 matched; missing=18</system-out>
+    </testcase>
+    <testcase name="mutation-lane" classname="TestingAgent.mutation-lane">
+      <skipped message="Disabled by config" />
+    </testcase>
+    <testcase name="manifest-exists" classname="TestingAgent.manifest-exists">
+    </testcase>
+  </testsuite>
+</testsuites>

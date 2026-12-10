@@ -1,0 +1,67 @@
+{
+  "servers": [
+    {
+      "runId": null,
+      "pid": 35112,
+      "port": 5173,
+      "projectRoot": "C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:11:41.787Z",
+      "status": "stopped",
+      "stoppedAt": "2026-12-10T16:11:44.130Z"
+    },
+    {
+      "runId": null,
+      "pid": 47876,
+      "port": 5173,
+      "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:30:39.006Z",
+      "status": "stopped",
+      "stoppedAt": "2026-12-10T16:31:07.744Z"
+    },
+    {
+      "runId": null,
+      "pid": 10220,
+      "port": 5173,
+      "projectRoot": "C:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:31:23.992Z",
+      "status": "stopped",
+      "stoppedAt": "2026-12-10T16:31:26.605Z"
+    },
+    {
+      "runId": null,
+      "pid": 12932,
+      "port": 5173,
+      "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:31:29.794Z",
+      "status": "reclaimed-stale",
+      "stoppedAt": "2026-12-10T16:31:52.014Z"
+    },
+    {
+      "runId": null,
+      "pid": 39752,
+      "port": 5173,
+      "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:31:52.703Z",
+      "status": "reclaimed-stale",
+      "stoppedAt": "2026-12-10T16:44:41.954Z"
+    },
+    {
+      "runId": null,
+      "pid": 39804,
+      "port": 5173,
+      "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:44:43.275Z",
+      "status": "stopped",
+      "stoppedAt": "2026-12-10T16:45:11.732Z"
+    },
+    {
+      "runId": null,
+      "pid": 43896,
+      "port": 5173,
+      "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "startTime": "2026-12-10T16:47:37.548Z",
+      "status": "stopped",
+      "stoppedAt": "2026-12-10T17:03:30.474Z"
+    }
+  ]
+}

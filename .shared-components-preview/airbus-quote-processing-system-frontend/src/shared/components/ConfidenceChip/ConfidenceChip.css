@@ -1,0 +1,27 @@
+.sc-confidence-chip, .sc-confidence-chip * {
+  box-sizing: border-box;
+}
+
+.sc-confidence-chip__n0 {
+  background-color: #e1efe8;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  padding: 3px 8px 3px 8px;
+}
+
+.sc-confidence-chip__n1 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-confidence-chip__n2 {
+  color: #077840;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}

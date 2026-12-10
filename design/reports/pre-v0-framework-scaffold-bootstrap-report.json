@@ -1,0 +1,40 @@
+{
+  "frontendFramework": "react",
+  "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System",
+  "frontendRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "mode": "greenfield",
+  "scaffoldBootstrapRan": true,
+  "scaffoldAction": "reused",
+  "expectedFiles": [
+    "package.json",
+    "vite.config.ts",
+    "tsconfig.json",
+    "index.html",
+    "src/main.tsx",
+    "src/App.tsx",
+    "src/index.css"
+  ],
+  "existingFilesBefore": [
+    "package.json",
+    "vite.config.ts",
+    "tsconfig.json",
+    "index.html",
+    "src/main.tsx",
+    "src/App.tsx",
+    "src/index.css"
+  ],
+  "createdFiles": [],
+  "missingAfterBootstrap": [],
+  "gateV0Decision": "PASS",
+  "reason": "Existing, complete react scaffold found at c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend — reused as-is.",
+  "scopeResolution": {
+    "resolvedScope": "greenfield",
+    "configuredScope": "greenfield",
+    "configuredExplicitly": true,
+    "detectedState": "existing-project",
+    "resolutionSource": "user selected greenfield",
+    "resolutionReason": "Configured scope is \"greenfield\" but an existing project was detected at c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend — the configured scope is honored as-is (greenfield); on-disk state is never allowed to silently reclassify a run as brownfield.",
+    "conflict": true
+  },
+  "generatedAt": "2026-12-10T16:11:31.408Z"
+}

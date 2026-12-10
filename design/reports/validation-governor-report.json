@@ -1,0 +1,844 @@
+{
+  "generatedAt": "2026-12-10T16:35:59.565Z",
+  "policyVersion": "1.3.0",
+  "decisions": [
+    {
+      "gateId": "V0-Scaffold",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V1",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V1.2",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V2-API",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V-Backend",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V2-UI",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V-Fresh",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V3",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V5-Repair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V8",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {
+        "maxCompileErrors": 0
+      },
+      "onFail": "block"
+    },
+    {
+      "gateId": "V-Standards",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V4",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {
+        "minCoverage": 0,
+        "maxFailures": null
+      },
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V-Trace",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": false,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V7",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {
+        "maxMissingRoutes": null
+      },
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V5-Visual",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {
+        "fidelityFloor": 0.05,
+        "fidelityBlocking": false
+      },
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V6",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V9",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V10-CSS",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V11-Build",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V12-Startup",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V13-Routes",
+      "originalBlocking": true,
+      "effectiveBlocking": true,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": 0,
+      "thresholdsApplied": {},
+      "onFail": "block"
+    },
+    {
+      "gateId": "V14-Freshness",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V15-LiveDomGeometry",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": false,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V16-RelativeGeometry",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V17-MacroLayout",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V19-RegionOwnershipDrift",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V32-RegionOwnershipReconciliation",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V20-LayoutIntentDiagnostics",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V21-HierarchyOrderDrift",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V22-SpacingFidelity",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V23-ZoomStability",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V24-ProjectCorpusRegression",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V25-LayoutOwnership",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V18-InteractiveComponentReadiness",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V31-LayoutOwnershipRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V26-ActiveScreenStateBoundary",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V27-AssetResolution",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V28-ContainerLeafCollapse",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V46-StructuralCompleteness",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V47-InteractionAudit",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V29-IconFidelity",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V30-ComponentPositionRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V48-ContainerHeightRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V49-RepeatedRowHeightRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V50-VisualFidelityRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V39-IconTextStackingDetector",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V40-RowVariantStructureDetector",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V51-IconTextStackingRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V43-PaginationOwnershipDetector",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V42-ComponentIntentDriftDetector",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V44-InterSectionSpacingDetector",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V52-InterSectionSpacingRepair",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V45-InteractionReadinessValidator",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V33-VisualDeltaEngine",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V34-LLMDeltaClassifier",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V35-LLMRepairPlanner",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V36-LLMPatchCandidateGenerator",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V37-PatchValidation",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V38-RepairEffectivenessLearning",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    },
+    {
+      "gateId": "V41-LLMControlledPatchExecution",
+      "originalBlocking": false,
+      "effectiveBlocking": false,
+      "passed": true,
+      "escalated": false,
+      "recentFailures": 0,
+      "escalateThreshold": null,
+      "thresholdsApplied": {},
+      "onFail": "warn"
+    }
+  ],
+  "escalationHistory": [
+    {
+      "gateId": "V29-IconFidelity",
+      "passed": true,
+      "timestamp": "2026-12-10T16:33:53.153Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 0
+    },
+    {
+      "gateId": "V30-ComponentPositionRepair",
+      "passed": true,
+      "timestamp": "2026-12-10T16:33:55.708Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V48-ContainerHeightRepair",
+      "passed": true,
+      "timestamp": "2026-12-10T16:33:57.848Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V49-RepeatedRowHeightRepair",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:00.421Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V50-VisualFidelityRepair",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:11.983Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V39-IconTextStackingDetector",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:12.381Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V40-RowVariantStructureDetector",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:12.381Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V51-IconTextStackingRepair",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:12.660Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V43-PaginationOwnershipDetector",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:13.357Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V42-ComponentIntentDriftDetector",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:13.948Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V44-InterSectionSpacingDetector",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:14.265Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V52-InterSectionSpacingRepair",
+      "passed": true,
+      "timestamp": "2026-12-10T16:34:14.287Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V45-InteractionReadinessValidator",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.499Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V33-VisualDeltaEngine",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.518Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V34-LLMDeltaClassifier",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.519Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V35-LLMRepairPlanner",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.521Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V36-LLMPatchCandidateGenerator",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.531Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V37-PatchValidation",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.532Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V38-RepairEffectivenessLearning",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.543Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    },
+    {
+      "gateId": "V41-LLMControlledPatchExecution",
+      "passed": true,
+      "timestamp": "2026-12-10T16:35:59.553Z",
+      "escalated": false,
+      "failureCount": 0,
+      "warningCount": 1
+    }
+  ],
+  "summary": {
+    "totalGates": 60,
+    "passed": 58,
+    "blocked": 0,
+    "escalated": 0
+  }
+}

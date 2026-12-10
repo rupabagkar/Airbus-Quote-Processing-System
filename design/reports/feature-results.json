@@ -1,0 +1,716 @@
+{
+  "checkedAt": "2026-12-10T17:03:34.673Z",
+  "summary": {
+    "working": 35,
+    "repaired": 0,
+    "not working": 21,
+    "not checkable": 7,
+    "not checked": 25
+  },
+  "features": [
+    {
+      "side": "backend",
+      "kind": "list",
+      "part": "",
+      "feature": "list GET /api/v1/rfqs",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "search",
+      "part": "",
+      "feature": "search GET /api/v1/rfqs",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "page",
+      "part": "",
+      "feature": "page GET /api/v1/rfqs",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "sort",
+      "part": "",
+      "feature": "sort GET /api/v1/rfqs",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "filter:classification",
+      "part": "",
+      "feature": "filter:classification GET /api/v1/rfqs",
+      "status": "not checkable",
+      "detail": "every record already shows \"RFQ\", so the filter cannot be told"
+    },
+    {
+      "side": "backend",
+      "kind": "filter:priority",
+      "part": "",
+      "feature": "filter:priority GET /api/v1/rfqs",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "create",
+      "part": "",
+      "feature": "create POST /api/v1/rfqs",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "get",
+      "part": "",
+      "feature": "get GET /api/v1/rfqs/{rfqId}",
+      "status": "not working",
+      "detail": "it lacks senderEmail, body, readableAttachments, attachments"
+    },
+    {
+      "side": "backend",
+      "kind": "list",
+      "part": "",
+      "feature": "list GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "search",
+      "part": "",
+      "feature": "search GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "page",
+      "part": "",
+      "feature": "page GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "sort",
+      "part": "",
+      "feature": "sort GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "filter:status",
+      "part": "",
+      "feature": "filter:status GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "filter:rfqId",
+      "part": "",
+      "feature": "filter:rfqId GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "filter:lineId",
+      "part": "",
+      "feature": "filter:lineId GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": ""
+    },
+    {
+      "side": "backend",
+      "kind": "list",
+      "part": "",
+      "feature": "list GET /api/v1/rfqs/aog-pending",
+      "status": "not working",
+      "detail": "its rows lack partNumber, remainingSeconds"
+    },
+    {
+      "side": "backend",
+      "kind": "page",
+      "part": "",
+      "feature": "page GET /api/v1/rfqs/aog-pending",
+      "status": "not checkable",
+      "detail": "fewer than 2 records, so paging cannot be told"
+    },
+    {
+      "side": "backend",
+      "kind": "sort",
+      "part": "",
+      "feature": "sort GET /api/v1/rfqs/aog-pending",
+      "status": "not checkable",
+      "detail": "no field the records differ on, so the order cannot be told"
+    },
+    {
+      "side": "screen",
+      "kind": "action",
+      "part": "#198",
+      "feature": "Click > View Alternates -> GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+      "status": "not working",
+      "detail": "clicked \"View Alternates\", no GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates call; after filling 1 empty field beside it"
+    },
+    {
+      "side": "screen",
+      "kind": "nav",
+      "part": "#196",
+      "feature": "Discount Approvals -> Back to Availability & Pricing -> Availability and Pricing",
+      "status": "working",
+      "detail": "opened /availability-pricing/RFQ-2026-04817 first; clicked \"Back to Availability & Pricing\" on /discount-approvals -> /availability-pricing/RFQ-2026-04817 (expected /availability-pricing/{rfqId})"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#196",
+      "feature": "On Load > Page > Discount Approvals -> GET /api/v1/discount-approvals",
+      "status": "working",
+      "detail": "GET /api/v1/discount-approvals called"
+    },
+    {
+      "side": "screen",
+      "kind": "error",
+      "part": "#196",
+      "feature": "Failure: Show the message 'Unable to load discount approvals. Please try again.' Keep the current filter and sort selections. Log the error and show a Retry button.",
+      "status": "working",
+      "detail": "Retry calls the API again"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#196",
+      "feature": "Filter status: Pending",
+      "status": "working",
+      "detail": "\"Pending\" is shown first (clicking it again changes nothing); after \"Approved\", clicked \"Pending\": no new request (done on the screen); the rows shown changed (1 -> 7 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#196",
+      "feature": "Filter status: Approved",
+      "status": "working",
+      "detail": "clicked \"Approved\": request now /api/v1/discount-approvals?page=1&pageSize=10&sortBy=requestedAt&sortOrder=asc&status=Approved; the rows shown changed (7 -> 1 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#196",
+      "feature": "Filter status: Rejected",
+      "status": "working",
+      "detail": "clicked \"Rejected\": request now /api/v1/discount-approvals?page=1&pageSize=10&sortBy=requestedAt&sortOrder=asc&status=Rejected; the rows shown changed (7 -> 1 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#196",
+      "feature": "Sortable column: requestedAt",
+      "status": "not working",
+      "detail": "no visible control \"requestedAt\" on /discount-approvals"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#196",
+      "feature": "Sortable column: customerName",
+      "status": "not working",
+      "detail": "no visible control \"customerName\" on /discount-approvals"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#196",
+      "feature": "Sortable column: discountPercent",
+      "status": "not working",
+      "detail": "no visible control \"discountPercent\" on /discount-approvals"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#196",
+      "feature": "Sortable column: contractDiscountPercent",
+      "status": "not working",
+      "detail": "no visible control \"contractDiscountPercent\" on /discount-approvals"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#196",
+      "feature": "Sortable column: status",
+      "status": "not checkable",
+      "detail": "clicked \"status\": request now /api/v1/discount-approvals?page=1&pageSize=10&sortBy=status&sortOrder=desc&status=Pending, but the server answered the same rows (see the V-Backend list check)"
+    },
+    {
+      "side": "screen",
+      "kind": "page",
+      "part": "#196",
+      "feature": "Pagination: server-side, 10 per page",
+      "status": "not checkable",
+      "detail": "one page of records (Next has no next page)"
+    },
+    {
+      "side": "screen",
+      "kind": "action",
+      "part": "#196",
+      "feature": "Click > Approve or Reject -> POST /api/v1/discount-approvals/{approvalId}/decision",
+      "status": "not working",
+      "detail": "no visible control \"Approve\" on /discount-approvals"
+    },
+    {
+      "side": "screen",
+      "kind": "action",
+      "part": "#196",
+      "feature": "Click > Approve or Reject -> POST /api/v1/discount-approvals/{approvalId}/decision",
+      "status": "not working",
+      "detail": "no visible control \"Reject\" on /discount-approvals"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#196",
+      "feature": "On Load > Page > Discount Approvals -> GET /api/v1/users/me/permissions",
+      "status": "working",
+      "detail": "GET /api/v1/users/me/permissions called"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#196",
+      "feature": "On Load > Page > Discount Approvals -> GET /api/v1/discount-approvals/summary",
+      "status": "working",
+      "detail": "GET /api/v1/discount-approvals/summary called"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#199",
+      "feature": "On Load > Page > Part Resolution -> GET /api/v1/rfqs/{rfqId}/part-resolution",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs/{rfqId}/part-resolution called"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#199",
+      "feature": "Filter matchStatus: Matched",
+      "status": "not working",
+      "detail": "\"Matched\" is shown first (clicking it again changes nothing); after \"Superseded\", clicked \"Matched\": the request did not change and the rows shown stayed the same"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#199",
+      "feature": "Filter matchStatus: Superseded",
+      "status": "not working",
+      "detail": "\"Superseded\" is shown first (clicking it again changes nothing); after \"Matched\", clicked \"Superseded\": the request did not change and the rows shown stayed the same"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#199",
+      "feature": "Filter matchStatus: No Match",
+      "status": "not working",
+      "detail": "\"No Match\" is shown first (clicking it again changes nothing); after \"Matched\", clicked \"No Match\": the request did not change and the rows shown stayed the same"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#199",
+      "feature": "Sortable column: lineNumber",
+      "status": "not working",
+      "detail": "no visible control \"lineNumber\" on /part-resolution/RFQ-2026-04817"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#199",
+      "feature": "Sortable column: requestedPartNumber",
+      "status": "not working",
+      "detail": "no visible control \"requestedPartNumber\" on /part-resolution/RFQ-2026-04817"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#199",
+      "feature": "Sortable column: quotedPartNumber",
+      "status": "not working",
+      "detail": "no visible control \"quotedPartNumber\" on /part-resolution/RFQ-2026-04817"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#199",
+      "feature": "Sortable column: matchStatus",
+      "status": "not working",
+      "detail": "no visible control \"matchStatus\" on /part-resolution/RFQ-2026-04817"
+    },
+    {
+      "side": "screen",
+      "kind": "page",
+      "part": "#199",
+      "feature": "Pagination: client-side, 10 per page",
+      "status": "not checkable",
+      "detail": "one page of records (Next has no next page)"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#199",
+      "feature": "On Load > Page > Part Resolution -> GET /api/v1/rfqs/{rfqId}/part-resolution/summary",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs/{rfqId}/part-resolution/summary called"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#200",
+      "feature": "On Load > Page > RFQ Detail -> GET /api/v1/rfqs/{rfqId}/aog-timer",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs/{rfqId}/aog-timer called"
+    },
+    {
+      "side": "screen",
+      "kind": "action",
+      "part": "#200",
+      "feature": "Click > Acknowledge AOG -> POST /api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "status": "working",
+      "detail": "POST /api/v1/rfqs/RFQ-2026-04817/aog-acknowledgement sent"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#201",
+      "feature": "On Load > Page > Analyst Queue -> GET /api/v1/rfqs",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs called"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#201",
+      "feature": "Filter classification: RFQ",
+      "status": "working",
+      "detail": "\"RFQ\" is shown first (clicking it again changes nothing); after \"Follow-up\", clicked \"RFQ\": no new request (done on the screen); the rows shown changed (3 -> 4 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#201",
+      "feature": "Filter classification: Follow-up",
+      "status": "working",
+      "detail": "clicked \"Follow-up\": request now /api/v1/rfqs?page=1&pageSize=25&sortBy=priority&sortOrder=desc&classification=Follow-up; the rows shown changed (4 -> 3 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#201",
+      "feature": "Filter classification: Non-RFQ",
+      "status": "working",
+      "detail": "clicked \"Non-RFQ\": request now /api/v1/rfqs?page=1&pageSize=25&sortBy=priority&sortOrder=desc&classification=Non-RFQ; the rows shown changed (4 -> 2 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#201",
+      "feature": "Sortable column: priority",
+      "status": "working",
+      "detail": "clicked \"priority\": request now /api/v1/rfqs?page=1&pageSize=25&sortBy=priority&sortOrder=asc&classification=RFQ; the order shown changed (4 -> 4 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#201",
+      "feature": "Sortable column: receivedAt",
+      "status": "not working",
+      "detail": "no visible control \"receivedAt\" on /analyst-queue"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#201",
+      "feature": "Sortable column: customerName",
+      "status": "not working",
+      "detail": "no visible control \"customerName\" on /analyst-queue"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#201",
+      "feature": "Sortable column: channel",
+      "status": "working",
+      "detail": "clicked \"channel\": request now /api/v1/rfqs?page=1&pageSize=25&sortBy=channel&sortOrder=asc&classification=RFQ; the order shown changed (4 -> 4 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#201",
+      "feature": "Sortable column: status",
+      "status": "working",
+      "detail": "clicked \"status\": request now /api/v1/rfqs?page=1&pageSize=25&sortBy=status&sortOrder=asc&classification=RFQ; the order shown changed (4 -> 4 rows)"
+    },
+    {
+      "side": "screen",
+      "kind": "page",
+      "part": "#201",
+      "feature": "Pagination: server-side, 25 per page",
+      "status": "not checkable",
+      "detail": "one page of records (Next has no next page)"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#201",
+      "feature": "On Load > Page > Analyst Queue -> GET /api/v1/rfqs/summary",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs/summary called"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#201",
+      "feature": "On Load > Page > Analyst Queue -> GET /api/v1/rfqs/aog-pending",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs/aog-pending called"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#202",
+      "feature": "On Load > Page > Extracted Lines -> GET /api/v1/rfqs/{rfqId}/lines",
+      "status": "working",
+      "detail": "GET /api/v1/rfqs/{rfqId}/lines called"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#202",
+      "feature": "Filter reviewStatus: Needs Review",
+      "status": "not working",
+      "detail": "\"Needs Review\" is shown first (clicking it again changes nothing); after \"Confirmed\", clicked \"Needs Review\": the request did not change and the rows shown stayed the same"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#202",
+      "feature": "Filter reviewStatus: Confirmed",
+      "status": "not working",
+      "detail": "\"Confirmed\" is shown first (clicking it again changes nothing); after \"Needs Review\", clicked \"Confirmed\": the request did not change and the rows shown stayed the same"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#202",
+      "feature": "Sortable column: lineNumber",
+      "status": "not working",
+      "detail": "no visible control \"lineNumber\" on /extracted-lines/RFQ-2026-04817"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#202",
+      "feature": "Sortable column: partNumber",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#202",
+      "feature": "Sortable column: quantity",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#202",
+      "feature": "Sortable column: confidenceScore",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#202",
+      "feature": "Sortable column: reviewStatus",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "action",
+      "part": "#202",
+      "feature": "Click > Save Line -> PUT /api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#197",
+      "feature": "On Load > Page > Availability & Pricing -> GET /api/v1/rfqs/{rfqId}/availability-pricing",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#197",
+      "feature": "Filter priceSource: Contract",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "filter",
+      "part": "#197",
+      "feature": "Filter priceSource: List",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: lineNumber",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: quotedPartNumber",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: warehouse",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: conditionCode",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: availableQuantity",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: leadTimeDays",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "sort",
+      "part": "#197",
+      "feature": "Sortable column: unitPrice",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "page",
+      "part": "#197",
+      "feature": "Pagination: client-side, 6 per page",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "action",
+      "part": "#197",
+      "feature": "Click > Release Lines for Quoting -> POST /api/v1/rfqs/{rfqId}/release",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "load",
+      "part": "#203",
+      "feature": "On Load > Page > RFQ Detail -> GET /api/v1/rfqs/{rfqId}",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "Alternates at /alternates-panel",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "Discount Approvals at /discount-approvals",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "Availability and Pricing at /availability-pricing/{rfqId}",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "Part Resolution at /part-resolution/{rfqId}",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "RFQ Detail at /rfq-detail/{rfqId}",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "Analyst Queue at /analyst-queue",
+      "status": "not checked",
+      "detail": "time budget used up"
+    },
+    {
+      "side": "screen",
+      "kind": "route",
+      "part": "",
+      "feature": "Extracted Lines at /extracted-lines/{rfqId}",
+      "status": "not checked",
+      "detail": "time budget used up"
+    }
+  ]
+}

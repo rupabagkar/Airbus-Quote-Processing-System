@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-10T16:34:12.379Z",
+  "screens": [
+    {
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "findings": [
+        {
+          "rowNodeId": "139:1092",
+          "referenceRowNodeId": "139:1092",
+          "issues": [
+            {
+              "type": "RowHeightMismatch",
+              "reason": "Figma-expected height 101.0px vs rendered 80px — 21% drift exceeds the 15% floor"
+            }
+          ],
+          "severity": "moderate",
+          "confidence": "medium"
+        },
+        {
+          "rowNodeId": "139:1115",
+          "referenceRowNodeId": "139:1092",
+          "issues": [
+            {
+              "type": "BackgroundFillMismatch",
+              "reason": "Figma authors a real fill (rgb 249,251,252) but the rendered row has no background color at all"
+            },
+            {
+              "type": "RowHeightMismatch",
+              "reason": "Figma-expected height 607.0px vs rendered 58px — 90% drift exceeds the 15% floor"
+            }
+          ],
+          "severity": "major",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ],
+  "skipped": false,
+  "skipReason": null
+}

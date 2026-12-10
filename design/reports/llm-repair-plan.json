@@ -1,0 +1,1380 @@
+{
+  "generatedAt": "2026-12-10T16:36:05.282Z",
+  "screenCount": 9,
+  "totalPlans": 45,
+  "summary": {
+    "byRepairMode": {
+      "llm-assisted-future-patch-candidate": 38,
+      "deterministic-agent": 7
+    },
+    "byConfidenceTier": {
+      "medium": 38,
+      "high": 7
+    },
+    "allowedToAutoApplyCount": 0
+  },
+  "screens": [
+    {
+      "screenId": "01 · Analyst Queue",
+      "screenName": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:2"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-2",
+          "sourceIssueId": "delta-1",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-1"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I128:3;174:25655"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-3",
+          "sourceIssueId": "delta-2",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-2"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I128:3;174:25656"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-4",
+          "sourceIssueId": "delta-3",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-3"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:88"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-5",
+          "sourceIssueId": "delta-4",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-4"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:101"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-6",
+          "sourceIssueId": "delta-5",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-5"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:128"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-7",
+          "sourceIssueId": "delta-6",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-6"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:157"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-8",
+          "sourceIssueId": "delta-7",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-7"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I128:157;127:388"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-9",
+          "sourceIssueId": "delta-8",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-8"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:617"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-10",
+          "sourceIssueId": "delta-9",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-9"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "128:617"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-11",
+          "sourceIssueId": "delta-10",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-10"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-12",
+          "sourceIssueId": "delta-11",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-11"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-13",
+          "sourceIssueId": "delta-12",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-12"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "03 · Edit Line",
+      "screenName": "03 · Edit Line",
+      "route": "/edit-line",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I135:503;174:25655"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-2",
+          "sourceIssueId": "delta-1",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-1"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I135:503;174:25656"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-3",
+          "sourceIssueId": "delta-2",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-2"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:594"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-4",
+          "sourceIssueId": "delta-3",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-3"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:596"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-5",
+          "sourceIssueId": "delta-4",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-4"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:604"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-6",
+          "sourceIssueId": "delta-5",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-5"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:816"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-7",
+          "sourceIssueId": "delta-6",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-6"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:835"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-8",
+          "sourceIssueId": "delta-7",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-7"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:804"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-9",
+          "sourceIssueId": "delta-8",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-8"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "04 · Alternates Panel",
+      "screenName": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1097"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-2",
+          "sourceIssueId": "delta-1",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-1"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1109"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-3",
+          "sourceIssueId": "delta-2",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "minor",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-2"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1121"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-4",
+          "sourceIssueId": "delta-3",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-3"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1072"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-5",
+          "sourceIssueId": "delta-4",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-4"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1080"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-6",
+          "sourceIssueId": "delta-5",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-5"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1061"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-7",
+          "sourceIssueId": "delta-6",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-6"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:1061"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-8",
+          "sourceIssueId": "delta-7",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-7"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-9",
+          "sourceIssueId": "delta-8",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-8"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-10",
+          "sourceIssueId": "delta-9",
+          "sourceType": "p2a-delta",
+          "deltaType": "LayoutRelationshipDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "high",
+          "repairMode": "deterministic-agent",
+          "recommendedOwner": "LayoutOwnershipRepairAgent",
+          "repairStrategy": "Apply LayoutOwnershipRepairAgent to the already-detected LayoutRelationshipDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-9"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": []
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "06 · Discount Approvals",
+      "screenName": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "180:142"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-2",
+          "sourceIssueId": "delta-1",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-1"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I180:143;174:25655"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-3",
+          "sourceIssueId": "delta-2",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-2"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "I180:143;174:25656"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-4",
+          "sourceIssueId": "delta-3",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-3"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "180:240"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-5",
+          "sourceIssueId": "delta-4",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-4"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "180:247"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-6",
+          "sourceIssueId": "delta-5",
+          "sourceType": "p2a-delta",
+          "deltaType": "FlowPositionedComponentDelta",
+          "severity": "moderate",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md)",
+          "repairStrategy": "Apply Future patch candidate — flow-position drift correction (see SCREENREPAIRAGENT_STOPPING_POINT_ANALYSIS.md) to the already-detected FlowPositionedComponentDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-5"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "180:253"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-7",
+          "sourceIssueId": "delta-6",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-6"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "180:610"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "03 · Extracted Lines",
+      "screenName": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "135:457"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "04 · Part Resolution",
+      "screenName": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:667"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-2",
+          "sourceIssueId": "delta-1",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-1"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "139:667"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "05 · Availability & Pricing",
+      "screenName": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "176:1362"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        },
+        {
+          "planId": "plan-det-2",
+          "sourceIssueId": "delta-1",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-1"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "176:1362"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "06 · Decision",
+      "screenName": "06 · Decision",
+      "route": "/decision",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": [
+        {
+          "planId": "plan-det-1",
+          "sourceIssueId": "delta-0",
+          "sourceType": "p2a-delta",
+          "deltaType": "PaginationDuplicationDelta",
+          "severity": "major",
+          "llmConfidence": null,
+          "confidenceTier": "medium",
+          "repairMode": "llm-assisted-future-patch-candidate",
+          "recommendedOwner": "Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1)",
+          "repairStrategy": "Apply Future patch candidate — confirmed-duplicate pagination element removal (UI Fidelity Closure A1) to the already-detected PaginationDuplicationDelta finding.",
+          "reasoning": "Sourced directly from a P2A Visual Delta Report entry already marked repairable:true — deterministic evidence already solves this, no LLM reasoning was needed to route it.",
+          "evidence": {
+            "visualDeltaIds": [
+              "delta-0"
+            ],
+            "classificationIds": [],
+            "screenshots": {
+              "figma": null,
+              "generated": null
+            },
+            "irNodes": [
+              "180:953"
+            ]
+          },
+          "allowedToAutoApply": false,
+          "requiresValidation": true,
+          "requiresHumanReview": false
+        }
+      ]
+    },
+    {
+      "screenId": "/rfq-detail",
+      "screenName": null,
+      "route": "/rfq-detail",
+      "generatedAt": "2026-12-10T16:36:05.282Z",
+      "plans": []
+    }
+  ]
+}

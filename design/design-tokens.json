@@ -1,0 +1,1085 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "generatedAt": "2026-12-10T16:25:48.252Z",
+  "source": "post-generation-extraction",
+  "tokens": [
+    {
+      "name": "--spacing-h-1431",
+      "value": "1431px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-28",
+      "value": "28px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-28",
+      "value": "28px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-gap-10",
+      "value": "10px",
+      "type": "spacing",
+      "category": "gap",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-gap-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "gap",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-16",
+      "value": "16px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-16",
+      "value": "16px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-px-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "px",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-mx-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "mx",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-py-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "py",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-my-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "my",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-gap-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "gap",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-103",
+      "value": "103px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-10",
+      "value": "10px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-10",
+      "value": "10px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-18",
+      "value": "18px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-18",
+      "value": "18px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-73",
+      "value": "73px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-10",
+      "value": "10px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-10",
+      "value": "10px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-1440",
+      "value": "1440px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-900",
+      "value": "900px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-220",
+      "value": "220px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-56",
+      "value": "56px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-31",
+      "value": "31px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-42",
+      "value": "42px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-33",
+      "value": "33px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-20",
+      "value": "20px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-30",
+      "value": "30px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-13",
+      "value": "13px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-47",
+      "value": "47px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-38",
+      "value": "38px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-119",
+      "value": "119px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-18",
+      "value": "18px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-1",
+      "value": "1px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-1",
+      "value": "1px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-64",
+      "value": "64px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-30",
+      "value": "30px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-36",
+      "value": "36px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-36",
+      "value": "36px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-1",
+      "value": "1px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-24",
+      "value": "24px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-32",
+      "value": "32px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-32",
+      "value": "32px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-19",
+      "value": "19px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-59",
+      "value": "59px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-12",
+      "value": "12px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-12",
+      "value": "12px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-24",
+      "value": "24px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-26",
+      "value": "26px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-26",
+      "value": "26px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-4",
+      "value": "4px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-305",
+      "value": "305px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-p-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "p",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-6",
+      "value": "6px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-320",
+      "value": "320px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-12",
+      "value": "12px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-12",
+      "value": "12px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-168",
+      "value": "168px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-212",
+      "value": "212px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-84",
+      "value": "84px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-34",
+      "value": "34px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-34",
+      "value": "34px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-4",
+      "value": "4px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-100",
+      "value": "100px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-37",
+      "value": "37px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-22",
+      "value": "22px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-21",
+      "value": "21px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-gap-11",
+      "value": "11px",
+      "type": "spacing",
+      "category": "gap",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-7",
+      "value": "7px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-7",
+      "value": "7px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-1",
+      "value": "1px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-8",
+      "value": "8px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-8",
+      "value": "8px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pr-16",
+      "value": "16px",
+      "type": "spacing",
+      "category": "pr",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-16",
+      "value": "16px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-65",
+      "value": "65px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-gap-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "gap",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-29",
+      "value": "29px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-21",
+      "value": "21px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-33",
+      "value": "33px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-57",
+      "value": "57px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-38",
+      "value": "38px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-37",
+      "value": "37px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-72",
+      "value": "72px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-161",
+      "value": "161px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pl-42",
+      "value": "42px",
+      "type": "spacing",
+      "category": "pl",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-68",
+      "value": "68px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-1048",
+      "value": "1048px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-640",
+      "value": "640px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-80",
+      "value": "80px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-20",
+      "value": "20px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-70",
+      "value": "70px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-88",
+      "value": "88px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-96",
+      "value": "96px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-114",
+      "value": "114px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-111",
+      "value": "111px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-74",
+      "value": "74px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-101",
+      "value": "101px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-132",
+      "value": "132px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-78",
+      "value": "78px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--color-bg-6750a4",
+      "value": "#6750a4",
+      "type": "color",
+      "category": "bg",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-1241",
+      "value": "1241px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-83",
+      "value": "83px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-22",
+      "value": "22px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-40",
+      "value": "40px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-82",
+      "value": "82px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-159",
+      "value": "159px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-gap-14",
+      "value": "14px",
+      "type": "spacing",
+      "category": "gap",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-250",
+      "value": "250px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-148",
+      "value": "148px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-56",
+      "value": "56px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-40",
+      "value": "40px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-94",
+      "value": "94px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-49",
+      "value": "49px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-35",
+      "value": "35px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-347",
+      "value": "347px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-345",
+      "value": "345px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-164",
+      "value": "164px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-px-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "px",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-mx-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "mx",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-py-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "py",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-my-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "my",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-287",
+      "value": "287px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-48",
+      "value": "48px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-8",
+      "value": "8px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-17",
+      "value": "17px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pt-12",
+      "value": "12px",
+      "type": "spacing",
+      "category": "pt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-pb-12",
+      "value": "12px",
+      "type": "spacing",
+      "category": "pb",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-p-9",
+      "value": "9px",
+      "type": "spacing",
+      "category": "p",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-5",
+      "value": "5px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-h-5",
+      "value": "5px",
+      "type": "spacing",
+      "category": "h",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-mt-3",
+      "value": "3px",
+      "type": "spacing",
+      "category": "mt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-mt-2",
+      "value": "2px",
+      "type": "spacing",
+      "category": "mt",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-71",
+      "value": "71px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    },
+    {
+      "name": "--spacing-w-50",
+      "value": "50px",
+      "type": "spacing",
+      "category": "w",
+      "source": "generated-code"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "userId": "cmrkmpc39002cuoxead298lsy",
+  "projectId": "AIRBQUOTE-Q66",
+  "generatedAt": "2026-12-10T17:03:34.971Z",
+  "rootDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System",
+  "scope": "greenfield",
+  "status": "generation-succeeded-unresolved-issues-remain",
+  "statusLabel": "Generation succeeded, but unresolved issues remain",
+  "llmUsage": {
+    "available": true,
+    "runId": "no-correlation-id",
+    "calls": 69,
+    "totals": {
+      "calls": 69,
+      "callsOk": 69,
+      "callsFailed": 0,
+      "callsWithUsage": 69,
+      "callsWithoutUsage": 0,
+      "inputTokens": 138,
+      "outputTokens": 192181,
+      "totalTokens": 192319,
+      "durationMs": 2035786,
+      "usageAvailable": true
+    },
+    "byAgent": {
+      "StoryPlanner": {
+        "calls": 3,
+        "callsOk": 3,
+        "callsFailed": 0,
+        "callsWithUsage": 3,
+        "callsWithoutUsage": 0,
+        "inputTokens": 6,
+        "outputTokens": 55923,
+        "totalTokens": 55929,
+        "durationMs": 499253,
+        "usageAvailable": true
+      },
+      "SemanticContextExtractionAgent": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 90378,
+        "totalTokens": 90396,
+        "durationMs": 842060,
+        "usageAvailable": true
+      },
+      "SemanticFusionAgent": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 30674,
+        "totalTokens": 30692,
+        "durationMs": 341799,
+        "usageAvailable": true
+      },
+      "APIAgent": {
+        "calls": 1,
+        "callsOk": 1,
+        "callsFailed": 0,
+        "callsWithUsage": 1,
+        "callsWithoutUsage": 0,
+        "inputTokens": 2,
+        "outputTokens": 1075,
+        "totalTokens": 1077,
+        "durationMs": 16026,
+        "usageAvailable": true
+      },
+      "APIContractPrepass": {
+        "calls": 1,
+        "callsOk": 1,
+        "callsFailed": 0,
+        "callsWithUsage": 1,
+        "callsWithoutUsage": 0,
+        "inputTokens": 2,
+        "outputTokens": 1361,
+        "totalTokens": 1363,
+        "durationMs": 21261,
+        "usageAvailable": true
+      },
+      "Orchestrator": {
+        "calls": 46,
+        "callsOk": 46,
+        "callsFailed": 0,
+        "callsWithUsage": 46,
+        "callsWithoutUsage": 0,
+        "inputTokens": 92,
+        "outputTokens": 12770,
+        "totalTokens": 12862,
+        "durationMs": 315387,
+        "usageAvailable": true
+      }
+    },
+    "byComponent": {
+      "StoryPlanner": {
+        "calls": 3,
+        "callsOk": 3,
+        "callsFailed": 0,
+        "callsWithUsage": 3,
+        "callsWithoutUsage": 0,
+        "inputTokens": 6,
+        "outputTokens": 55923,
+        "totalTokens": 55929,
+        "durationMs": 499253,
+        "usageAvailable": true
+      },
+      "SemanticIR": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 90378,
+        "totalTokens": 90396,
+        "durationMs": 842060,
+        "usageAvailable": true
+      },
+      "SemanticContext": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 30674,
+        "totalTokens": 30692,
+        "durationMs": 341799,
+        "usageAvailable": true
+      },
+      "APIAgent": {
+        "calls": 1,
+        "callsOk": 1,
+        "callsFailed": 0,
+        "callsWithUsage": 1,
+        "callsWithoutUsage": 0,
+        "inputTokens": 2,
+        "outputTokens": 1075,
+        "totalTokens": 1077,
+        "durationMs": 16026,
+        "usageAvailable": true
+      },
+      "APIContractPrepass": {
+        "calls": 1,
+        "callsOk": 1,
+        "callsFailed": 0,
+        "callsWithUsage": 1,
+        "callsWithoutUsage": 0,
+        "inputTokens": 2,
+        "outputTokens": 1361,
+        "totalTokens": 1363,
+        "durationMs": 21261,
+        "usageAvailable": true
+      },
+      "Orchestrator": {
+        "calls": 46,
+        "callsOk": 46,
+        "callsFailed": 0,
+        "callsWithUsage": 46,
+        "callsWithoutUsage": 0,
+        "inputTokens": 92,
+        "outputTokens": 12770,
+        "totalTokens": 12862,
+        "durationMs": 315387,
+        "usageAvailable": true
+      }
+    },
+    "byProvider": {
+      "claude-cli": {
+        "calls": 69,
+        "callsOk": 69,
+        "callsFailed": 0,
+        "callsWithUsage": 69,
+        "callsWithoutUsage": 0,
+        "inputTokens": 138,
+        "outputTokens": 192181,
+        "totalTokens": 192319,
+        "durationMs": 2035786,
+        "usageAvailable": true
+      }
+    },
+    "providers": [
+      "claude-cli"
+    ],
+    "models": [
+      "claude-opus-5"
+    ]
+  },
+  "llmUsageText": "LLM usage — run totals\n\nAPIAgent — 1 call\n  Input Tokens: 2\n  Output Tokens: 1075\n  Total Tokens: 1077\n  Duration: 16s\n\nAPIContractPrepass — 1 call\n  Input Tokens: 2\n  Output Tokens: 1361\n  Total Tokens: 1363\n  Duration: 21s\n\nOrchestrator — 46 calls\n  Input Tokens: 92\n  Output Tokens: 12770\n  Total Tokens: 12862\n  Duration: 315s\n\nSemanticContext — 9 calls\n  Input Tokens: 18\n  Output Tokens: 30674\n  Total Tokens: 30692\n  Duration: 342s\n\nSemanticIR — 9 calls\n  Input Tokens: 18\n  Output Tokens: 90378\n  Total Tokens: 90396\n  Duration: 842s\n\nStoryPlanner — 3 calls\n  Input Tokens: 6\n  Output Tokens: 55923\n  Total Tokens: 55929\n  Duration: 499s\n\nRun totals — 69 calls across Claude CLI\n  Input Tokens: 138\n  Output Tokens: 192181\n  Total Tokens: 192319\n  Duration: 2036s",
+  "finalStatus": {
+    "uiBuilderStatus": "passed",
+    "semanticContextStatus": "passed",
+    "securityAuditStatus": "passed",
+    "qualityAgentStatus": "passed",
+    "visualValidationStatus": "passed",
+    "screenRepairStatus": "not-run",
+    "buildStatus": "passed",
+    "screenshotStatus": "passed",
+    "regressionStatus": "passed",
+    "finalExitCode": 0,
+    "finalExitCodeOwner": "V-Trace",
+    "finalExitCodeReason": "texts 0/0, endpoints 18/18 (0 no screen calls), 0 control(s) the story names not connected, 83 design control(s) the story gives no behaviour, 5 page(s) nothing links to, 0 traced but no generated test exercises it (design/reports/rule-trace.json)",
+    "userVisibleStatus": "generation-succeeded-unresolved-issues-remain",
+    "userVisibleStatusLabel": "Generation succeeded, but unresolved issues remain"
+  }
+}

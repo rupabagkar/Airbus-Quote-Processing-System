@@ -1,0 +1,29 @@
+.sc-line-status, .sc-line-status * {
+  box-sizing: border-box;
+}
+
+.sc-line-status__n0 {
+  background-color: #edf5f9;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  padding: 3px 8px 3px 8px;
+}
+
+.sc-line-status__n1 {
+  width: 12px;
+  flex-shrink: 0;
+  height: 12px;
+  position: relative;
+}
+
+.sc-line-status__n2 {
+  color: #546979;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}

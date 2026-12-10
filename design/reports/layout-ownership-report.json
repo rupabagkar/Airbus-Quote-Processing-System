@@ -1,0 +1,194 @@
+{
+  "projectDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+  "baseUrl": "http://localhost:5173",
+  "routes": [
+    {
+      "route": "/analyst-queue",
+      "findings": [
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "128:70",
+          "authoredHeight": 129,
+          "renderedHeight": 169,
+          "overshootPx": 40,
+          "evidence": "Row 128:70 is one line in the design (129px) but renders 169px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "128:71",
+          "authoredHeight": 129,
+          "renderedHeight": 169,
+          "overshootPx": 40,
+          "evidence": "Row 128:71 is one line in the design (129px) but renders 169px tall - its items wrapped."
+        },
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "nodeId": "128:72",
+          "authoredHeight": 127,
+          "renderedHeight": 167,
+          "overshootPx": 40,
+          "evidence": "Node 128:72 authored at 127px tall but renders at 167px (+40px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+        },
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "nodeId": "128:73",
+          "authoredHeight": 127,
+          "renderedHeight": 167,
+          "overshootPx": 40,
+          "evidence": "Node 128:73 authored at 127px tall but renders at 167px (+40px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "128:85",
+          "authoredHeight": 129,
+          "renderedHeight": 169,
+          "overshootPx": 40,
+          "evidence": "Row 128:85 is one line in the design (129px) but renders 169px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "128:98",
+          "authoredHeight": 129,
+          "renderedHeight": 169,
+          "overshootPx": 40,
+          "evidence": "Row 128:98 is one line in the design (129px) but renders 169px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "128:111",
+          "authoredHeight": 129,
+          "renderedHeight": 169,
+          "overshootPx": 40,
+          "evidence": "Row 128:111 is one line in the design (129px) but renders 169px tall - its items wrapped."
+        },
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "nodeId": "128:112",
+          "authoredHeight": 127,
+          "renderedHeight": 167,
+          "overshootPx": 40,
+          "evidence": "Node 128:112 authored at 127px tall but renders at 167px (+40px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "128:119",
+          "authoredHeight": 40,
+          "renderedHeight": 80,
+          "overshootPx": 40,
+          "evidence": "Row 128:119 is one line in the design (40px) but renders 80px tall - its items wrapped."
+        }
+      ]
+    },
+    {
+      "route": "/rfq-detail",
+      "findings": []
+    },
+    {
+      "route": "/extracted-lines",
+      "findings": []
+    },
+    {
+      "route": "/edit-line",
+      "findings": [
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "135:559",
+          "authoredHeight": 43,
+          "renderedHeight": 89,
+          "overshootPx": 46,
+          "evidence": "Row 135:559 is one line in the design (43px) but renders 89px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "135:560",
+          "authoredHeight": 43,
+          "renderedHeight": 89,
+          "overshootPx": 46,
+          "evidence": "Row 135:560 is one line in the design (43px) but renders 89px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "135:566",
+          "authoredHeight": 43,
+          "renderedHeight": 89,
+          "overshootPx": 46,
+          "evidence": "Row 135:566 is one line in the design (43px) but renders 89px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "135:572",
+          "authoredHeight": 43,
+          "renderedHeight": 89,
+          "overshootPx": 46,
+          "evidence": "Row 135:572 is one line in the design (43px) but renders 89px tall - its items wrapped."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "135:578",
+          "authoredHeight": 43,
+          "renderedHeight": 89,
+          "overshootPx": 46,
+          "evidence": "Row 135:578 is one line in the design (43px) but renders 89px tall - its items wrapped."
+        },
+        {
+          "type": "WIDTH_COLLAPSE_CONFLICT",
+          "nodeId": "135:834",
+          "parentNodeId": "135:830",
+          "authoredWidth": 149,
+          "renderedWidth": 36,
+          "ratio": 0.24,
+          "parentRenderedWidth": 478,
+          "evidence": "Node 135:834 authored at 149px wide but renders at only 36px (24%) despite carrying real text content."
+        }
+      ]
+    },
+    {
+      "route": "/part-resolution",
+      "findings": []
+    },
+    {
+      "route": "/alternates-panel",
+      "findings": [
+        {
+          "type": "EXPANDED_CONTENT_UNDER_MEASURED",
+          "nodeId": "139:729",
+          "authoredHeight": 51,
+          "renderedHeight": 87,
+          "overshootPx": 36,
+          "evidence": "Node 139:729 authored at 51px tall but renders at 87px (+36px) - the generator measured/reserved a shorter (likely collapsed) state than what actually renders."
+        },
+        {
+          "type": "SINGLE_ROW_WRAPPED",
+          "nodeId": "139:731",
+          "authoredHeight": 24,
+          "renderedHeight": 60,
+          "overshootPx": 36,
+          "evidence": "Row 139:731 is one line in the design (24px) but renders 60px tall - its items wrapped."
+        },
+        {
+          "type": "WIDTH_COLLAPSE_CONFLICT",
+          "nodeId": "139:1099",
+          "parentNodeId": "139:1093",
+          "authoredWidth": 77,
+          "renderedWidth": 42,
+          "ratio": 0.55,
+          "parentRenderedWidth": 438,
+          "evidence": "Node 139:1099 authored at 77px wide but renders at only 42px (55%) despite carrying real text content."
+        }
+      ]
+    },
+    {
+      "route": "/availability-pricing",
+      "findings": []
+    },
+    {
+      "route": "/discount-approvals",
+      "findings": []
+    },
+    {
+      "route": "/decision",
+      "findings": []
+    }
+  ],
+  "status": "fail"
+}

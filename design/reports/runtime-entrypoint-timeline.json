@@ -1,0 +1,184 @@
+[
+  {
+    "afterAgent": "StoryPlanner",
+    "at": "2026-12-10T16:11:31.356Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "ProjectArchitect",
+    "at": "2026-12-10T16:11:31.401Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "UIUXAnalyser",
+    "at": "2026-12-10T16:12:53.178Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "SemanticContextExtractionAgent",
+    "at": "2026-12-10T16:17:45.871Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "HierarchyPreservationAgent",
+    "at": "2026-12-10T16:17:47.554Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "SemanticFusionAgent",
+    "at": "2026-12-10T16:20:00.145Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "AssetManager",
+    "at": "2026-12-10T16:20:00.392Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "APIContractPrepass",
+    "at": "2026-12-10T16:20:25.468Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "APIAgent",
+    "at": "2026-12-10T16:20:25.479Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "UIBuilder",
+    "at": "2026-12-10T16:27:46.373Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "SecurityAuditor",
+    "at": "2026-12-10T16:28:35.768Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "QualityAgent",
+    "at": "2026-12-10T16:28:35.790Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "TestingAgent",
+    "at": "2026-12-10T16:30:18.103Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "PerformanceOptimizationAgent",
+    "at": "2026-12-10T16:30:19.178Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "AccessibilityAuditorAgent",
+    "at": "2026-12-10T16:30:19.526Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "SEOOptimizationAgent",
+    "at": "2026-12-10T16:30:19.981Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "VisualRegressionTestingAgent",
+    "at": "2026-12-10T16:30:20.452Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "NavigationGraphValidator",
+    "at": "2026-12-10T16:30:21.946Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "GeometryCorrector",
+    "at": "2026-12-10T16:30:22.589Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "VisualValidator",
+    "at": "2026-12-10T16:31:09.529Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "NavigationPatcher",
+    "at": "2026-12-10T16:31:10.173Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "BrownfieldRouteManager",
+    "at": "2026-12-10T16:31:10.495Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "ConfidenceAuditor",
+    "at": "2026-12-10T16:31:10.862Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "ErrorRecoveryAgent",
+    "at": "2026-12-10T16:31:11.173Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "AngularModernizer",
+    "at": "2026-12-10T16:31:12.863Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  },
+  {
+    "afterAgent": "DependencyInstaller",
+    "at": "2026-12-10T16:31:15.578Z",
+    "activeRouteTree": null,
+    "disconnectedRouteTrees": [],
+    "status": "fail"
+  }
+]

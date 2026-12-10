@@ -1,0 +1,2779 @@
+{
+  "schemaVersion": "1",
+  "promptVersion": "18",
+  "kernelVersion": "7",
+  "hash": "e62f2c79b3706d66",
+  "ticketId": "#206",
+  "generatedAt": "2026-12-10T16:11:23.943Z",
+  "rawResponse": {
+    "summary": "Large multi-part epic (8 story parts) covering Airbus/Satair RFQ intake, extraction, part resolution, availability & pricing, AOG acknowledgement timers and discount approvals. The deterministic pass already captured API contracts, collection/table definitions, field validation and the error/loading flows. Genuine gaps remaining are: business behaviour stated as state transitions and eligibility (classification before queueing, match statuses, release/held states, supersession display), role/permission-gated visibility, the display/format rules (currency with two decimals, points difference, requested part kept visible), the filter option sets and their defaults as selectable controls, the empty-state message for alternates, and the two named searches over the Resolved Lines and Analyst Queue tables.",
+    "deliveryContext": {
+      "deliveryType": "",
+      "deliveryTypeEvidence": "",
+      "screenName": "",
+      "screenNameEvidence": "",
+      "componentName": "",
+      "componentNameEvidence": "",
+      "confidence": "low"
+    },
+    "businessRequirements": [
+      {
+        "id": "br-1",
+        "description": "A held line is not released for quoting until a Sales Manager approves the discount.",
+        "actor": "Sales Manager",
+        "trigger": "",
+        "preconditions": [
+          "the line is held"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the line stays unreleased for quoting until the Sales Manager approves the discount",
+        "evidenceLines": [
+          "L11"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-2",
+        "description": "An approved discount releases the line; a rejected discount keeps the line held with the contract discount.",
+        "actor": "",
+        "trigger": "the discount decision is recorded",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "approved: the line is released; rejected: the line stays held with the contract discount",
+        "evidenceLines": [
+          "L15"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-3",
+        "description": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description.",
+        "actor": "",
+        "trigger": "part resolution of the line",
+        "preconditions": [
+          "the line's part number exists in the Satair catalogue"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the line is shown as Matched with the catalogue description",
+        "evidenceLines": [
+          "L25"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-4",
+        "description": "A line whose requested part is superseded is shown as Superseded and the replacement part becomes the quoted part number, while the requested part number stays visible next to it.",
+        "actor": "",
+        "trigger": "part resolution of the line",
+        "preconditions": [
+          "the requested part is superseded"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the line is shown as Superseded, the replacement part is the quoted part number and the requested part number remains visible next to the quoted replacement part",
+        "evidenceLines": [
+          "L26-L27"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-5",
+        "description": "A line with no catalogue match is shown as No Match and flagged for analyst review.",
+        "actor": "",
+        "trigger": "part resolution of the line",
+        "preconditions": [
+          "the line has no catalogue match"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the line is shown as No Match and flagged for analyst review",
+        "evidenceLines": [
+          "L28"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-6",
+        "description": "An acknowledgement made within 15 minutes is recorded as Within target.",
+        "actor": "",
+        "trigger": "the AOG acknowledgement is recorded",
+        "preconditions": [
+          "the acknowledgement happens within 15 minutes"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the acknowledgement is recorded as Within target",
+        "evidenceLines": [
+          "L37"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-7",
+        "description": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue.",
+        "actor": "",
+        "trigger": "a message is captured",
+        "preconditions": [
+          "the message has been classified"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue",
+        "evidenceLines": [
+          "L44"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-8",
+        "description": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown.",
+        "actor": "",
+        "trigger": "an RFQ is captured and evaluated for urgency",
+        "preconditions": [
+          "the subject or body contains 'AOG' or 'Aircraft on Ground'"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the RFQ is flagged as AOG and the detected indicator is shown",
+        "evidenceLines": [
+          "L45"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-9",
+        "description": "An RFQ with no urgency indicator is not flagged as AOG and keeps its normal queue position.",
+        "actor": "",
+        "trigger": "an RFQ is captured and evaluated for urgency",
+        "preconditions": [
+          "the RFQ has no urgency indicator"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the RFQ is not flagged as AOG and keeps its normal queue position",
+        "evidenceLines": [
+          "L47"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-10",
+        "description": "Lines whose confidence score is below the review threshold are marked Needs Review and highlighted.",
+        "actor": "",
+        "trigger": "extracted lines are rendered",
+        "preconditions": [
+          "the line's confidence score is below the review threshold"
+        ],
+        "businessRules": [],
+        "expectedOutcome": "the line is marked Needs Review and highlighted",
+        "evidenceLines": [
+          "L57"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-11",
+        "description": "Saving a line changes the line to Confirmed and confirms the save with the message 'Line saved'.",
+        "actor": "",
+        "trigger": "saving a line",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "'Line saved' is shown and the line changes to Confirmed",
+        "evidenceLines": [
+          "L60"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-12",
+        "description": "Extraction works for email body, Excel, PDF and scanned RFQs.",
+        "actor": "",
+        "trigger": "",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "extraction is supported for email body, Excel, PDF and scanned RFQs",
+        "evidenceLines": [
+          "L61"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-13",
+        "description": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record.",
+        "actor": "",
+        "trigger": "an RFQ record is created from a captured message",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "attachments of those file types are linked to the RFQ record",
+        "evidenceLines": [
+          "L78"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-14",
+        "description": "Each resolved line shows warehouse, condition code, available quantity and lead time in days, and a part held in several warehouses is shown as one row per warehouse.",
+        "actor": "",
+        "trigger": "",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "one row per warehouse is shown for a part held in several warehouses, each with warehouse, condition code, available quantity and lead time in days",
+        "evidenceLines": [
+          "L66"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-15",
+        "description": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter.",
+        "actor": "",
+        "trigger": "Refresh",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the summary chips and the Discount Approvals table are reloaded and the selected status filter is kept",
+        "evidenceLines": [
+          "L19"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-16",
+        "description": "The RFQ intake job runs on a schedule, capturing messages every 5 minutes.",
+        "actor": "",
+        "trigger": "On Load > Scheduler > RFQ Intake Job",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the intake job runs every 5 minutes",
+        "evidenceLines": [
+          "L908-L909"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-17",
+        "description": "Release Lines for Quoting first opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines sends the request and Cancel closes it without saving.",
+        "actor": "",
+        "trigger": "Click > Release Lines for Quoting",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the confirmation dialog is shown and only confirmation sends the release request",
+        "evidenceLines": [
+          "L862"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-18",
+        "description": "Approve sends decision Approved, Reject sends decision Rejected, and Cancel closes the Decision dialog without saving.",
+        "actor": "",
+        "trigger": "Click > Approve or Reject",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the matching decision value is sent, or the dialog closes with nothing saved",
+        "evidenceLines": [
+          "L273"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-19",
+        "description": "Acknowledge AOG has no input fields: it sends acknowledgedBy as the signed-in user and priorityHandlingStarted true.",
+        "actor": "",
+        "trigger": "Click > Acknowledge AOG",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the acknowledgement is sent with the signed-in user and priority handling started, without any analyst input",
+        "evidenceLines": [
+          "L492"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-20",
+        "description": "The customer name and code are shown above the Extracted Lines table together with their confidence score.",
+        "actor": "",
+        "trigger": "",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the customer name and code with their confidence score are displayed above the table",
+        "evidenceLines": [
+          "L55"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-21",
+        "description": "The summary above the Resolved Lines table shows Total lines, Matched, Superseded and No Match counts for the RFQ.",
+        "actor": "",
+        "trigger": "",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the four counts for the RFQ are shown above the table",
+        "evidenceLines": [
+          "L31"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-22",
+        "description": "Clicking Edit on a row of the Extracted Lines Table fills the Edit Line form with that line's partNumber, quantity and reviewStatus.",
+        "actor": "",
+        "trigger": "Click > Edit on a row of the Extracted Lines Table",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the Edit Line form is prefilled with the row's partNumber, quantity and reviewStatus",
+        "evidenceLines": [
+          "L756"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-23",
+        "description": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments.",
+        "actor": "",
+        "trigger": "opening an RFQ",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the RFQ's channel, received time, sender, subject, body, status and attachments are shown, with a loading indicator until the data returns",
+        "evidenceLines": [
+          "L81"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "id": "br-24",
+        "description": "rfqId and lineId are optional query parameters on the discount approvals request; when given, the table shows only that line's approvals.",
+        "actor": "",
+        "trigger": "",
+        "preconditions": [],
+        "businessRules": [],
+        "expectedOutcome": "the Discount Approvals table is scoped to the given line when rfqId and lineId are supplied",
+        "evidenceLines": [
+          "L214"
+        ],
+        "evidence": "",
+        "confidence": "medium"
+      }
+    ],
+    "uiChanges": [
+      {
+        "screenName": "Availability and Pricing",
+        "componentType": "text",
+        "label": "Unit prices",
+        "fieldName": "unitPrice",
+        "action": "add",
+        "interaction": "Unit prices are shown in the RFQ currency with two decimals.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-1",
+        "evidenceLines": [
+          "L71"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Discount Approvals",
+        "componentType": "text",
+        "label": "Requested Discount %",
+        "fieldName": "discountPercent",
+        "action": "modify",
+        "interaction": "Shows the difference from the contract discount in points, for example '+6.5 pts'.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-2",
+        "evidenceLines": [
+          "L21"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Availability and Pricing",
+        "componentType": "button",
+        "label": "View Discount Status",
+        "fieldName": "discountStatus",
+        "action": "add",
+        "interaction": "A held line shows Discount Status Held and a View Discount Status button; other lines show —.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-3",
+        "evidenceLines": [
+          "L72"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Availability and Pricing",
+        "componentType": "button",
+        "label": "Release Lines for Quoting",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-4",
+        "evidenceLines": [
+          "L73"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Extracted Lines",
+        "componentType": "button",
+        "label": "Save Line",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "Save Line is disabled until Part Number and Quantity are valid.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-5",
+        "evidenceLines": [
+          "L59"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "RFQ Detail",
+        "componentType": "button",
+        "label": "Acknowledge AOG",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "Clicking Acknowledge AOG stops the timer; it is shown only for RFQs flagged as AOG.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-6",
+        "evidenceLines": [
+          "L36",
+          "L39"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Discount Approvals",
+        "componentType": "banner",
+        "label": "Showing approvals for first — opened from Availability & Pricing.",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "Shown when the page is opened from Availability & Pricing with an rfqId; Dismiss hides the notice.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-7",
+        "evidenceLines": [
+          "L20"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Analyst Queue",
+        "componentType": "card",
+        "label": "AOG cards",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "One card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button; AOG requests are shown as cards above the table.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-8",
+        "evidenceLines": [
+          "L590",
+          "L651"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Discount Approvals",
+        "componentType": "button",
+        "label": "Refresh",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-9",
+        "evidenceLines": [
+          "L19"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Part Resolution",
+        "componentType": "button",
+        "label": "View Alternates",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "View Alternates is on each row of the Resolved Lines Table; the clicked row's lineId and the current rfqId are sent.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-10",
+        "evidenceLines": [
+          "L158-L159"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Analyst Queue",
+        "componentType": "kpi",
+        "label": "KPIs",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-11",
+        "evidenceLines": [
+          "L620"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "screenName": "Discount Approvals",
+        "componentType": "chips",
+        "label": "Summary chips",
+        "fieldName": "",
+        "action": "add",
+        "interaction": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today.",
+        "defaultValue": "",
+        "supportedValues": [],
+        "id": "ui-12",
+        "evidenceLines": [
+          "L322"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "apiChanges": [
+      {
+        "intent": "unknown",
+        "operationEffect": "status-change",
+        "resource": "discount approval",
+        "method": "",
+        "path": "",
+        "trigger": "unknown",
+        "requestFields": [],
+        "responseFields": [],
+        "pathParameters": [],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-1",
+        "evidenceLines": [
+          "L10"
+        ],
+        "evidence": "",
+        "confidence": "medium"
+      },
+      {
+        "intent": "unknown",
+        "operationEffect": "status-change",
+        "resource": "message classification",
+        "method": "",
+        "path": "",
+        "trigger": "unknown",
+        "requestFields": [],
+        "responseFields": [],
+        "pathParameters": [],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-2",
+        "evidenceLines": [
+          "L44"
+        ],
+        "evidence": "",
+        "confidence": "medium"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "alternate parts for an RFQ line",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+        "trigger": "on-click",
+        "requestFields": [],
+        "responseFields": [
+          "lineId",
+          "customerCode",
+          "fleet"
+        ],
+        "pathParameters": [
+          "rfqId",
+          "lineId"
+        ],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-3",
+        "evidenceLines": [
+          "L140-L144"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "discount requests",
+        "method": "GET",
+        "path": "/api/v1/discount-approvals",
+        "trigger": "on-load",
+        "requestFields": [],
+        "responseFields": [
+          "page",
+          "pageSize",
+          "totalCount"
+        ],
+        "pathParameters": [],
+        "queryParameters": [
+          "status",
+          "rfqId",
+          "lineId",
+          "sortBy",
+          "sortOrder",
+          "page",
+          "pageSize"
+        ],
+        "contentType": "",
+        "id": "api-4",
+        "evidenceLines": [
+          "L205-L213",
+          "L231-L233"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "classified RFQs",
+        "method": "GET",
+        "path": "/api/v1/rfqs",
+        "trigger": "on-load",
+        "requestFields": [],
+        "responseFields": [
+          "page",
+          "pageSize",
+          "totalCount"
+        ],
+        "pathParameters": [],
+        "queryParameters": [
+          "classification",
+          "search",
+          "sortBy",
+          "sortOrder",
+          "priority",
+          "page",
+          "pageSize"
+        ],
+        "contentType": "",
+        "id": "api-5",
+        "evidenceLines": [
+          "L541-L549",
+          "L576-L578"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "extracted RFQ lines",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/lines",
+        "trigger": "on-load",
+        "requestFields": [],
+        "responseFields": [
+          "rfqId",
+          "customer",
+          "name",
+          "customerCode",
+          "confidenceScore",
+          "reviewThreshold"
+        ],
+        "pathParameters": [
+          "rfqId"
+        ],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-6",
+        "evidenceLines": [
+          "L690-L696"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "availability and pricing for the RFQ",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+        "trigger": "on-load",
+        "requestFields": [],
+        "responseFields": [
+          "rfqId",
+          "currency"
+        ],
+        "pathParameters": [
+          "rfqId"
+        ],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-7",
+        "evidenceLines": [
+          "L796-L798"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "create",
+        "resource": "RFQ record attachments",
+        "method": "POST",
+        "path": "/api/v1/rfqs",
+        "trigger": "unknown",
+        "requestFields": [
+          "fileName",
+          "contentType",
+          "sizeBytes"
+        ],
+        "responseFields": [],
+        "pathParameters": [],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-8",
+        "evidenceLines": [
+          "L888-L894"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "captured RFQ attachments",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}",
+        "trigger": "on-load",
+        "requestFields": [],
+        "responseFields": [
+          "attachmentId",
+          "fileName",
+          "contentType",
+          "sizeBytes",
+          "readable"
+        ],
+        "pathParameters": [
+          "rfqId"
+        ],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-9",
+        "evidenceLines": [
+          "L933-L941"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "intent": "modify",
+        "operationEffect": "read",
+        "resource": "resolved RFQ lines",
+        "method": "GET",
+        "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+        "trigger": "on-load",
+        "requestFields": [],
+        "responseFields": [
+          "rfqId"
+        ],
+        "pathParameters": [
+          "rfqId"
+        ],
+        "queryParameters": [],
+        "contentType": "",
+        "id": "api-10",
+        "evidenceLines": [
+          "L363-L365"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "validationChanges": [
+      {
+        "fieldName": "Decision Comment",
+        "rule": "optional",
+        "value": "",
+        "message": "",
+        "clientSide": true,
+        "serverSide": false,
+        "id": "val-1",
+        "evidenceLines": [
+          "L16"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "Decision Comment",
+        "rule": "maxLength",
+        "value": "500",
+        "message": "",
+        "clientSide": true,
+        "serverSide": false,
+        "id": "val-2",
+        "evidenceLines": [
+          "L16"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "externalMessageId",
+        "rule": "unique",
+        "value": "",
+        "message": "",
+        "clientSide": false,
+        "serverSide": true,
+        "id": "val-3",
+        "evidenceLines": [
+          "L80"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "stateChanges": [
+      {
+        "fieldName": "matchStatus",
+        "fieldType": "enum",
+        "id": "st-1",
+        "evidenceLines": [
+          "L29"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "reviewStatus",
+        "fieldType": "enum",
+        "id": "st-2",
+        "evidenceLines": [
+          "L58"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "priceSource",
+        "fieldType": "enum",
+        "id": "st-3",
+        "evidenceLines": [
+          "L70"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "classification",
+        "fieldType": "enum",
+        "id": "st-4",
+        "evidenceLines": [
+          "L48"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "status",
+        "fieldType": "enum",
+        "id": "st-5",
+        "evidenceLines": [
+          "L183"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "state",
+        "fieldType": "enum",
+        "id": "st-6",
+        "evidenceLines": [
+          "L466"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "fieldName": "discountStatus",
+        "fieldType": "enum",
+        "id": "st-7",
+        "evidenceLines": [
+          "L72"
+        ],
+        "evidence": "",
+        "confidence": "medium"
+      }
+    ],
+    "navigationChanges": [
+      {
+        "operation": "Close",
+        "target": "Part Resolution",
+        "id": "nav-1",
+        "evidenceLines": [
+          "L131"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Back to Availability & Pricing",
+        "target": "Availability and Pricing",
+        "id": "nav-2",
+        "evidenceLines": [
+          "L172",
+          "L174"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Clicking a Pending row of the Discount Approvals Table",
+        "target": "Decision dialog",
+        "id": "nav-3",
+        "evidenceLines": [
+          "L175"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Back to Extracted Lines",
+        "target": "Extracted Lines",
+        "id": "nav-4",
+        "evidenceLines": [
+          "L328",
+          "L330"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Availability & Pricing",
+        "target": "Availability and Pricing",
+        "id": "nav-5",
+        "evidenceLines": [
+          "L331"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Row click",
+        "target": "RFQ Detail",
+        "id": "nav-6",
+        "evidenceLines": [
+          "L50",
+          "L505"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Open RFQ button",
+        "target": "RFQ Detail",
+        "id": "nav-7",
+        "evidenceLines": [
+          "L506"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Analyst Queue (left menu)",
+        "target": "Analyst Queue",
+        "id": "nav-8",
+        "evidenceLines": [
+          "L507"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Discount Approvals (left menu)",
+        "target": "Discount Approvals",
+        "id": "nav-9",
+        "evidenceLines": [
+          "L508"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Back to RFQ Detail",
+        "target": "RFQ Detail",
+        "id": "nav-10",
+        "evidenceLines": [
+          "L657",
+          "L659"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Part Resolution",
+        "target": "Part Resolution",
+        "id": "nav-11",
+        "evidenceLines": [
+          "L660"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Back",
+        "target": "Part Resolution",
+        "id": "nav-12",
+        "evidenceLines": [
+          "L767",
+          "L769"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "View Discount Status",
+        "target": "Discount Approvals",
+        "id": "nav-13",
+        "evidenceLines": [
+          "L770"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "operation": "Extracted Lines",
+        "target": "Extracted Lines",
+        "id": "nav-14",
+        "evidenceLines": [
+          "L872",
+          "L874"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "conditionalBehaviors": [
+      {
+        "condition": {
+          "subject": "canDecideDiscounts",
+          "operator": "is-true",
+          "value": ""
+        },
+        "action": {
+          "type": "show",
+          "target": "Approve and Reject"
+        },
+        "id": "cond-1",
+        "evidenceLines": [
+          "L297"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "condition": {
+          "subject": "Part Number (max 40 characters) and Quantity",
+          "operator": "is-false",
+          "value": ""
+        },
+        "action": {
+          "type": "disable",
+          "target": "Save Line"
+        },
+        "id": "cond-2",
+        "evidenceLines": [
+          "L59"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "condition": {
+          "subject": "RFQs flagged as AOG",
+          "operator": "is-true",
+          "value": ""
+        },
+        "action": {
+          "type": "show",
+          "target": "Acknowledge AOG"
+        },
+        "id": "cond-3",
+        "evidenceLines": [
+          "L39"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "condition": {
+          "subject": "Discount Status",
+          "operator": "equals",
+          "value": "Held"
+        },
+        "action": {
+          "type": "show",
+          "target": "View Discount Status button"
+        },
+        "id": "cond-4",
+        "evidenceLines": [
+          "L72"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "condition": {
+          "subject": "Dismiss",
+          "operator": "is-true",
+          "value": ""
+        },
+        "action": {
+          "type": "hide",
+          "target": "the notice"
+        },
+        "id": "cond-5",
+        "evidenceLines": [
+          "L20"
+        ],
+        "evidence": "",
+        "confidence": "medium"
+      }
+    ],
+    "accessibilityRequirements": [],
+    "interactionFlows": [
+      {
+        "name": "Approve or Reject a discount",
+        "steps": [
+          "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval.",
+          "Approve sends decision Approved; Reject sends decision Rejected; Cancel closes the dialog without saving."
+        ],
+        "successBehavior": "Show the confirmation 'Decision saved' and refresh the table.",
+        "failureBehavior": "Show the error message returned by the API and keep the comment.",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-1",
+        "evidenceLines": [
+          "L175",
+          "L273",
+          "L275-L277",
+          "L279"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Release Lines for Quoting",
+        "steps": [
+          "Release Lines for Quoting opens a confirmation dialog 'Release N lines for quoting?' where N is the number of ready lines; Release N Lines in the dialog sends the request and Cancel closes it without saving. Held lines are never released."
+        ],
+        "successBehavior": "Show 'Lines released' with the released and held counts, and show the released lines as Released.",
+        "failureBehavior": "Show the error message returned by the API and keep the lines unchanged.",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-2",
+        "evidenceLines": [
+          "L862",
+          "L864-L866",
+          "L868"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Acknowledge AOG",
+        "steps": [
+          "Acknowledge AOG has no input fields: it sends acknowledgedBy as the signed-in user and priorityHandlingStarted true."
+        ],
+        "successBehavior": "Stop the countdown and show 'Acknowledged at ' with Within target or Breached.",
+        "failureBehavior": "Show the error message returned by the API and keep the timer running.",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-3",
+        "evidenceLines": [
+          "L492",
+          "L494-L496",
+          "L498"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Save an edited extracted line",
+        "steps": [
+          "Clicking Edit on a row of the Extracted Lines Table fills the Edit Line form with that line's partNumber, quantity and reviewStatus."
+        ],
+        "successBehavior": "Show the confirmation 'Line saved'. Refresh the line in the table with status Confirmed.",
+        "failureBehavior": "Show the error message returned by the API and keep the analyst's input.",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-4",
+        "evidenceLines": [
+          "L756",
+          "L758-L761",
+          "L763"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "RFQ intake capture run",
+        "steps": [
+          "Trigger: On Load > Scheduler > RFQ Intake Job",
+          "Interval: every 5 minutes"
+        ],
+        "successBehavior": "Create the RFQ record with status Captured and link the body and every attachment. Add the RFQ to the analyst queue.",
+        "failureBehavior": "Keep the original message unprocessed so it is picked up again on the next intake run. Log the error with the externalMessageId.",
+        "loadingBehavior": "Show Loading: No",
+        "emptyStateBehavior": "",
+        "id": "flow-5",
+        "evidenceLines": [
+          "L908-L909",
+          "L911-L917"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load fleet-approved alternates",
+        "steps": [],
+        "successBehavior": "List the approved alternates for the line; show 'No approved alternates for this fleet' when the list is empty.",
+        "failureBehavior": "Show the message 'Unable to load alternates. Please try again.' Log the error and allow retry.",
+        "loadingBehavior": "",
+        "emptyStateBehavior": "show 'No approved alternates for this fleet' when the list is empty",
+        "id": "flow-6",
+        "evidenceLines": [
+          "L164-L168"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load Analyst Queue summary KPIs",
+        "steps": [],
+        "successBehavior": "Show AOG awaiting acknowledgement with the time until the oldest is due, Open RFQs, Follow-ups with how many wait over 2 h, and Received today split by Mailbox and Portal.",
+        "failureBehavior": "Show the message 'Unable to load the queue summary.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-7",
+        "evidenceLines": [
+          "L618-L622"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load unacknowledged AOG cards",
+        "steps": [],
+        "successBehavior": "Render one card per AOG request with the acknowledge countdown, subject, customer, part number, status and an Open RFQ button. Open RFQ navigates to RFQ Detail with the card's rfqId.",
+        "failureBehavior": "Show the message 'Unable to load AOG requests.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-8",
+        "evidenceLines": [
+          "L649-L653"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load discount approval summary chips",
+        "steps": [],
+        "successBehavior": "Show Pending, Oldest waiting (hours and minutes), Approved today and Rejected today.",
+        "failureBehavior": "Show the message 'Unable to load the approval summary.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-9",
+        "evidenceLines": [
+          "L320-L324"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load part resolution summary",
+        "steps": [],
+        "successBehavior": "Show Total lines, Matched, Superseded and No Match with their counts.",
+        "failureBehavior": "Show the message 'Unable to load the line summary.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-10",
+        "evidenceLines": [
+          "L430-L434"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load AOG timer banner",
+        "steps": [],
+        "successBehavior": "Show the countdown with the due time and the timer state (Running, Acknowledged or Breached).",
+        "failureBehavior": "Show the message 'Unable to load the AOG timer.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-11",
+        "evidenceLines": [
+          "L464-L468"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load permissions for discount decisions",
+        "steps": [],
+        "successBehavior": "Show Approve and Reject only when canDecideDiscounts is true.",
+        "failureBehavior": "Hide Approve and Reject.",
+        "loadingBehavior": "Show Loading: No",
+        "emptyStateBehavior": "",
+        "id": "flow-12",
+        "evidenceLines": [
+          "L295-L299"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load RFQ source panel",
+        "steps": [],
+        "successBehavior": "Show the RFQ source details, the body and the list of linked attachments.",
+        "failureBehavior": "Show the message 'Unable to load the RFQ. Please try again.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-13",
+        "evidenceLines": [
+          "L951-L955"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load availability and pricing table",
+        "steps": [],
+        "successBehavior": "Render one row per line and warehouse with stock, condition code, lead time, price source and unit price.",
+        "failureBehavior": "Show the message 'Unable to load availability and pricing. Please try again.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-14",
+        "evidenceLines": [
+          "L836-L840"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load extracted lines table",
+        "steps": [],
+        "successBehavior": "Show the customer details above the table and render each extracted line. Highlight lines whose confidenceScore is below reviewThreshold as Needs Review.",
+        "failureBehavior": "Show the message 'Unable to load extracted lines. Please try again.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-15",
+        "evidenceLines": [
+          "L724-L729"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load resolved lines table",
+        "steps": [],
+        "successBehavior": "Render each line with its match status; show the replacement part for superseded lines. Flag No Match lines for analyst review.",
+        "failureBehavior": "Show the message 'Unable to resolve parts. Please try again.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-16",
+        "evidenceLines": [
+          "L403-L408"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load analyst queue table",
+        "steps": [],
+        "successBehavior": "Render the routine RFQs by received time; AOG requests are shown as cards above the table. Update pagination using totalCount.",
+        "failureBehavior": "Show the message 'Unable to load the queue. Please try again.'",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-17",
+        "evidenceLines": [
+          "L588-L593"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "name": "Load discount approvals table",
+        "steps": [],
+        "successBehavior": "Render the discount requests and update pagination using totalCount.",
+        "failureBehavior": "Show the message 'Unable to load discount approvals. Please try again.' Keep the current filter and sort selections. Log the error and show a Retry button.",
+        "loadingBehavior": "Show Loading: Yes",
+        "emptyStateBehavior": "",
+        "id": "flow-18",
+        "evidenceLines": [
+          "L243-L249"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "searchRequirements": [
+      {
+        "target": "Resolved Lines Table",
+        "searchFields": [
+          "requestedPartNumber",
+          "quotedPartNumber",
+          "description"
+        ],
+        "searchType": "client-side",
+        "trigger": "continuous",
+        "queryParameter": "",
+        "inputText": "Search part number or description",
+        "submitText": "",
+        "defaultQuery": "",
+        "id": "search-1",
+        "evidenceLines": [
+          "L349-L353"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "target": "Analyst Queue Table",
+        "searchFields": [
+          "rfqId",
+          "customerName",
+          "subject"
+        ],
+        "searchType": "server-side",
+        "trigger": "continuous",
+        "queryParameter": "search",
+        "inputText": "Search customer, subject or RFQ ID",
+        "submitText": "",
+        "defaultQuery": "",
+        "id": "search-2",
+        "evidenceLines": [
+          "L526-L531"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "emptyStates": [
+      {
+        "target": "Alternates Panel",
+        "message": "No approved alternates for this fleet",
+        "condition": "no-records",
+        "id": "empty-1",
+        "evidenceLines": [
+          "L6"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "selectOptions": [
+      {
+        "controlText": "Match Status",
+        "fieldName": "matchStatus",
+        "source": "static",
+        "method": "",
+        "path": "",
+        "labelField": "",
+        "valueField": "",
+        "options": [
+          {
+            "label": "All",
+            "value": "All"
+          },
+          {
+            "label": "Matched",
+            "value": "Matched"
+          },
+          {
+            "label": "Superseded",
+            "value": "Superseded"
+          },
+          {
+            "label": "No Match",
+            "value": "No Match"
+          }
+        ],
+        "id": "sel-1",
+        "evidenceLines": [
+          "L29"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "controlText": "Review Status",
+        "fieldName": "reviewStatus",
+        "source": "static",
+        "method": "",
+        "path": "",
+        "labelField": "",
+        "valueField": "",
+        "options": [
+          {
+            "label": "All",
+            "value": "All"
+          },
+          {
+            "label": "Needs Review",
+            "value": "Needs Review"
+          },
+          {
+            "label": "Confirmed",
+            "value": "Confirmed"
+          }
+        ],
+        "id": "sel-2",
+        "evidenceLines": [
+          "L58"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "controlText": "Classification",
+        "fieldName": "classification",
+        "source": "static",
+        "method": "",
+        "path": "",
+        "labelField": "",
+        "valueField": "",
+        "options": [
+          {
+            "label": "All",
+            "value": "All"
+          },
+          {
+            "label": "RFQ",
+            "value": "RFQ"
+          },
+          {
+            "label": "Follow-up",
+            "value": "Follow-up"
+          },
+          {
+            "label": "Non-RFQ",
+            "value": "Non-RFQ"
+          }
+        ],
+        "id": "sel-3",
+        "evidenceLines": [
+          "L48"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "controlText": "Price Source",
+        "fieldName": "priceSource",
+        "source": "static",
+        "method": "",
+        "path": "",
+        "labelField": "",
+        "valueField": "",
+        "options": [
+          {
+            "label": "All",
+            "value": "All"
+          },
+          {
+            "label": "Contract",
+            "value": "Contract"
+          },
+          {
+            "label": "List",
+            "value": "List"
+          }
+        ],
+        "id": "sel-4",
+        "evidenceLines": [
+          "L70"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "controlText": "status",
+        "fieldName": "status",
+        "source": "static",
+        "method": "",
+        "path": "",
+        "labelField": "",
+        "valueField": "",
+        "options": [
+          {
+            "label": "Pending",
+            "value": "Pending"
+          },
+          {
+            "label": "Approved",
+            "value": "Approved"
+          },
+          {
+            "label": "Rejected",
+            "value": "Rejected"
+          }
+        ],
+        "id": "sel-5",
+        "evidenceLines": [
+          "L182-L184"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      }
+    ],
+    "acceptanceCriteriaMapping": [
+      {
+        "criterion": "Story part sides: Frontend + Backend (#198)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L2"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Clicking View Alternates on a resolved line calls GET /api/v1/rfqs/{rfqId}/lines/{lineId}/alternates and shows a loading indicator. (#198)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P4",
+          "ui-10",
+          "api-3"
+        ],
+        "evidenceLines": [
+          "L3"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The panel lists Part Number, Description and Approval Reference for each alternate. (#198)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P51"
+        ],
+        "evidenceLines": [
+          "L4"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Only alternates approved for the customer's fleet are listed; alternates not approved for that fleet are never shown. (#198)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P16",
+          "api-3"
+        ],
+        "evidenceLines": [
+          "L5"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "When no approved alternates exist, the panel shows 'No approved alternates for this fleet'. (#198)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P17",
+          "empty-1",
+          "flow-6"
+        ],
+        "evidenceLines": [
+          "L6"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If the API fails, an error message is shown and the analyst can retry. (#198)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P5",
+          "P18",
+          "flow-6"
+        ],
+        "evidenceLines": [
+          "L7"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#198)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L8"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#196)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L9"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P19",
+          "api-1"
+        ],
+        "evidenceLines": [
+          "L10"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "A held line is not released for quoting until a Sales Manager approves the discount. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-1"
+        ],
+        "evidenceLines": [
+          "L11"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "On page load, the Discount Approvals table calls GET /api/v1/discount-approvals with status Pending and shows a loading indicator. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P6",
+          "api-4",
+          "sel-5",
+          "flow-18"
+        ],
+        "evidenceLines": [
+          "L12"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The table shows RFQ, Customer, Part Number, Contract Discount %, Requested Discount %, Requested By, Requested At and Status. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P52"
+        ],
+        "evidenceLines": [
+          "L13"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Clicking Approve or Reject calls POST /api/v1/discount-approvals/{approvalId}/decision, records who decided and when, and shows 'Decision saved'. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P20",
+          "br-18",
+          "flow-1"
+        ],
+        "evidenceLines": [
+          "L14"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "An approved discount releases the line; a rejected discount keeps the line held with the contract discount. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-2"
+        ],
+        "evidenceLines": [
+          "L15"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The decision comment is optional and limited to 500 characters. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P48",
+          "val-1",
+          "val-2"
+        ],
+        "evidenceLines": [
+          "L16"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Only users with the Sales Manager role can see the Approve and Reject actions. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P21",
+          "P46",
+          "cond-1",
+          "flow-12"
+        ],
+        "evidenceLines": [
+          "L17"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If loading or saving fails, an error message is shown, the comment is kept and a Retry option is offered. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P7",
+          "P22",
+          "flow-1",
+          "flow-18"
+        ],
+        "evidenceLines": [
+          "L18"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Refresh reloads the summary chips and the Discount Approvals table, keeping the selected status filter. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-15",
+          "ui-9"
+        ],
+        "evidenceLines": [
+          "L19"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P23",
+          "ui-7",
+          "cond-5",
+          "br-24"
+        ],
+        "evidenceLines": [
+          "L20"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Requested Discount % shows the difference from the contract discount in points, for example '+6.5 pts'. (#196)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "ui-2"
+        ],
+        "evidenceLines": [
+          "L21"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#196)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L22"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#199)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L23"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "On page load, the Resolved Lines table calls GET /api/v1/rfqs/{rfqId}/part-resolution and shows a loading indicator until the response returns. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P8",
+          "api-10",
+          "flow-16"
+        ],
+        "evidenceLines": [
+          "L24"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "A line whose part number exists in the Satair catalogue is shown as Matched with the catalogue description. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-3",
+          "st-1"
+        ],
+        "evidenceLines": [
+          "L25"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "A line whose requested part is superseded is shown as Superseded, and the replacement part is shown as the quoted part number. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-4",
+          "P43",
+          "flow-16"
+        ],
+        "evidenceLines": [
+          "L26"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The requested part number stays visible next to the quoted replacement part. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-4",
+          "P56"
+        ],
+        "evidenceLines": [
+          "L27"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "A line with no catalogue match is shown as No Match and flagged for analyst review. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-5",
+          "flow-16"
+        ],
+        "evidenceLines": [
+          "L28"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The Match Status filter offers All, Matched, Superseded and No Match, and defaults to All. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "sel-1",
+          "st-1",
+          "P56"
+        ],
+        "evidenceLines": [
+          "L29"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If the API fails, an error message and a Retry button are shown. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P9",
+          "P24",
+          "flow-16"
+        ],
+        "evidenceLines": [
+          "L30"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The summary above the table shows Total lines, Matched, Superseded and No Match counts for the RFQ. (#199)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-21",
+          "P57",
+          "flow-10"
+        ],
+        "evidenceLines": [
+          "L31"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#199)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L32"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#200)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L33"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "When an RFQ is flagged as AOG, a 15-minute timer starts from the RFQ received time. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P25"
+        ],
+        "evidenceLines": [
+          "L34"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The RFQ Detail page shows the AOG timer banner with the remaining time and due time, refreshed at least every 30 seconds. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P2",
+          "P26",
+          "P58",
+          "flow-11"
+        ],
+        "evidenceLines": [
+          "L35"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Clicking Acknowledge AOG calls POST /api/v1/rfqs/{rfqId}/aog-acknowledgement, stops the timer and records who acknowledged it and when. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P27",
+          "ui-6",
+          "br-19",
+          "flow-3"
+        ],
+        "evidenceLines": [
+          "L36"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "An acknowledgement within 15 minutes is recorded as Within target. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-6",
+          "flow-3"
+        ],
+        "evidenceLines": [
+          "L37"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If 15 minutes pass without acknowledgement, the timer state changes to Breached and the banner and queue row are shown in the breach style. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P28",
+          "st-6"
+        ],
+        "evidenceLines": [
+          "L38"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Acknowledge AOG is shown only for RFQs flagged as AOG. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P29",
+          "cond-3",
+          "ui-6"
+        ],
+        "evidenceLines": [
+          "L39"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If acknowledging fails, an error message is shown, the timer keeps running and the analyst can retry. (#200)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P10",
+          "P30",
+          "flow-3"
+        ],
+        "evidenceLines": [
+          "L40"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#200)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L41"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#201)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L42"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "On page load, the Analyst Queue calls GET /api/v1/rfqs and shows a loading indicator until the response returns. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P11",
+          "api-5",
+          "flow-17"
+        ],
+        "evidenceLines": [
+          "L43"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-7",
+          "st-4",
+          "api-2"
+        ],
+        "evidenceLines": [
+          "L44"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "An RFQ with 'AOG' or 'Aircraft on Ground' in the subject or body is flagged as AOG and the detected indicator is shown. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-8",
+          "P60"
+        ],
+        "evidenceLines": [
+          "L45"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "AOG RFQs are always listed above routine RFQs; within each group, the oldest received RFQ is listed first. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P31",
+          "ui-8",
+          "flow-17"
+        ],
+        "evidenceLines": [
+          "L46"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "An RFQ with no urgency indicator is not flagged as AOG and keeps its normal queue position. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-9"
+        ],
+        "evidenceLines": [
+          "L47"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The Classification filter offers All, RFQ, Follow-up and Non-RFQ, defaults to RFQ, and re-queries the API on change. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "sel-3",
+          "st-4",
+          "P60",
+          "api-5"
+        ],
+        "evidenceLines": [
+          "L48"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Server-side pagination shows 25 rows per page and uses totalCount for the page count. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "api-5",
+          "flow-17"
+        ],
+        "evidenceLines": [
+          "L49"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Clicking a row opens the RFQ Detail page for that RFQ. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "nav-6",
+          "nav-7"
+        ],
+        "evidenceLines": [
+          "L50"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If the API fails, an error message and a Retry button are shown and filter and sort selections are kept. (#201)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P12",
+          "P32",
+          "flow-17"
+        ],
+        "evidenceLines": [
+          "L51"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#201)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L52"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#202)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L53"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "On opening an RFQ, the Extracted Lines table calls GET /api/v1/rfqs/{rfqId}/lines and shows a loading indicator until the response returns. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P13",
+          "api-6",
+          "flow-15"
+        ],
+        "evidenceLines": [
+          "L54"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The customer name and code are shown above the table with their confidence score. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-20",
+          "api-6",
+          "flow-15"
+        ],
+        "evidenceLines": [
+          "L55"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The table shows Line, Part Number, Quantity, Confidence Score and Review Status for every extracted line. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P63"
+        ],
+        "evidenceLines": [
+          "L56"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Lines with a confidence score below the review threshold are marked Needs Review and highlighted. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-10",
+          "api-6",
+          "flow-15"
+        ],
+        "evidenceLines": [
+          "L57"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The Review Status filter offers All, Needs Review and Confirmed, and defaults to All. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "sel-2",
+          "st-2",
+          "P63"
+        ],
+        "evidenceLines": [
+          "L58"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Part Number (max 40 characters) and Quantity are required; Save Line is disabled until they are valid. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P1",
+          "P49",
+          "P50",
+          "cond-2",
+          "ui-5"
+        ],
+        "evidenceLines": [
+          "L59"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Saving a line calls PUT /api/v1/rfqs/{rfqId}/lines/{lineId}, shows 'Line saved' and changes the line to Confirmed. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-11",
+          "flow-4"
+        ],
+        "evidenceLines": [
+          "L60"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Extraction works for email body, Excel, PDF and scanned RFQs. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-12"
+        ],
+        "evidenceLines": [
+          "L61"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If loading or saving fails, an error message is shown, the analyst's input is kept and a Retry option is offered. (#202)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P14",
+          "P33",
+          "flow-4",
+          "flow-15"
+        ],
+        "evidenceLines": [
+          "L62"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#202)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L63"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#197)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L64"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "On page load, the table calls GET /api/v1/rfqs/{rfqId}/availability-pricing and shows a loading indicator until the response returns. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P15",
+          "api-7",
+          "flow-14"
+        ],
+        "evidenceLines": [
+          "L65"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Each resolved line shows warehouse, condition code, available quantity and lead time in days; a part held in several warehouses shows one row per warehouse. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-14",
+          "P65",
+          "flow-14"
+        ],
+        "evidenceLines": [
+          "L66"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "When the customer has a contract price for the part, the contract price is applied and Price Source shows Contract with the contract reference. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P34",
+          "st-3"
+        ],
+        "evidenceLines": [
+          "L67"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "When no contract price exists, the list price is applied and Price Source shows List. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P35",
+          "st-3"
+        ],
+        "evidenceLines": [
+          "L68"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "When no stock is available, Available Quantity shows 0 and the lead time is still shown. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P36"
+        ],
+        "evidenceLines": [
+          "L69"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The Price Source filter offers All, Contract and List, and defaults to All. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "sel-4",
+          "st-3",
+          "P65"
+        ],
+        "evidenceLines": [
+          "L70"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Unit prices are shown in the RFQ currency with two decimals. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "ui-1",
+          "api-7"
+        ],
+        "evidenceLines": [
+          "L71"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "A held line shows Discount Status Held and a View Discount Status button; other lines show —. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "ui-3",
+          "cond-4",
+          "st-7",
+          "nav-13"
+        ],
+        "evidenceLines": [
+          "L72"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The action bar shows how many lines are ready and how many are held; Release Lines for Quoting releases only the ready lines after confirmation. (#197)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P37",
+          "P47",
+          "ui-4",
+          "br-17",
+          "flow-2"
+        ],
+        "evidenceLines": [
+          "L73"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#197)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L74"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "Story part sides: Frontend + Backend (#203)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L75"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      },
+      {
+        "criterion": "When a message arrives in the shared mailbox, an RFQ record is created through POST /api/v1/rfqs with channel SharedMailbox and the body and every attachment linked. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P38",
+          "br-16",
+          "api-8",
+          "flow-5"
+        ],
+        "evidenceLines": [
+          "L76"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "When an RFQ is submitted through the customer portal, an RFQ record is created with channel CustomerPortal and appears in the same analyst queue. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P39",
+          "flow-5"
+        ],
+        "evidenceLines": [
+          "L77"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Excel (.xlsx, .xls), PDF (.pdf) and scanned image (.png, .jpg, .tif) attachments are linked to the RFQ record. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-13",
+          "api-8"
+        ],
+        "evidenceLines": [
+          "L78"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If an attachment cannot be read, the RFQ record is still created and flagged for manual review. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P40",
+          "api-9"
+        ],
+        "evidenceLines": [
+          "L79"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "The same message is never captured twice: a repeated externalMessageId returns the existing rfqId. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P41",
+          "val-3"
+        ],
+        "evidenceLines": [
+          "L80"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Opening an RFQ shows its channel, received time, sender, subject, body, status and attachments, with a loading indicator until the data returns. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "br-23",
+          "P68",
+          "flow-13"
+        ],
+        "evidenceLines": [
+          "L81"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "If capture fails, the message stays unprocessed for the next intake run and the error is logged. (#203)",
+        "status": "covered",
+        "mappedRequirementIds": [
+          "P42",
+          "flow-5"
+        ],
+        "evidenceLines": [
+          "L82"
+        ],
+        "evidence": "",
+        "confidence": "high"
+      },
+      {
+        "criterion": "Story part end (#203)",
+        "status": "unresolved",
+        "mappedRequirementIds": [],
+        "evidenceLines": [
+          "L83"
+        ],
+        "evidence": "",
+        "confidence": "low"
+      }
+    ],
+    "unresolvedItems": [
+      {
+        "category": "api",
+        "description": "The story states that when a line's discount exceeds contract terms the line is held and a Pending discount approval is created, but no method/path is given for creating the discount approval or for holding the line. Reported as unresolved API intent.",
+        "evidence": "When a line's discount exceeds the contract terms, the line is held and a Pending discount approval is created. (#196)"
+      },
+      {
+        "category": "api",
+        "description": "The story requires every captured message to be classified as RFQ, Follow-up or Non-RFQ before it appears in the queue, but no classification endpoint, method or path is stated.",
+        "evidence": "Every captured message is classified as RFQ, Follow-up or Non-RFQ before it appears in the queue. (#201)"
+      },
+      {
+        "category": "business-rule",
+        "description": "The review threshold value that determines Needs Review is returned as reviewThreshold by the API but the story never states the business threshold value itself.",
+        "evidence": "Lines with a confidence score below the review threshold are marked Needs Review and highlighted. (#202)"
+      },
+      {
+        "category": "metrics",
+        "description": "Baselines and targets for the success metrics are still open in the BRD.",
+        "evidence": "Success metrics: handling time per RFQ, extraction error rate, and % of AOG requests acknowledged within 15 minutes. Baselines and targets are still open in the BRD (Open Question: OQ-08)."
+      },
+      {
+        "category": "business-objective",
+        "description": "Objective OBJ-03 (consistent part resolution and pricing for every RFQ line) is marked as inferred and awaiting business confirmation.",
+        "evidence": "Consistent part resolution and pricing for every RFQ line (OBJ-03). (Inferred: awaiting business confirmation, OQ-09)"
+      },
+      {
+        "category": "ui-text",
+        "description": "The notice text 'Showing approvals for first — opened from Availability & Pricing.' appears to omit the RFQ identifier that should follow 'approvals for'; the intended placeholder is not stated.",
+        "evidence": "When the page is opened from Availability & Pricing with an rfqId, a notice 'Showing approvals for first — opened from Availability & Pricing.' is shown and that RFQ's approvals are listed first and highlighted; Dismiss hides the notice. (#196)"
+      }
+    ],
+    "conflicts": [
+      {
+        "field": "pagination page size (Discount Approvals Table)",
+        "description": "The Pagination Requirements for #196 state a server-side page size of 10 (and the query/response examples use pageSize 10), but the resolved collection requirements record the Discount Approvals Table as client-side with pageSize 6.",
+        "evidence": "Type: Server-side (#196)\nPage Size: 10 (#196)"
+      },
+      {
+        "field": "pagination page size (Analyst Queue Table)",
+        "description": "Acceptance criterion L49 and the Pagination Requirements for #201 state server-side pagination with 25 rows per page, but the resolved collection requirements record the Analyst Queue Table as client-side with pageSize 6.",
+        "evidence": "Server-side pagination shows 25 rows per page and uses totalCount for the page count. (#201)"
+      },
+      {
+        "field": "pagination page size (Resolved Lines Table)",
+        "description": "The Pagination Requirements for #199 state client-side pagination with page size 10, but the resolved collection requirements record the Resolved Lines Table with pageSize 6.",
+        "evidence": "Type: Client-side (#199)\nPage Size: 10 (#199)"
+      },
+      {
+        "field": "default sort column",
+        "description": "Each story part states its own default sort column (requestedAt for Discount Approvals, priority desc for Analyst Queue, lineNumber asc for the others), but the resolved collection requirements record lineNumber/asc as the default for every collection.",
+        "evidence": "Default Sort Column: requestedAt\nDefault Sort Order: asc"
+      }
+    ]
+  }
+}

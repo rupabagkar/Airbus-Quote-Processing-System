@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T16:25:48.254Z",
+    "totalComponents": 30,
+    "byType": {
+      "new": 30
+    }
+  },
+  "components": {
+    "Pill-Earlier": {
+      "type": "new",
+      "filePath": "src/components/PillEarlier",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-File": {
+      "type": "new",
+      "filePath": "src/components/IconFile",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-List": {
+      "type": "new",
+      "filePath": "src/components/IconList",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Clock": {
+      "type": "new",
+      "filePath": "src/components/IconClock",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Chevron-Down": {
+      "type": "new",
+      "filePath": "src/components/IconChevronDown",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Search": {
+      "type": "new",
+      "filePath": "src/components/IconSearch",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Segment-Non-Rfq": {
+      "type": "new",
+      "filePath": "src/components/HoverSegmentNonRfq",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Segment-Follow-Up": {
+      "type": "new",
+      "filePath": "src/components/HoverSegmentFollowUp",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "App-Shell-Satair-Quote-Desk-Sidebar-Header": {
+      "type": "new",
+      "filePath": "src/components/AppShellSatairQuoteDeskSidebarHeader",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "App-Shell-Satair-Quote-Desk-Sidebar": {
+      "type": "new",
+      "filePath": "src/components/AppShellSatairQuoteDeskSidebar",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "01Analyst-Queue": {
+      "type": "new",
+      "filePath": "src/components/Screen01AnalystQueue",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "IconFile",
+        "IconList",
+        "IconClock",
+        "IconChevronDown",
+        "IconSearch",
+        "HoverSegmentNonRfq",
+        "HoverSegmentFollowUp",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Open": {
+      "type": "new",
+      "filePath": "src/components/HoverOpen",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Tag": {
+      "type": "new",
+      "filePath": "src/components/IconTag",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Mail": {
+      "type": "new",
+      "filePath": "src/components/IconMail",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Acknowledge-Aog": {
+      "type": "new",
+      "filePath": "src/components/HoverAcknowledgeAog",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Refresh": {
+      "type": "new",
+      "filePath": "src/components/IconRefresh",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Chevron-Right": {
+      "type": "new",
+      "filePath": "src/components/IconChevronRight",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "02Rfq-Detail": {
+      "type": "new",
+      "filePath": "src/components/Screen02RfqDetail",
+      "stateOwnership": "local",
+      "dependencies": [
+        "HoverOpen",
+        "IconFile",
+        "IconTag",
+        "IconClock",
+        "IconMail",
+        "HoverAcknowledgeAog",
+        "IconRefresh",
+        "IconList",
+        "PillEarlier",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Icon-Info": {
+      "type": "new",
+      "filePath": "src/components/IconInfo",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Segment-Needs-Review": {
+      "type": "new",
+      "filePath": "src/components/HoverSegmentNeedsReview",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "03Extracted-Lines": {
+      "type": "new",
+      "filePath": "src/components/Screen03ExtractedLines",
+      "stateOwnership": "local",
+      "dependencies": [
+        "IconInfo",
+        "PillEarlier",
+        "IconChevronDown",
+        "HoverSegmentNeedsReview",
+        "IconMail",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "03Edit-Line": {
+      "type": "new",
+      "filePath": "src/components/Screen03EditLine",
+      "stateOwnership": "local",
+      "dependencies": [
+        "IconInfo",
+        "PillEarlier",
+        "IconChevronDown",
+        "IconMail",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Column": {
+      "type": "new",
+      "filePath": "src/components/HoverColumn",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-No-Match-Chip": {
+      "type": "new",
+      "filePath": "src/components/HoverNoMatchChip",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Row": {
+      "type": "new",
+      "filePath": "src/components/HoverRow",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "04Part-Resolution": {
+      "type": "new",
+      "filePath": "src/components/Screen04PartResolution",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "HoverColumn",
+        "HoverNoMatchChip",
+        "IconChevronDown",
+        "IconSearch",
+        "HoverSegmentNonRfq",
+        "HoverSegmentFollowUp",
+        "HoverRow",
+        "IconMail",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "Hover-Action-Bar": {
+      "type": "new",
+      "filePath": "src/components/HoverActionBar",
+      "stateOwnership": "local",
+      "dependencies": [],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "05Availability-Pricing": {
+      "type": "new",
+      "filePath": "src/components/Screen05AvailabilityPricing",
+      "stateOwnership": "local",
+      "dependencies": [
+        "HoverActionBar",
+        "PillEarlier",
+        "IconChevronDown",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader",
+        "AppShellSatairQuoteDeskSidebar"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "06Discount-Approvals": {
+      "type": "new",
+      "filePath": "src/components/Screen06DiscountApprovals",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "IconChevronDown",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    },
+    "06Decision": {
+      "type": "new",
+      "filePath": "src/components/Screen06Decision",
+      "stateOwnership": "local",
+      "dependencies": [
+        "PillEarlier",
+        "IconChevronDown",
+        "IconChevronRight",
+        "AppShellSatairQuoteDeskSidebarHeader"
+      ],
+      "wraps": null,
+      "existingFile": null,
+      "reason": "Greenfield project — all components are new",
+      "generated": true
+    }
+  },
+  "stateMap": {},
+  "routingMap": {
+    "/analyst-queue": {
+      "screen": "01 · Analyst Queue",
+      "page": "src/pages/AnalystQueuePage",
+      "guards": [],
+      "lazy": true
+    },
+    "/rfq-detail": {
+      "screen": "02 · RFQ Detail",
+      "page": "src/pages/RfqDetailPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/extracted-lines": {
+      "screen": "03 · Extracted Lines",
+      "page": "src/pages/ExtractedLinesPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/edit-line": {
+      "screen": "03 · Edit Line",
+      "page": "src/pages/EditLinePage",
+      "guards": [],
+      "lazy": true
+    },
+    "/part-resolution": {
+      "screen": "04 · Part Resolution",
+      "page": "src/pages/PartResolutionPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/alternates-panel": {
+      "screen": "04 · Alternates Panel",
+      "page": "src/pages/AlternatesPanelPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/availability-pricing": {
+      "screen": "05 · Availability & Pricing",
+      "page": "src/pages/AvailabilityPricingPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/discount-approvals": {
+      "screen": "06 · Discount Approvals",
+      "page": "src/pages/DiscountApprovalsPage",
+      "guards": [],
+      "lazy": true
+    },
+    "/decision": {
+      "screen": "06 · Decision",
+      "page": "src/pages/DecisionPage",
+      "guards": [],
+      "lazy": true
+    }
+  },
+  "framework": "react",
+  "projectRoot": ".",
+  "scaffoldFiles": [],
+  "routeFile": "src/pages/routes.tsx",
+  "generatedPages": [
+    "src/pages/AnalystQueuePage.tsx",
+    "src/pages/RfqDetailPage.tsx",
+    "src/pages/ExtractedLinesPage.tsx",
+    "src/pages/EditLinePage.tsx",
+    "src/pages/PartResolutionPage.tsx",
+    "src/pages/AlternatesPanelPage.tsx",
+    "src/pages/AvailabilityPricingPage.tsx",
+    "src/pages/DiscountApprovalsPage.tsx",
+    "src/pages/DecisionPage.tsx"
+  ],
+  "componentFiles": [
+    "src/components/PillEarlier.tsx",
+    "src/components/IconFile.tsx",
+    "src/components/IconList.tsx",
+    "src/components/IconClock.tsx",
+    "src/components/IconChevronDown.tsx",
+    "src/components/IconSearch.tsx",
+    "src/components/HoverSegmentNonRfq.tsx",
+    "src/components/HoverSegmentFollowUp.tsx",
+    "src/components/AppShellSatairQuoteDeskSidebarHeader.tsx",
+    "src/components/AppShellSatairQuoteDeskSidebar.tsx",
+    "src/components/Screen01AnalystQueue.tsx",
+    "src/components/HoverOpen.tsx",
+    "src/components/IconTag.tsx",
+    "src/components/IconMail.tsx",
+    "src/components/HoverAcknowledgeAog.tsx",
+    "src/components/IconRefresh.tsx",
+    "src/components/IconChevronRight.tsx",
+    "src/components/Screen02RfqDetail.tsx",
+    "src/components/IconInfo.tsx",
+    "src/components/HoverSegmentNeedsReview.tsx",
+    "src/components/Screen03ExtractedLines.tsx",
+    "src/components/Screen03EditLine.tsx",
+    "src/components/HoverColumn.tsx",
+    "src/components/HoverNoMatchChip.tsx",
+    "src/components/HoverRow.tsx",
+    "src/components/Screen04PartResolution.tsx",
+    "src/components/HoverActionBar.tsx",
+    "src/components/Screen05AvailabilityPricing.tsx",
+    "src/components/Screen06DiscountApprovals.tsx",
+    "src/components/Screen06Decision.tsx",
+    "src/components/IconFallbacks.tsx",
+    "src/hooks/useFocusTrap.ts"
+  ],
+  "templateFiles": [
+    "index.html"
+  ],
+  "styleFiles": [
+    "src/index.css",
+    "src/styles/figma-arbitrary-values.css"
+  ],
+  "servicesModels": [],
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "testableArtifactPaths": [
+    "src/pages/AnalystQueuePage.tsx",
+    "src/pages/RfqDetailPage.tsx",
+    "src/pages/ExtractedLinesPage.tsx",
+    "src/pages/EditLinePage.tsx",
+    "src/pages/PartResolutionPage.tsx",
+    "src/pages/AlternatesPanelPage.tsx",
+    "src/pages/AvailabilityPricingPage.tsx",
+    "src/pages/DiscountApprovalsPage.tsx",
+    "src/pages/DecisionPage.tsx",
+    "src/components/PillEarlier.tsx",
+    "src/components/IconFile.tsx",
+    "src/components/IconList.tsx",
+    "src/components/IconClock.tsx",
+    "src/components/IconChevronDown.tsx",
+    "src/components/IconSearch.tsx",
+    "src/components/HoverSegmentNonRfq.tsx",
+    "src/components/HoverSegmentFollowUp.tsx",
+    "src/components/AppShellSatairQuoteDeskSidebarHeader.tsx",
+    "src/components/AppShellSatairQuoteDeskSidebar.tsx",
+    "src/components/Screen01AnalystQueue.tsx",
+    "src/components/HoverOpen.tsx",
+    "src/components/IconTag.tsx",
+    "src/components/IconMail.tsx",
+    "src/components/HoverAcknowledgeAog.tsx",
+    "src/components/IconRefresh.tsx",
+    "src/components/IconChevronRight.tsx",
+    "src/components/Screen02RfqDetail.tsx",
+    "src/components/IconInfo.tsx",
+    "src/components/HoverSegmentNeedsReview.tsx",
+    "src/components/Screen03ExtractedLines.tsx",
+    "src/components/Screen03EditLine.tsx",
+    "src/components/HoverColumn.tsx",
+    "src/components/HoverNoMatchChip.tsx",
+    "src/components/HoverRow.tsx",
+    "src/components/Screen04PartResolution.tsx",
+    "src/components/HoverActionBar.tsx",
+    "src/components/Screen05AvailabilityPricing.tsx",
+    "src/components/Screen06DiscountApprovals.tsx",
+    "src/components/Screen06Decision.tsx",
+    "src/components/IconFallbacks.tsx",
+    "src/hooks/useFocusTrap.ts"
+  ]
+}

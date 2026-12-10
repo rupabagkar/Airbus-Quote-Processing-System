@@ -1,0 +1,608 @@
+/* agent-studio: generated from the inline styles of AvailabilityPricingPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div05AvailabilityPricing {
+  background-color: var(--ds-color-white);
+}
+
+.appShell {
+  background-color: var(--ds-color-gray-50);
+  border-top: 0;
+  border-right: 1px solid var(--ds-color-slate-100);
+  border-bottom: 0;
+  border-left: 0;
+}
+
+.vector {
+  object-fit: contain;
+}
+
+.quote {
+  color: var(--ds-color-sky-800);
+  font-size: 1.30953848361969px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 1.584839105606079px;
+}
+
+.satairQuoteDesk {
+  color: var(--ds-color-blue-800);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.8px;
+}
+
+.sales {
+  color: var(--ds-color-slate-700);
+  font-size: 12px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+}
+
+.navAnalystQueue {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 12px;
+}
+
+.analystQueue {
+  color: var(--ds-color-slate-900);
+  font-size: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.badge {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.p3Aog {
+  color: var(--ds-color-white);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.navDiscountApprovals {
+  background-color: var(--ds-color-transparent);
+  border-radius: 12px;
+}
+
+.navCustomers {
+  background-color: var(--ds-color-transparent);
+  border-radius: 20px;
+}
+
+.customers {
+  color: var(--ds-color-gray-900);
+  font-size: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.appHeader {
+  background-color: var(--ds-color-gray-50);
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  border-left: 0;
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.updated09Dec2026 {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.buttonRefresh {
+  object-fit: contain;
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.actionBell {
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.separator {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarMetteSRensen {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 16px;
+}
+
+.ms {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 14px;
+}
+
+.metteSRensen {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.salesManager {
+  color: var(--ds-color-sky-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.back {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.availabilityPricing {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.stepDone {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 999px;
+}
+
+.extractedLines {
+  color: var(--ds-color-teal-800);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.iconChevronRight {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.stepCurrent {
+  background-color: var(--ds-color-sky-600-2);
+  border-radius: 999px;
+}
+
+.availabilityPricing2 {
+  color: var(--ds-color-slate-900);
+  font-size: 28px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 34px;
+}
+
+.stockLeadTimeAnd {
+  color: var(--ds-color-sky-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.rfqSummaryCard {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 24px;
+  box-shadow: 0px 1px 3px 0px var(--ds-color-slate-900-a8);
+}
+
+.iconTileFile {
+  object-fit: contain;
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.rfq202604817 {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.aogChip {
+  background-color: var(--ds-color-red-600);
+  border-radius: 999px;
+}
+
+.iconTileUsers {
+  object-fit: contain;
+  background-color: var(--ds-color-slate-50);
+  border-radius: 6px;
+}
+
+.iberiaMaintenance {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.acAc1Held {
+  background-color: var(--ds-color-gray-100-3);
+  border: 1px solid var(--ds-color-orange-300);
+  border-radius: 12px;
+}
+
+.label {
+  color: var(--ds-color-sky-600-2);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.availabilityAndPricingTable {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.tableToolbar {
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  border-left: 0;
+}
+
+.priceSource {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.segmentedControl {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 6px;
+}
+
+.segmentAllActive {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 4px;
+}
+
+.segmentAll {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 4px;
+}
+
+.showing7Rows6 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.table {
+  width: 100%;
+  min-width: 1086px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 52px;
+}
+
+.col2 {
+  width: 136px;
+}
+
+.col3 {
+  width: 130px;
+}
+
+.col4 {
+  width: 148px;
+}
+
+.col5 {
+  width: 80px;
+}
+
+.col6 {
+  width: 128px;
+}
+
+.col7 {
+  width: 104px;
+}
+
+.tr {
+  background-color: var(--ds-color-gray-50);
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  height: 48px;
+}
+
+.th {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-gray-50);
+}
+
+.th2 {
+  color: var(--ds-color-sky-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-gray-50);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 86%;
+}
+
+.span4 {
+  width: 46%;
+}
+
+.span5 {
+  width: 64%;
+}
+
+.span6 {
+  width: 78%;
+}
+
+.span7 {
+  width: 58%;
+}
+
+.tr2 {
+  height: 64px;
+}
+
+.c2011201 {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 19px;
+}
+
+.c20112012 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 19px;
+}
+
+.p2Warehouses {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.hydraulicFilterElement {
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.pillNe {
+  border-radius: 999px;
+}
+
+.label2 {
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.span8 {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.p2 {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.pillList {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 999px;
+}
+
+.label3 {
+  color: var(--ds-color-sky-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.pillContract {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 999px;
+}
+
+.label4 {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.heldChip {
+  background-color: var(--ds-color-gray-100-3);
+  border-radius: 999px;
+}
+
+.held {
+  color: var(--ds-color-orange-700-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.viewDiscountStatus {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+  height: 31px;
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+
+.icon {
+  left: 13px;
+  width: 16px;
+  height: 16px;
+}
+
+.button1 {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 12px;
+}
+
+.hoverActionBar {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px 0px var(--ds-color-slate-900-a8);
+}
+
+.label5 {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.releaseButton {
+  background-color: var(--ds-color-sky-600-2);
+  border-radius: 12px;
+}
+
+.label6 {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.div {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ds-color-black-a40);
+}
+
+.div2 {
+  background: var(--ds-color-white);
+  border-radius: 8px;
+  padding: 24px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 10px 30px var(--ds-color-black-a25);
+}
+
+.h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.p {
+  color: var(--ds-color-red-600-2);
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.div3 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--ds-color-white);
+  color: var(--ds-color-slate-900-2);
+  border: 1px solid var(--ds-color-slate-200);
+}
+
+.button2 {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--ds-color-sky-600-2);
+  color: var(--ds-color-white);
+  border: none;
+}

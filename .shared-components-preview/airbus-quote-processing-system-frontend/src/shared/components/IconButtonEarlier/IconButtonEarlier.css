@@ -1,0 +1,53 @@
+.sc-icon-button-earlier, .sc-icon-button-earlier * {
+  box-sizing: border-box;
+}
+
+.sc-icon-button-earlier {
+  appearance: none;
+  margin: 0;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+.sc-icon-button-earlier:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.sc-icon-button-earlier__n0 {
+  background-color: #f9fbfc;
+  border: 1px solid #d9e3ea;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 6px 6px 6px;
+  opacity: 0.45;
+}
+
+.sc-icon-button-earlier__n1 {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sc-icon-button-earlier[data-variant="Secondary"][data-state="Default"][data-size="Small"] {
+  opacity: 1;
+}
+
+.sc-icon-button-earlier[data-variant="Ghost"][data-state="Default"][data-size="Medium"] {
+  padding: 10px 10px 10px 10px;
+  background-color: transparent;
+  border: none;
+  opacity: 1;
+}
+
+.sc-icon-button-earlier[data-variant="Ghost"][data-state="Default"][data-size="Small"] {
+  background-color: transparent;
+  border: none;
+  opacity: 1;
+}

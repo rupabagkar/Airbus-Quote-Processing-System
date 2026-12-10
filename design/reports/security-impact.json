@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T16:25:48.255Z"
+  },
+  "summary": {
+    "totalFiles": 97,
+    "violationsFound": 0,
+    "violationsSanitized": 0,
+    "riskLevel": "low"
+  },
+  "violations": [],
+  "securityRelevantComponents": [
+    {
+      "file": "src/styles/tokens.css",
+      "component": "src/styles/tokens.css",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/components/IconFile.tsx",
+      "component": "Icon-File",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/components/IconSearch.tsx",
+      "component": "Icon-Search",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/AnalystQueuePage.tsx",
+      "component": "src/pages/AnalystQueuePage.tsx",
+      "flags": [
+        "form-handling",
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/RfqDetailPage.tsx",
+      "component": "src/pages/RfqDetailPage.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/pages/ExtractedLinesPage.tsx",
+      "component": "src/pages/ExtractedLinesPage.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/pages/EditLinePage.tsx",
+      "component": "src/pages/EditLinePage.tsx",
+      "flags": [
+        "form-handling",
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/PartResolutionPage.tsx",
+      "component": "src/pages/PartResolutionPage.tsx",
+      "flags": [
+        "form-handling",
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/AlternatesPanelPage.tsx",
+      "component": "src/pages/AlternatesPanelPage.tsx",
+      "flags": [
+        "form-handling",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/AvailabilityPricingPage.tsx",
+      "component": "src/pages/AvailabilityPricingPage.tsx",
+      "flags": [
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/DiscountApprovalsPage.tsx",
+      "component": "src/pages/DiscountApprovalsPage.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/pages/DecisionPage.tsx",
+      "component": "src/pages/DecisionPage.tsx",
+      "flags": [
+        "form-handling",
+        "auth-related",
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/lib/dialogOverlay.tsx",
+      "component": "src/lib/dialogOverlay.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/App.tsx",
+      "component": "src/App.tsx",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/index.css",
+      "component": "src/index.css",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/hooks/useFocusTrap.ts",
+      "component": "src/hooks/useFocusTrap.ts",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/AnalystQueuePage.test.tsx",
+      "component": "src/pages/AnalystQueuePage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/RfqDetailPage.test.tsx",
+      "component": "src/pages/RfqDetailPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/ExtractedLinesPage.test.tsx",
+      "component": "src/pages/ExtractedLinesPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/EditLinePage.test.tsx",
+      "component": "src/pages/EditLinePage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/PartResolutionPage.test.tsx",
+      "component": "src/pages/PartResolutionPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/AlternatesPanelPage.test.tsx",
+      "component": "src/pages/AlternatesPanelPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/AvailabilityPricingPage.test.tsx",
+      "component": "src/pages/AvailabilityPricingPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/DiscountApprovalsPage.test.tsx",
+      "component": "src/pages/DiscountApprovalsPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": "src/pages/DecisionPage.test.tsx",
+      "component": "src/pages/DecisionPage.test.tsx",
+      "flags": [
+        "user-input"
+      ]
+    },
+    {
+      "file": ".env.example",
+      "component": ".env.example",
+      "flags": [
+        "auth-related"
+      ]
+    },
+    {
+      "file": "src/config/env.ts",
+      "component": "src/config/env.ts",
+      "flags": [
+        "auth-related"
+      ]
+    }
+  ]
+}

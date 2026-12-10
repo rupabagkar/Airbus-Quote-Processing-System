@@ -1,0 +1,30 @@
+{
+  "loadedAtImportTime": "2026-12-10T17:03:32.695Z",
+  "checkedAt": "2026-12-10T17:03:32.713Z",
+  "trackedFiles": [
+    "renderers/angularTemplateGenerator.mjs",
+    "../UIBuilder/phases/hierarchy-aware-generator.mjs",
+    "../HierarchyPreservationAgent/index.mjs",
+    "layoutIntentModelBuilder.mjs",
+    "layoutIntentPolicy.mjs",
+    "frameworkScaffoldBootstrap.mjs"
+  ],
+  "loadedAtImportHashes": {
+    "renderers/angularTemplateGenerator.mjs": "94982039afa82f64",
+    "../UIBuilder/phases/hierarchy-aware-generator.mjs": "64661481f671dca3",
+    "../HierarchyPreservationAgent/index.mjs": "c5fc893dbf8f77c3",
+    "layoutIntentModelBuilder.mjs": "ba46ba0b33ad2877",
+    "layoutIntentPolicy.mjs": "cfae32428796c996",
+    "frameworkScaffoldBootstrap.mjs": "dce43843d8e1269d"
+  },
+  "currentOnDiskHashes": {
+    "renderers/angularTemplateGenerator.mjs": "94982039afa82f64",
+    "../UIBuilder/phases/hierarchy-aware-generator.mjs": "64661481f671dca3",
+    "../HierarchyPreservationAgent/index.mjs": "c5fc893dbf8f77c3",
+    "layoutIntentModelBuilder.mjs": "ba46ba0b33ad2877",
+    "layoutIntentPolicy.mjs": "cfae32428796c996",
+    "frameworkScaffoldBootstrap.mjs": "dce43843d8e1269d"
+  },
+  "isStale": false,
+  "staleFiles": []
+}

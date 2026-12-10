@@ -1,0 +1,106 @@
+{
+  "findings": [
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/ExtractedLinesPage.tsx",
+      "nodeId": "135:117",
+      "text": "97%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/ExtractedLinesPage.tsx",
+      "nodeId": "135:121",
+      "text": "NRA-0042",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/ExtractedLinesPage.tsx",
+      "nodeId": "135:125",
+      "text": "91%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/ExtractedLinesPage.tsx",
+      "nodeId": "135:159",
+      "text": "85%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/EditLinePage.tsx",
+      "nodeId": "135:510",
+      "text": "RFQ-2026-04817",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/EditLinePage.tsx",
+      "nodeId": "135:547",
+      "text": "97%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/EditLinePage.tsx",
+      "nodeId": "135:551",
+      "text": "NRA-0042",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/EditLinePage.tsx",
+      "nodeId": "135:554",
+      "text": "91%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/EditLinePage.tsx",
+      "nodeId": "135:583",
+      "text": "85%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/AlternatesPanelPage.tsx",
+      "nodeId": "139:710",
+      "text": "RFQ-2026-04817",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/AvailabilityPricingPage.tsx",
+      "nodeId": "176:1069",
+      "text": "09 Dec 2026, 08:31",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/AvailabilityPricingPage.tsx",
+      "nodeId": "176:1084",
+      "text": "CTR-IBE-2024-017",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/DiscountApprovalsPage.tsx",
+      "nodeId": "180:212",
+      "text": "RFQ-2026-04817",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/DecisionPage.tsx",
+      "nodeId": "180:1000",
+      "text": "12.0%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/DecisionPage.tsx",
+      "nodeId": "180:1006",
+      "text": "18.5%",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/DecisionPage.tsx",
+      "nodeId": "180:1037",
+      "text": "0 / 500",
+      "where": "text"
+    },
+    {
+      "file": "airbus-quote-processing-system-frontend/src/pages/DecisionPage.tsx",
+      "nodeId": "180:643",
+      "text": "RFQ-2026-04817",
+      "where": "text"
+    }
+  ]
+}

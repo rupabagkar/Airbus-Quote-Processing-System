@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-10T16:20:25.395Z",
+  "steps": [
+    {
+      "id": "backend:story-job:Call POST /api/v1/rfqs from the scheduled job RFQ Intake Job",
+      "kind": "code",
+      "summary": "Call POST /api/v1/rfqs from the scheduled job RFQ Intake Job",
+      "reason": "its request needs channel, externalMessageId, senderEmail, subject, body, attachments, which the job does not know: the job leaves it out"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "newDecisions": [],
+  "newAssumptions": [],
+  "newConstraints": [],
+  "changedPatterns": [],
+  "newRiskAcceptances": [],
+  "summary": {
+    "diffGeneratedAt": "2026-12-10T16:45:14.085Z",
+    "runCountBefore": 1,
+    "runCountAfter": 1,
+    "added": {
+      "decisions": 0,
+      "assumptions": 0,
+      "constraints": 0,
+      "patterns": 0,
+      "riskAcceptances": 0
+    },
+    "modified": {
+      "patterns": 0
+    },
+    "totalChanges": 0
+  }
+}

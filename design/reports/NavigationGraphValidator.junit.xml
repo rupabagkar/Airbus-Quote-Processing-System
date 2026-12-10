@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="3" failures="0" skipped="0" time="1.40">
+  <testsuite name="NavigationGraphValidator" tests="3" failures="0" skipped="0">
+    <testcase name="ir-exists" classname="NavigationGraphValidator.ir-exists">
+    </testcase>
+    <testcase name="nav-graph-failures" classname="NavigationGraphValidator.nav-graph-failures">
+    </testcase>
+    <testcase name="nav-graph-warnings" classname="NavigationGraphValidator.nav-graph-warnings">
+    </testcase>
+  </testsuite>
+</testsuites>

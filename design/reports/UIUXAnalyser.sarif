@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/UIUXAnalyser",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "design-ir-schema",
+              "shortDescription": {
+                "text": "design.ir.json passes schema validation"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "design-ir-schema",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "Schema errors: Required property \"tokens\" is missing; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]; Value \"ui\" not in enum [atom, molecule, organism, template, page]"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-12-10T16:12:37.280Z",
+          "endTimeUtc": "2026-12-10T16:12:52.875Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+/* agent-studio: generated from the inline styles of RfqDetailPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div02RfqDetail {
+  background-color: var(--ds-color-white);
+}
+
+.appShell {
+  background-color: var(--ds-color-gray-50);
+  border-top: 0;
+  border-right: 1px solid var(--ds-color-slate-100);
+  border-bottom: 0;
+  border-left: 0;
+}
+
+.vector {
+  object-fit: contain;
+}
+
+.quote {
+  color: var(--ds-color-sky-800);
+  font-size: 1.30953848361969px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 1.584839105606079px;
+}
+
+.satairQuoteDesk {
+  color: var(--ds-color-blue-800);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.8px;
+}
+
+.sales {
+  color: var(--ds-color-slate-700);
+  font-size: 12px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+}
+
+.navAnalystQueue {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 12px;
+}
+
+.analystQueue {
+  color: var(--ds-color-slate-900);
+  font-size: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.badge {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.p3Aog {
+  color: var(--ds-color-white);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.navDiscountApprovals {
+  background-color: var(--ds-color-transparent);
+  border-radius: 12px;
+}
+
+.navCustomers {
+  background-color: var(--ds-color-transparent);
+  border-radius: 20px;
+}
+
+.customers {
+  color: var(--ds-color-gray-900);
+  font-size: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.appHeader {
+  background-color: var(--ds-color-gray-50);
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  border-left: 0;
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.updated09Dec2026 {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.buttonRefresh {
+  object-fit: contain;
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.actionBell {
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.separator {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarMetteSRensen {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 16px;
+}
+
+.ms {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 14px;
+}
+
+.metteSRensen {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.salesManager {
+  color: var(--ds-color-sky-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.backToQueue {
+  color: var(--ds-color-sky-600-2);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.p {
+  color: var(--ds-color-slate-100);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.iconChevronRight {
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.rfq202604817 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.rfqHeaderCard {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.rfq202604817Lufthansa {
+  color: var(--ds-color-slate-900);
+  font-size: 28px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 34px;
+}
+
+.aogChip {
+  background-color: var(--ds-color-red-500);
+  border-radius: 999px;
+}
+
+.iconAlert {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.pillNew {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 999px;
+}
+
+.dot {
+  background-color: var(--ds-color-sky-600-2);
+  border-radius: 9999px;
+}
+
+.label {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.acAc9Needs {
+  background-color: var(--ds-color-gray-100-3);
+  border-radius: 999px;
+}
+
+.needsReview {
+  color: var(--ds-color-orange-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.extractedLines {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.label2 {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.aogTimerBanner {
+  background-color: var(--ds-color-gray-50-3);
+  border: 1px solid var(--ds-color-red-200);
+  border-radius: 12px;
+}
+
+.aogAcknowledgeWithin15 {
+  color: var(--ds-color-red-600);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.timerStateChip {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.running {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.remaining {
+  color: var(--ds-color-sky-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.h10942 {
+  color: var(--ds-color-red-600);
+  font-size: 32px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: 0.32px;
+}
+
+.due09Dec2026 {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.hoverAcknowledgeAog {
+  background-color: var(--ds-color-sky-600-2);
+  border-radius: 12px;
+}
+
+.acknowledgeAog {
+  color: var(--ds-color-white);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.progress {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 999px;
+}
+
+.rectangle {
+  background-color: var(--ds-color-red-600);
+  border-radius: 4px;
+}
+
+.acAc10Source {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 24px;
+  box-shadow: 0px 1px 3px 0px var(--ds-color-slate-900-a8);
+}
+
+.rfqSource {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.row2 {
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  border-left: 0;
+}
+
+.sharedMailboxRfqSatair {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.newCaptured {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.label3 {
+  color: var(--ds-color-sky-600-2);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.emailText {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.table {
+  width: 100%;
+  min-width: 268px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 172px;
+}
+
+.col2 {
+  width: 96px;
+}
+
+.th {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-gray-50);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 46%;
+}
+
+.span4 {
+  width: 64%;
+}
+
+.span5 {
+  width: 58%;
+}
+
+.table2 {
+  width: 100%;
+  min-width: 342px;
+  table-layout: fixed;
+}
+
+.col3 {
+  width: 48px;
+}
+
+.col4 {
+  width: 244px;
+}
+
+.col5 {
+  width: 50px;
+}
+
+.span6 {
+  width: 86%;
+}
+
+.span7 {
+  width: 78%;
+}
+
+.tr {
+  border-bottom: 1px solid var(--ds-color-slate-100);
+}
+
+.iconTileGrid {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 6px;
+}
+
+.rectangle2 {
+  border: 1.5px solid var(--ds-color-teal-800);
+  border-radius: 1.125px;
+}
+
+.tooltip {
+  background-color: var(--ds-color-slate-900);
+  border-radius: 6px;
+}
+
+.thisFileCouldNot {
+  color: var(--ds-color-white);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.readStatusChip {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 999px;
+}
+
+.linked {
+  color: var(--ds-color-teal-800);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.alertFlaggedForManual {
+  background-color: var(--ds-color-gray-100-3);
+  border-radius: 12px;
+}
+
+.flaggedForManualReview {
+  color: var(--ds-color-orange-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.p1AttachmentCouldNot {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.acAc3Ac {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 6px;
+}
+
+.iconTileClock {
+  object-fit: contain;
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.activity {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+  text-transform: uppercase;
+}
+
+.iconTileFile {
+  object-fit: contain;
+  background-color: var(--ds-color-gray-100-3);
+  border-radius: 999px;
+}
+
+.iconTileAlert {
+  object-fit: contain;
+  cursor: pointer;
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.iconTileMail {
+  object-fit: contain;
+  pointer-events: none;
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 999px;
+}

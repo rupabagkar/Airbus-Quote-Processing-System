@@ -1,0 +1,14 @@
+{
+  "agent": "APIContractPrepass",
+  "success": true,
+  "duration": 24251,
+  "code": 0,
+  "safetyNet": {
+    "agentId": "APIContractPrepass",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "version": "3.0.0"
+}

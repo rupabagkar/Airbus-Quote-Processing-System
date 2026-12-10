@@ -1,0 +1,361 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+    "endpoint": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "04 · Alternates Panel",
+    "requestBody": {},
+    "responseBody": {
+      "partNumber": "string",
+      "description": "string",
+      "approvalReference": "string",
+      "approvedForFleet": "boolean"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discount-approvals",
+    "endpoint": "/api/v1/discount-approvals",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "06 · Discount Approvals",
+    "requestBody": {},
+    "responseBody": {
+      "approvalId": "string",
+      "rfqId": "string",
+      "lineId": "string",
+      "customerName": "string",
+      "partNumber": "string",
+      "contractDiscountPercent": "integer",
+      "discountPercent": "integer",
+      "requestedBy": "string",
+      "requestedAt": "string",
+      "status": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/discount-approvals/{approvalId}/decision",
+    "endpoint": "/api/v1/discount-approvals/{approvalId}/decision",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "06 · Decision",
+    "requestBody": {
+      "decision": "string",
+      "comment": "string"
+    },
+    "responseBody": {
+      "approvalId": "string",
+      "status": "string",
+      "decidedBy": "string",
+      "decidedAt": "string",
+      "lineReleased": "boolean"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+    "endpoint": "/api/v1/rfqs/{rfqId}/part-resolution",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "04 · Part Resolution",
+    "requestBody": {},
+    "responseBody": {
+      "lineId": "string",
+      "lineNumber": "integer",
+      "requestedPartNumber": "string",
+      "quotedPartNumber": "string",
+      "description": "string",
+      "matchStatus": "string",
+      "supersededBy": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+    "endpoint": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "Unknown",
+    "requestBody": {
+      "acknowledgedBy": "string",
+      "priorityHandlingStarted": "boolean"
+    },
+    "responseBody": {
+      "rfqId": "string",
+      "state": "string",
+      "acknowledgedAt": "string",
+      "acknowledgedBy": "string",
+      "withinTarget": "boolean"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs",
+    "endpoint": "/api/v1/rfqs",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "01 · Analyst Queue",
+    "requestBody": {},
+    "responseBody": {
+      "rfqId": "string",
+      "priority": "string",
+      "aogIndicator": "string",
+      "classification": "string",
+      "customerName": "string",
+      "subject": "string",
+      "channel": "string",
+      "receivedAt": "string",
+      "status": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}/lines",
+    "endpoint": "/api/v1/rfqs/{rfqId}/lines",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "03 · Extracted Lines",
+    "requestBody": {},
+    "responseBody": {
+      "lineId": "string",
+      "lineNumber": "integer",
+      "partNumber": "string",
+      "quantity": "integer",
+      "confidenceScore": "number",
+      "reviewStatus": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+    "endpoint": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "Unknown",
+    "requestBody": {
+      "partNumber": "string",
+      "quantity": "number",
+      "reviewStatus": "string"
+    },
+    "responseBody": {
+      "lineId": "string",
+      "partNumber": "string",
+      "quantity": "integer",
+      "confidenceScore": "number",
+      "reviewStatus": "string",
+      "updatedBy": "string",
+      "updatedAt": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+    "endpoint": "/api/v1/rfqs/{rfqId}/availability-pricing",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "05 · Availability & Pricing",
+    "requestBody": {},
+    "responseBody": {
+      "lineId": "string",
+      "lineNumber": "integer",
+      "quotedPartNumber": "string",
+      "warehouse": "string",
+      "conditionCode": "string",
+      "availableQuantity": "integer",
+      "leadTimeDays": "integer",
+      "priceSource": "string",
+      "contractReference": "string",
+      "unitPrice": "integer",
+      "discountStatus": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/rfqs",
+    "endpoint": "/api/v1/rfqs",
+    "purpose": "Derived from acceptance criteria",
+    "screenName": "Unknown",
+    "requestBody": {
+      "channel": "string",
+      "externalMessageId": "string",
+      "receivedAt": "string",
+      "senderEmail": "string",
+      "subject": "string",
+      "body": "string",
+      "attachments": "array"
+    },
+    "responseBody": {
+      "rfqId": "string",
+      "status": "string",
+      "channel": "string",
+      "attachmentCount": "integer",
+      "createdAt": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "acceptance-criteria"
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/rfqs/{rfqId}/release",
+    "endpoint": "/api/v1/rfqs/{rfqId}/release",
+    "screenName": "Unknown",
+    "requestBody": {
+      "releasedBy": "string"
+    },
+    "responseBody": {
+      "rfqId": "string",
+      "releasedCount": "integer",
+      "heldCount": "integer",
+      "releasedAt": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/users/me/permissions",
+    "endpoint": "/api/v1/users/me/permissions",
+    "screenName": "06 · Discount Approvals",
+    "requestBody": {},
+    "responseBody": {
+      "canDecideDiscounts": "boolean"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/discount-approvals/summary",
+    "endpoint": "/api/v1/discount-approvals/summary",
+    "screenName": "06 · Discount Approvals",
+    "requestBody": {},
+    "responseBody": {
+      "pendingCount": "integer",
+      "oldestWaitingMinutes": "integer",
+      "approvedTodayCount": "integer",
+      "rejectedTodayCount": "integer"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+    "endpoint": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+    "screenName": "04 · Part Resolution",
+    "requestBody": {},
+    "responseBody": {
+      "rfqId": "string",
+      "totalLines": "integer",
+      "matchedCount": "integer",
+      "supersededCount": "integer",
+      "noMatchCount": "integer"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}/aog-timer",
+    "endpoint": "/api/v1/rfqs/{rfqId}/aog-timer",
+    "screenName": "02 · RFQ Detail",
+    "requestBody": {},
+    "responseBody": {
+      "rfqId": "string",
+      "timerStartedAt": "string",
+      "dueAt": "string",
+      "remainingSeconds": "integer",
+      "state": "string",
+      "acknowledgedAt": "string",
+      "acknowledgedBy": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/summary",
+    "endpoint": "/api/v1/rfqs/summary",
+    "screenName": "01 · Analyst Queue",
+    "requestBody": {},
+    "responseBody": {
+      "aogAwaitingCount": "integer",
+      "oldestAogDueInSeconds": "integer",
+      "openRfqCount": "integer",
+      "followUpCount": "integer",
+      "followUpsWaitingOver2h": "integer",
+      "receivedTodayCount": "integer",
+      "receivedTodayMailbox": "integer",
+      "receivedTodayPortal": "integer"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/aog-pending",
+    "endpoint": "/api/v1/rfqs/aog-pending",
+    "screenName": "01 · Analyst Queue",
+    "requestBody": {},
+    "responseBody": {
+      "rfqId": "string",
+      "subject": "string",
+      "customerName": "string",
+      "partNumber": "string",
+      "status": "string",
+      "remainingSeconds": "integer"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/rfqs/{rfqId}",
+    "endpoint": "/api/v1/rfqs/{rfqId}",
+    "screenName": "02 · RFQ Detail",
+    "requestBody": {},
+    "responseBody": {
+      "rfqId": "string",
+      "channel": "string",
+      "receivedAt": "string",
+      "senderEmail": "string",
+      "subject": "string",
+      "body": "string",
+      "status": "string",
+      "readableAttachments": "boolean",
+      "attachments": "string"
+    },
+    "generatedBy": "APIAgent",
+    "storyKey": "#206",
+    "source": "story-explicit"
+  }
+]

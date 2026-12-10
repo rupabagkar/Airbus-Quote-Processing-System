@@ -1,0 +1,418 @@
+{
+  "generatedAt": "2026-12-10T16:40:33.126Z",
+  "totalCandidates": 33,
+  "summary": {
+    "pass": 13,
+    "fail": 20,
+    "needs-review": 0
+  },
+  "candidates": [
+    {
+      "candidateId": "candidate-1",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-2",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-2",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-3",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-3",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-4",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-4",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-5",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-5",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-6",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-6",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-7",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-7",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "linked repair plan \"plan-det-8\" has repairMode \"deterministic-agent\", not \"llm-assisted-future-patch-candidate\" — the LLM may not take ownership of a category already owned by a deterministic/generator-level/IR-hierarchy system",
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"LayoutRelationshipDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-8",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-8",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "linked repair plan \"plan-det-9\" has repairMode \"deterministic-agent\", not \"llm-assisted-future-patch-candidate\" — the LLM may not take ownership of a category already owned by a deterministic/generator-level/IR-hierarchy system",
+        "candidate.deltaType \"PaginationDuplicationDelta\" does not match its linked plan's deltaType \"LayoutRelationshipDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-9",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-9",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "linked repair plan \"plan-det-10\" has repairMode \"deterministic-agent\", not \"llm-assisted-future-patch-candidate\" — the LLM may not take ownership of a category already owned by a deterministic/generator-level/IR-hierarchy system",
+        "candidate.deltaType \"PaginationDuplicationDelta\" does not match its linked plan's deltaType \"LayoutRelationshipDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-10",
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-10",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-2",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-11",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-3",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-12",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-4",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-13",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-5",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-14",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-5",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-15",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-7",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-16",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "linked repair plan \"plan-det-8\" has repairMode \"deterministic-agent\", not \"llm-assisted-future-patch-candidate\" — the LLM may not take ownership of a category already owned by a deterministic/generator-level/IR-hierarchy system",
+        "candidate.deltaType \"PaginationDuplicationDelta\" does not match its linked plan's deltaType \"LayoutRelationshipDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-8",
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-17",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-1",
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-18",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-2",
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-19",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-3",
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-20",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"PaginationDuplicationDelta\" does not match its linked plan's deltaType \"FlowPositionedComponentDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-6",
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-21",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-7",
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-22",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "candidate.deltaType \"FlowPositionedComponentDelta\" does not match its linked plan's deltaType \"PaginationDuplicationDelta\" — traceability drift"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-2",
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-23",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-3",
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-24",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-4",
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-25",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-5",
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-26",
+      "validationResult": "pass",
+      "validationConfidence": 0.6,
+      "blockingReasons": [],
+      "warnings": [],
+      "sourcePlanId": "plan-det-6",
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "deltaType": "FlowPositionedComponentDelta"
+    },
+    {
+      "candidateId": "candidate-27",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-7",
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-28",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-1",
+      "screen": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-29",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-1",
+      "screen": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-30",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-2",
+      "screen": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-31",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-1",
+      "screen": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-32",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-2",
+      "screen": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "deltaType": "PaginationDuplicationDelta"
+    },
+    {
+      "candidateId": "candidate-33",
+      "validationResult": "fail",
+      "validationConfidence": 0,
+      "blockingReasons": [
+        "proposal does not reference any allowed CSS property category (spacing/sizing/flex/grid/typography)"
+      ],
+      "warnings": [],
+      "sourcePlanId": "plan-det-1",
+      "screen": "06 · Decision",
+      "route": "/decision",
+      "deltaType": "PaginationDuplicationDelta"
+    }
+  ]
+}

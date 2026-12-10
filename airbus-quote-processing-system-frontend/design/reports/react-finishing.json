@@ -1,0 +1,41 @@
+{
+  "passes": {
+    "cssModules": {
+      "files": 31,
+      "moved": 2452,
+      "tokens": 46
+    },
+    "typedCode": {
+      "kept": 2,
+      "restored": 7,
+      "checked": true
+    },
+    "optionLists": {
+      "lists": 0,
+      "modules": 0
+    },
+    "notices": {
+      "files": 9,
+      "blocks": 113
+    },
+    "pageSections": {
+      "pages": 7,
+      "restored": 0
+    }
+  },
+  "verification": {
+    "built": true,
+    "buildOutput": null,
+    "tests": {
+      "passed": 177,
+      "failed": 0
+    },
+    "coverage": {
+      "lines": 40.48,
+      "functions": 26.44,
+      "statements": 39.25,
+      "branches": 30.22
+    }
+  },
+  "kept": true
+}

@@ -1,0 +1,1237 @@
+{
+  "generatedAt": "2026-12-10T16:33:57.847Z",
+  "screens": [
+    {
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "findings": [
+        {
+          "nodeId": "128:2",
+          "name": "01 · Analyst Queue",
+          "category": "page shell",
+          "expected": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 1161
+          },
+          "actual": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 958
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.1748492678725237,
+            "centerDriftPx": 102
+          },
+          "severity": "major",
+          "confidence": "medium",
+          "reason": "min-h-[900px] is a min-height floor on this screen's true page-root container (no real DOM-mapped ancestor exists above it) — real rendered height (958px) exceeding it reflects genuine, reachable page content beyond Figma's own single cropped canvas frame (900px), not a defect; the floor is behaving exactly as designed",
+          "disposition": "ROOT_MIN_HEIGHT_FLOOR_BEHAVING_AS_DESIGNED",
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:3",
+          "name": "App shell",
+          "category": "other",
+          "expected": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 1161
+          },
+          "actual": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 958
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.1748492678725237,
+            "centerDriftPx": 102
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "I128:3;179:176",
+          "name": "Spacer",
+          "category": "other",
+          "expected": {
+            "x": 12,
+            "y": 353,
+            "width": 223,
+            "height": 750
+          },
+          "actual": {
+            "x": 12,
+            "y": 353,
+            "width": 223,
+            "height": 547
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.27066666666666667,
+            "centerDriftPx": 102
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:40",
+          "name": "Main",
+          "category": "other",
+          "expected": {
+            "x": 248,
+            "y": 0,
+            "width": 1192,
+            "height": 1161
+          },
+          "actual": {
+            "x": 248,
+            "y": 0,
+            "width": 1192,
+            "height": 958
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.1748492678725237,
+            "centerDriftPx": 102
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:55",
+          "name": "Content",
+          "category": "other",
+          "expected": {
+            "x": 248,
+            "y": 64,
+            "width": 1192,
+            "height": 1097
+          },
+          "actual": {
+            "x": 248,
+            "y": 64,
+            "width": 1192,
+            "height": 894
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.18505013673655424,
+            "centerDriftPx": 102
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:70",
+          "name": "KPIs",
+          "category": "cards",
+          "expected": {
+            "x": 272,
+            "y": 171,
+            "width": 1144,
+            "height": 129
+          },
+          "actual": {
+            "x": 272,
+            "y": 171,
+            "width": 1144,
+            "height": 169
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31007751937984496,
+            "centerDriftPx": 20
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:71",
+          "name": "ac:AC-3 AOG summary",
+          "category": "buttons",
+          "expected": {
+            "x": 272,
+            "y": 171,
+            "width": 274,
+            "height": 129
+          },
+          "actual": {
+            "x": 272,
+            "y": 171,
+            "width": 274,
+            "height": 169
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31007751937984496,
+            "centerDriftPx": 20
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:72",
+          "name": "Frame",
+          "category": "other",
+          "expected": {
+            "x": 273,
+            "y": 172,
+            "width": 4,
+            "height": 127
+          },
+          "actual": {
+            "x": 273,
+            "y": 172,
+            "width": 4,
+            "height": 167
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31496062992125984,
+            "centerDriftPx": 20
+          },
+          "severity": "none",
+          "confidence": "medium",
+          "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:73",
+          "name": "Column",
+          "category": "other",
+          "expected": {
+            "x": 277,
+            "y": 172,
+            "width": 268,
+            "height": 127
+          },
+          "actual": {
+            "x": 277,
+            "y": 172,
+            "width": 268,
+            "height": 167
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31496062992125984,
+            "centerDriftPx": 20
+          },
+          "severity": "none",
+          "confidence": "medium",
+          "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:85",
+          "name": "KPI · Open RFQs",
+          "category": "buttons",
+          "expected": {
+            "x": 562,
+            "y": 171,
+            "width": 274,
+            "height": 129
+          },
+          "actual": {
+            "x": 562,
+            "y": 171,
+            "width": 274,
+            "height": 169
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31007751937984496,
+            "centerDriftPx": 20
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:98",
+          "name": "KPI · Follow-ups",
+          "category": "buttons",
+          "expected": {
+            "x": 852,
+            "y": 171,
+            "width": 274,
+            "height": 129
+          },
+          "actual": {
+            "x": 852,
+            "y": 171,
+            "width": 274,
+            "height": 169
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31007751937984496,
+            "centerDriftPx": 20
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:111",
+          "name": "KPI · Received today",
+          "category": "buttons",
+          "expected": {
+            "x": 1142,
+            "y": 171,
+            "width": 274,
+            "height": 129
+          },
+          "actual": {
+            "x": 1142,
+            "y": 171,
+            "width": 274,
+            "height": 169
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31007751937984496,
+            "centerDriftPx": 20
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:112",
+          "name": "Column",
+          "category": "other",
+          "expected": {
+            "x": 1143,
+            "y": 172,
+            "width": 272,
+            "height": 127
+          },
+          "actual": {
+            "x": 1143,
+            "y": 172,
+            "width": 272,
+            "height": 167
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.31496062992125984,
+            "centerDriftPx": 20
+          },
+          "severity": "none",
+          "confidence": "medium",
+          "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:119",
+          "name": "Row",
+          "category": "other",
+          "expected": {
+            "x": 1159,
+            "y": 220,
+            "width": 240,
+            "height": 40
+          },
+          "actual": {
+            "x": 1159,
+            "y": 220,
+            "width": 240,
+            "height": 32
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.2,
+            "centerDriftPx": 4
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "128:166",
+          "name": "Queue table",
+          "category": "table wrapper",
+          "expected": {
+            "x": 272,
+            "y": 393,
+            "width": 1144,
+            "height": 744
+          },
+          "actual": {
+            "x": 272,
+            "y": 433,
+            "width": 1144,
+            "height": 501
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 40,
+            "xDriftPct": 0,
+            "yDriftPct": 0.053763440860215055,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.32661290322580644,
+            "centerDriftPx": 82
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        }
+      ],
+      "summary": {
+        "total": 15,
+        "high": 0,
+        "medium": 4,
+        "low": 11,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "02 · RFQ Detail",
+      "route": "/rfq-detail",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "03 · Extracted Lines",
+      "route": "/extracted-lines",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "findings": [
+        {
+          "nodeId": "135:559",
+          "name": "Row",
+          "category": "cards",
+          "expected": {
+            "x": 817,
+            "y": 284,
+            "width": 570,
+            "height": 43
+          },
+          "actual": {
+            "x": 817,
+            "y": 284,
+            "width": 570,
+            "height": 89
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 1.069767441860465,
+            "centerDriftPx": 23
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "135:560",
+          "name": "Row",
+          "category": "other",
+          "expected": {
+            "x": 817,
+            "y": 284,
+            "width": 131,
+            "height": 43
+          },
+          "actual": {
+            "x": 817,
+            "y": 284,
+            "width": 131,
+            "height": 89
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 1.069767441860465,
+            "centerDriftPx": 23
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "135:566",
+          "name": "Row",
+          "category": "other",
+          "expected": {
+            "x": 964,
+            "y": 284,
+            "width": 131,
+            "height": 43
+          },
+          "actual": {
+            "x": 963,
+            "y": 284,
+            "width": 131,
+            "height": 89
+          },
+          "drift": {
+            "xDriftPx": -1,
+            "yDriftPx": 0,
+            "xDriftPct": 0.007633587786259542,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 1.069767441860465,
+            "centerDriftPx": 23
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "135:572",
+          "name": "Row",
+          "category": "other",
+          "expected": {
+            "x": 1110,
+            "y": 284,
+            "width": 131,
+            "height": 43
+          },
+          "actual": {
+            "x": 1110,
+            "y": 284,
+            "width": 131,
+            "height": 89
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 1.069767441860465,
+            "centerDriftPx": 23
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "135:578",
+          "name": "Row",
+          "category": "other",
+          "expected": {
+            "x": 1257,
+            "y": 284,
+            "width": 131,
+            "height": 43
+          },
+          "actual": {
+            "x": 1257,
+            "y": 284,
+            "width": 131,
+            "height": 89
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 1.069767441860465,
+            "centerDriftPx": 23
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        }
+      ],
+      "summary": {
+        "total": 5,
+        "high": 0,
+        "medium": 0,
+        "low": 5,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "04 · Part Resolution",
+      "route": "/part-resolution",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "findings": [
+        {
+          "nodeId": "139:1092",
+          "name": "Line context",
+          "category": "other",
+          "expected": {
+            "x": 944,
+            "y": 114,
+            "width": 472,
+            "height": 101
+          },
+          "actual": {
+            "x": 944,
+            "y": 114,
+            "width": 472,
+            "height": 80
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.2079207920792079,
+            "centerDriftPx": 11
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1093",
+          "name": "Row",
+          "category": "other",
+          "expected": {
+            "x": 961,
+            "y": 131,
+            "width": 438,
+            "height": 40
+          },
+          "actual": {
+            "x": 961,
+            "y": 131,
+            "width": 438,
+            "height": 19
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.525,
+            "centerDriftPx": 11
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1094",
+          "name": "Column",
+          "category": "other",
+          "expected": {
+            "x": 961,
+            "y": 131,
+            "width": 75,
+            "height": 40
+          },
+          "actual": {
+            "x": 961,
+            "y": 131,
+            "width": 60,
+            "height": 19
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0.2,
+            "heightDriftPct": 0.525,
+            "centerDriftPx": 13
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1099",
+          "name": "Column",
+          "category": "other",
+          "expected": {
+            "x": 1076,
+            "y": 131,
+            "width": 77,
+            "height": 40
+          },
+          "actual": {
+            "x": 1057,
+            "y": 131,
+            "width": 77,
+            "height": 19
+          },
+          "drift": {
+            "xDriftPx": -19,
+            "yDriftPx": 0,
+            "xDriftPct": 0.24675324675324675,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.525,
+            "centerDriftPx": 22
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1102",
+          "name": "Spacer",
+          "category": "other",
+          "expected": {
+            "x": 1165,
+            "y": 131,
+            "width": 75,
+            "height": 40
+          },
+          "actual": {
+            "x": 1146,
+            "y": 131,
+            "width": 94,
+            "height": 19
+          },
+          "drift": {
+            "xDriftPx": -19,
+            "yDriftPx": 0,
+            "xDriftPct": 0.25333333333333335,
+            "yDriftPct": 0,
+            "widthDriftPct": 0.25333333333333335,
+            "heightDriftPct": 0.525,
+            "centerDriftPx": 14
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1103",
+          "name": "Pill/Superseded",
+          "category": "other",
+          "expected": {
+            "x": 1252,
+            "y": 140,
+            "width": 103,
+            "height": 22
+          },
+          "actual": {
+            "x": 1253,
+            "y": 135,
+            "width": 103,
+            "height": 12
+          },
+          "drift": {
+            "xDriftPx": 1,
+            "yDriftPx": -5,
+            "xDriftPct": 0.009708737864077669,
+            "yDriftPct": 0.22727272727272727,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.45454545454545453,
+            "centerDriftPx": 10
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1115",
+          "name": "Alternates list",
+          "category": "other",
+          "expected": {
+            "x": 944,
+            "y": 332,
+            "width": 472,
+            "height": 607
+          },
+          "actual": {
+            "x": 944,
+            "y": 311,
+            "width": 472,
+            "height": 58
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": -21,
+            "xDriftPct": 0,
+            "yDriftPct": 0.03459637561779242,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.9044481054365733,
+            "centerDriftPx": 296
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:1121",
+          "name": "ac:AC-2,AC-3 Alternate cards",
+          "category": "cards",
+          "expected": {
+            "x": 944,
+            "y": 366,
+            "width": 472,
+            "height": 573
+          },
+          "actual": {
+            "x": 944,
+            "y": 345,
+            "width": 472,
+            "height": 24
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": -21,
+            "xDriftPct": 0,
+            "yDriftPct": 0.03664921465968586,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.9581151832460733,
+            "centerDriftPx": 296
+          },
+          "severity": "minor",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:706",
+          "name": "Content",
+          "category": "other",
+          "expected": {
+            "x": 248,
+            "y": 64,
+            "width": 1192,
+            "height": 1367
+          },
+          "actual": {
+            "x": 248,
+            "y": 64,
+            "width": 1192,
+            "height": 1138
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.16752011704462327,
+            "centerDriftPx": 115
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:729",
+          "name": "Column",
+          "category": "other",
+          "expected": {
+            "x": 943,
+            "y": 203,
+            "width": 440,
+            "height": 51
+          },
+          "actual": {
+            "x": 943,
+            "y": 185,
+            "width": 440,
+            "height": 87
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": -18,
+            "xDriftPct": 0,
+            "yDriftPct": 0.35294117647058826,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.7058823529411765,
+            "centerDriftPx": 0
+          },
+          "severity": "minor",
+          "confidence": "medium",
+          "reason": "cannot safely simulate this container's cross-axis behavior: container style (display=flex, flexDirection=column, alignItems=flex-start) does not match the one evidenced cross-axis-centering mechanism this simulator models (flex row + align-items:center) — refusing to guess at a different mechanism",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:731",
+          "name": "Steps",
+          "category": "tabs/filter chips",
+          "expected": {
+            "x": 943,
+            "y": 230,
+            "width": 440,
+            "height": 24
+          },
+          "actual": {
+            "x": 943,
+            "y": 212,
+            "width": 440,
+            "height": 60
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": -18,
+            "xDriftPct": 0,
+            "yDriftPct": 0.75,
+            "widthDriftPct": 0,
+            "heightDriftPct": 1.5,
+            "centerDriftPx": 0
+          },
+          "severity": "moderate",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "139:787",
+          "name": "Resolved Lines",
+          "category": "table wrapper",
+          "expected": {
+            "x": 280,
+            "y": 480,
+            "width": 1128,
+            "height": 816
+          },
+          "actual": {
+            "x": 280,
+            "y": 480,
+            "width": 1128,
+            "height": 587
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.2806372549019608,
+            "centerDriftPx": 115
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        }
+      ],
+      "summary": {
+        "total": 12,
+        "high": 0,
+        "medium": 1,
+        "low": 11,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "05 · Availability & Pricing",
+      "route": "/availability-pricing",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "findings": [
+        {
+          "nodeId": "I180:143;179:176",
+          "name": "Spacer",
+          "category": "other",
+          "expected": {
+            "x": 12,
+            "y": 353,
+            "width": 223,
+            "height": 637
+          },
+          "actual": {
+            "x": 12,
+            "y": 353,
+            "width": 223,
+            "height": 489
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.23233908948194662,
+            "centerDriftPx": 74
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "180:197",
+          "name": "Content",
+          "category": "other",
+          "expected": {
+            "x": 248,
+            "y": 64,
+            "width": 1192,
+            "height": 984
+          },
+          "actual": {
+            "x": 248,
+            "y": 64,
+            "width": 1192,
+            "height": 663
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.32621951219512196,
+            "centerDriftPx": 161
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        },
+        {
+          "nodeId": "180:290",
+          "name": "Approvals table",
+          "category": "table wrapper",
+          "expected": {
+            "x": 280,
+            "y": 458,
+            "width": 1128,
+            "height": 558
+          },
+          "actual": {
+            "x": 280,
+            "y": 458,
+            "width": 1128,
+            "height": 237
+          },
+          "drift": {
+            "xDriftPx": 0,
+            "yDriftPx": 0,
+            "xDriftPct": 0,
+            "yDriftPct": 0,
+            "widthDriftPct": 0,
+            "heightDriftPct": 0.5752688172043011,
+            "centerDriftPx": 161
+          },
+          "severity": "none",
+          "confidence": "low",
+          "reason": "no min-h-[Npx] token found on this container — Family A is scoped to min-height adjustment only, not general height/padding repair",
+          "disposition": null,
+          "repaired": false,
+          "simulation": null
+        }
+      ],
+      "summary": {
+        "total": 3,
+        "high": 0,
+        "medium": 0,
+        "low": 3,
+        "repaired": 0
+      }
+    },
+    {
+      "screen": "06 · Decision",
+      "route": "/decision",
+      "findings": [],
+      "summary": {
+        "total": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "repaired": 0
+      }
+    }
+  ]
+}

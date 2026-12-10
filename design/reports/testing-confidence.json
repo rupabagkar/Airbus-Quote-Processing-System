@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-10T16:30:17.794Z",
+  "overall": 99,
+  "band": "high",
+  "breakdown": {
+    "generation": 25,
+    "execution": 35,
+    "sanitizer": 15,
+    "traceability": 19,
+    "qualityGates": 5
+  },
+  "signals": {
+    "testsGenerated": 91,
+    "testsRan": true,
+    "testFailures": 0,
+    "sanitizerFixCount": 0,
+    "acCoveragePct": 94,
+    "gatePassRatio": 1
+  }
+}

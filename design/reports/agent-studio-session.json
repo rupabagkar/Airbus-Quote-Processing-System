@@ -1,0 +1,11 @@
+{
+  "agentId": "all",
+  "label": "Full Pipeline",
+  "success": true,
+  "code": 0,
+  "completed": true,
+  "statusDetail": "Generation succeeded, but unresolved issues remain — texts 0/0, endpoints 18/18 (0 no screen calls), 0 control(s) the story names not connected, 83 design control(s) the story gives no behaviour, 5 page(s) nothing links to, 0 traced but no generated test exercises it (design/reports/rule-trace.json) · 192,319 LLM tokens in 69 call(s)",
+  "startedAt": "2026-12-10T16:06:43.489Z",
+  "lastUpdatedAt": "2026-12-10T17:03:35.571Z",
+  "projectRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System"
+}

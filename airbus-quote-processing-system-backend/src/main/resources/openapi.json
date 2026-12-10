@@ -1,0 +1,3779 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "airbus-quote-processing-system-backend API",
+    "version": "1.0.0",
+    "description": "18 operations on 17 paths, from the screens and stories of airbus-quote-processing-system-frontend.\n\nErrors are returned as JSON with success: false, error and message."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000",
+      "description": "Local development server"
+    }
+  ],
+  "paths": {
+    "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates": {
+      "get": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 04 · Alternates Panel",
+        "tags": [
+          "04 · Alternates Panel"
+        ],
+        "operationId": "getApiV1RfqsRfqIdLinesLineIdAlternates",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "lineId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the lineId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdLinesLineIdAlternatesResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "partNumber": "example partNumber",
+                      "description": "example description",
+                      "approvalReference": "example approvalReference",
+                      "approvedForFleet": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/discount-approvals": {
+      "get": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### List Retrieval\nRetrieves a paginated list of discount-approvals items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of discount-approvals items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 06 · Discount Approvals",
+        "tags": [
+          "06 · Discount Approvals"
+        ],
+        "operationId": "getApiV1DiscountApprovals",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved discount-approvals",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1DiscountApprovalsResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "rfqId": "abc-123-def-456",
+                      "lineId": "abc-123-def-456",
+                      "customerName": "John Doe",
+                      "partNumber": "example partNumber",
+                      "contractDiscountPercent": 42,
+                      "discountPercent": 42,
+                      "requestedBy": "example requestedBy",
+                      "requestedAt": "2026-12-10T16:20:19.669Z",
+                      "status": "active"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/discount-approvals', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/discount-approvals \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/discount-approvals/{approvalId}/decision": {
+      "post": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### Resource Creation\nCreates a new discount-approvals entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: discount-approvals created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created\n\n**Associated Screen**: 06 · Decision",
+        "tags": [
+          "06 · Decision"
+        ],
+        "operationId": "postApiV1DiscountApprovalsApprovalIdDecision",
+        "parameters": [
+          {
+            "name": "approvalId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the approvalId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for discount-approvals creation. Derived from acceptance criteria",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1DiscountApprovalsApprovalIdDecisionRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "decision": "example decision",
+                    "comment": "example comment"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "discount-approvals created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/discount-approvals/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1DiscountApprovalsApprovalIdDecisionResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "status": "active",
+                      "decidedBy": "abc-123-def-456",
+                      "decidedAt": "abc-123-def-456",
+                      "lineReleased": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/discount-approvals/{approvalId}/decision', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"decision\": \"example decision\",\n    \"comment\": \"example comment\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/discount-approvals/{approvalId}/decision \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"decision\":\"example decision\",\"comment\":\"example comment\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/discount-approvals/{approvalId}/decision\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"decision\": \"example decision\",\n        \"comment\": \"example comment\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/part-resolution": {
+      "get": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 04 · Part Resolution",
+        "tags": [
+          "04 · Part Resolution"
+        ],
+        "operationId": "getApiV1RfqsRfqIdPartResolution",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdPartResolutionResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "lineId": "abc-123-def-456",
+                      "lineNumber": "example lineNumber",
+                      "requestedPartNumber": "example requestedPartNumber",
+                      "quotedPartNumber": "example quotedPartNumber",
+                      "description": "example description",
+                      "matchStatus": "active",
+                      "supersededBy": "example supersededBy"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/part-resolution', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId}/part-resolution \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/aog-acknowledgement": {
+      "post": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### Resource Creation\nCreates a new rfqs entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: rfqs created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created",
+        "tags": [
+          "Rfqs"
+        ],
+        "operationId": "postApiV1RfqsRfqIdAogAcknowledgement",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for rfqs creation. Derived from acceptance criteria",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1RfqsRfqIdAogAcknowledgementRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "acknowledgedBy": "example acknowledgedBy",
+                    "priorityHandlingStarted": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "rfqs created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/rfqs/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1RfqsRfqIdAogAcknowledgementResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "state": "example state",
+                      "acknowledgedAt": "2026-12-10T16:20:19.669Z",
+                      "acknowledgedBy": "example acknowledgedBy",
+                      "withinTarget": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/aog-acknowledgement', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"acknowledgedBy\": \"example acknowledgedBy\",\n    \"priorityHandlingStarted\": true\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/rfqs/{rfqId}/aog-acknowledgement \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"acknowledgedBy\":\"example acknowledgedBy\",\"priorityHandlingStarted\":true}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/rfqs/{rfqId}/aog-acknowledgement\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"acknowledgedBy\": \"example acknowledgedBy\",\n        \"priorityHandlingStarted\": true\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs": {
+      "get": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 01 · Analyst Queue",
+        "tags": [
+          "01 · Analyst Queue"
+        ],
+        "operationId": "getApiV1Rfqs",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "priority": "example priority",
+                      "aogIndicator": "example aogIndicator",
+                      "classification": "example classification",
+                      "customerName": "John Doe",
+                      "subject": "example subject",
+                      "channel": "example channel",
+                      "receivedAt": "2026-12-10T16:20:19.670Z",
+                      "status": "active"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      },
+      "post": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### Resource Creation\nCreates a new rfqs entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: rfqs created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created",
+        "tags": [
+          "Rfqs"
+        ],
+        "operationId": "postApiV1Rfqs",
+        "requestBody": {
+          "description": "Request body for rfqs creation. Derived from acceptance criteria",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1RfqsRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "channel": "example channel",
+                    "externalMessageId": "abc-123-def-456",
+                    "receivedAt": "2026-12-10T16:20:19.670Z",
+                    "senderEmail": "user@example.com",
+                    "subject": "example subject",
+                    "body": "example body",
+                    "attachments": [
+                      "item1"
+                    ]
+                  }
+                },
+                "alternative": {
+                  "summary": "Alternative example with different values",
+                  "value": {
+                    "channel": "alternative channel",
+                    "externalMessageId": "xyz-789-uvw-012",
+                    "receivedAt": "2026-12-09T16:20:19.670Z",
+                    "senderEmail": "jane.smith@company.com",
+                    "subject": "alternative subject",
+                    "body": "alternative body",
+                    "attachments": [
+                      "item2",
+                      "item3"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "rfqs created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/rfqs/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1RfqsResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "status": "active",
+                      "channel": "example channel",
+                      "attachmentCount": 42,
+                      "createdAt": "2026-12-10T16:20:19.670Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"channel\": \"example channel\",\n    \"externalMessageId\": \"abc-123-def-456\",\n    \"receivedAt\": \"2026-12-10T16:20:19.670Z\",\n    \"senderEmail\": \"user@example.com\",\n    \"subject\": \"example subject\",\n    \"body\": \"example body\",\n    \"attachments\": [\n      \"item1\"\n    ]\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/rfqs \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"channel\":\"example channel\",\"externalMessageId\":\"abc-123-def-456\",\"receivedAt\":\"2026-12-10T16:20:19.670Z\",\"senderEmail\":\"user@example.com\",\"subject\":\"example subject\",\"body\":\"example body\",\"attachments\":[\"item1\"]}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/rfqs\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"channel\": \"example channel\",\n        \"externalMessageId\": \"abc-123-def-456\",\n        \"receivedAt\": \"2026-12-10T16:20:19.670Z\",\n        \"senderEmail\": \"user@example.com\",\n        \"subject\": \"example subject\",\n        \"body\": \"example body\",\n        \"attachments\": [\n            \"item1\"\n        ]\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/lines": {
+      "get": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 03 · Extracted Lines",
+        "tags": [
+          "03 · Extracted Lines"
+        ],
+        "operationId": "getApiV1RfqsRfqIdLines",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdLinesResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "lineId": "abc-123-def-456",
+                      "lineNumber": "example lineNumber",
+                      "partNumber": "example partNumber",
+                      "quantity": "example quantity",
+                      "confidenceScore": 12345,
+                      "reviewStatus": "active"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/lines', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId}/lines \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/lines/{lineId}": {
+      "put": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### Resource Update (full replacement)\nUpdates an existing rfqs with the provided data.\n\n**PUT Semantics:**\n- Replaces entire resource - all fields required\n- Missing fields are set to null/default\n\n**Validation:**\n- Resource must exist\n- Only modifiable fields can be updated\n- Updated values must pass validation\n- Concurrent updates are handled with optimistic locking\n\n**Returns:**\n- 200: rfqs updated successfully\n- 404: rfqs not found\n- 409: Concurrent update conflict\n- 422: Validation errors\n\n**Side Effects:**\n- `updatedAt` timestamp is refreshed\n- Version number incremented\n- Change history recorded\n- Dependent entities may be invalidated",
+        "tags": [
+          "Rfqs"
+        ],
+        "operationId": "putApiV1RfqsRfqIdLinesLineId",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "lineId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the lineId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for rfqs update (full replacement). Derived from acceptance criteria",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PutApiV1RfqsRfqIdLinesLineIdRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "partNumber": "example partNumber",
+                    "quantity": 123,
+                    "reviewStatus": "active"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "rfqs updated successfully",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "no-cache"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PutApiV1RfqsRfqIdLinesLineIdResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "lineId": "abc-123-def-456",
+                      "partNumber": "example partNumber",
+                      "quantity": "example quantity",
+                      "confidenceScore": 12345,
+                      "reviewStatus": "active",
+                      "updatedBy": "example updatedBy",
+                      "updatedAt": "2026-12-10T16:20:19.670Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/lines/{lineId}', {\n  method: 'PUT',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"partNumber\": \"example partNumber\",\n    \"quantity\": 123,\n    \"reviewStatus\": \"active\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X PUT http://localhost:3000/api/v1/rfqs/{rfqId}/lines/{lineId} \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"partNumber\":\"example partNumber\",\"quantity\":123,\"reviewStatus\":\"active\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/rfqs/{rfqId}/lines/{lineId}\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"partNumber\": \"example partNumber\",\n        \"quantity\": 123,\n        \"reviewStatus\": \"active\"\n    }\n\nresponse = requests.put(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "Optimistic locking prevents concurrent update conflicts",
+          "Audit trail records all changes with user and timestamp",
+          "Some fields may be read-only and cannot be updated"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/availability-pricing": {
+      "get": {
+        "summary": "Derived from acceptance criteria",
+        "description": "[story] Derived from acceptance criteria\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 05 · Availability & Pricing",
+        "tags": [
+          "05 · Availability & Pricing"
+        ],
+        "operationId": "getApiV1RfqsRfqIdAvailabilityPricing",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdAvailabilityPricingResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "lineId": "abc-123-def-456",
+                      "lineNumber": "example lineNumber",
+                      "quotedPartNumber": "example quotedPartNumber",
+                      "warehouse": "example warehouse",
+                      "conditionCode": "example conditionCode",
+                      "availableQuantity": "example availableQuantity",
+                      "leadTimeDays": "example leadTimeDays",
+                      "priceSource": 1234.56,
+                      "contractReference": "example contractReference",
+                      "unitPrice": 1234.56,
+                      "discountStatus": 42
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/availability-pricing', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId}/availability-pricing \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/release": {
+      "post": {
+        "summary": "Submit rfq release",
+        "description": "[story]\n\n### Resource Creation\nCreates a new rfqs entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: rfqs created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created",
+        "tags": [
+          "Rfqs"
+        ],
+        "operationId": "postApiV1RfqsRfqIdRelease",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for rfqs creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1RfqsRfqIdReleaseRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "releasedBy": "example releasedBy"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "rfqs created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/rfqs/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1RfqsRfqIdReleaseResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "releasedCount": 42,
+                      "heldCount": 42,
+                      "releasedAt": "2026-12-10T16:20:19.670Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/release', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"releasedBy\": \"example releasedBy\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/rfqs/{rfqId}/release \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"releasedBy\":\"example releasedBy\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/rfqs/{rfqId}/release\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"releasedBy\": \"example releasedBy\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/users/me/permissions": {
+      "get": {
+        "summary": "Get users me permissions",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of users items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of users items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 06 · Discount Approvals",
+        "tags": [
+          "06 · Discount Approvals"
+        ],
+        "operationId": "getApiV1UsersMePermissions",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "Filter by status",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "active",
+                "inactive",
+                "pending",
+                "completed",
+                "cancelled"
+              ],
+              "example": "active"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved users",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1UsersMePermissionsResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "canDecideDiscounts": "abc-123-def-456"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/users/me/permissions', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/users/me/permissions \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/discount-approvals/summary": {
+      "get": {
+        "summary": "Get discount approvals summary",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of discount-approvals items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of discount-approvals items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 06 · Discount Approvals",
+        "tags": [
+          "06 · Discount Approvals"
+        ],
+        "operationId": "getApiV1DiscountApprovalsSummary",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved discount-approvals",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1DiscountApprovalsSummaryResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "pendingCount": 42,
+                      "oldestWaitingMinutes": "example oldestWaitingMinutes",
+                      "approvedTodayCount": 42,
+                      "rejectedTodayCount": 42
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/discount-approvals/summary', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/discount-approvals/summary \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/part-resolution/summary": {
+      "get": {
+        "summary": "Get rfq part resolution summary",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 04 · Part Resolution",
+        "tags": [
+          "04 · Part Resolution"
+        ],
+        "operationId": "getApiV1RfqsRfqIdPartResolutionSummary",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdPartResolutionSummaryResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "totalLines": 42,
+                      "matchedCount": 42,
+                      "supersededCount": 42,
+                      "noMatchCount": 42
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/part-resolution/summary', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId}/part-resolution/summary \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}/aog-timer": {
+      "get": {
+        "summary": "Get rfq aog timer",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 02 · RFQ Detail",
+        "tags": [
+          "02 · RFQ Detail"
+        ],
+        "operationId": "getApiV1RfqsRfqIdAogTimer",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdAogTimerResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "timerStartedAt": "2026-12-10T16:20:19.671Z",
+                      "dueAt": "2026-12-10T16:20:19.671Z",
+                      "remainingSeconds": "example remainingSeconds",
+                      "state": "example state",
+                      "acknowledgedAt": "2026-12-10T16:20:19.671Z",
+                      "acknowledgedBy": "example acknowledgedBy"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}/aog-timer', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId}/aog-timer \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/summary": {
+      "get": {
+        "summary": "Get rfqs summary",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 01 · Analyst Queue",
+        "tags": [
+          "01 · Analyst Queue"
+        ],
+        "operationId": "getApiV1RfqsSummary",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsSummaryResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "aogAwaitingCount": 42,
+                      "oldestAogDueInSeconds": "example oldestAogDueInSeconds",
+                      "openRfqCount": 42,
+                      "followUpCount": 42,
+                      "followUpsWaitingOver2h": "example followUpsWaitingOver2h",
+                      "receivedTodayCount": 42,
+                      "receivedTodayMailbox": "example receivedTodayMailbox",
+                      "receivedTodayPortal": "example receivedTodayPortal"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/summary', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/summary \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/aog-pending": {
+      "get": {
+        "summary": "Get rfqs aog pending",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 01 · Analyst Queue",
+        "tags": [
+          "01 · Analyst Queue"
+        ],
+        "operationId": "getApiV1RfqsAogPending",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsAogPendingResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "subject": "example subject",
+                      "customerName": "John Doe",
+                      "partNumber": "example partNumber",
+                      "status": "active",
+                      "remainingSeconds": "example remainingSeconds"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/aog-pending', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/aog-pending \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/rfqs/{rfqId}": {
+      "get": {
+        "summary": "Get rfq",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of rfqs items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of rfqs items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: 02 · RFQ Detail",
+        "tags": [
+          "02 · RFQ Detail"
+        ],
+        "operationId": "getApiV1RfqsRfqId",
+        "parameters": [
+          {
+            "name": "rfqId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the rfqId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved rfqs",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RfqsRfqIdResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "rfqId": "abc-123-def-456",
+                      "channel": "example channel",
+                      "receivedAt": "2026-12-10T16:20:19.672Z",
+                      "senderEmail": "user@example.com",
+                      "subject": "example subject",
+                      "body": "example body",
+                      "status": "active",
+                      "readableAttachments": true,
+                      "attachments": "example attachments"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/rfqs/{rfqId}', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/rfqs/{rfqId} \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GetApiV1RfqsRfqIdLinesLineIdAlternatesResponse": {
+        "type": "object",
+        "properties": {
+          "partNumber": {
+            "type": "string",
+            "description": "partNumber field",
+            "example": "example value"
+          },
+          "description": {
+            "type": "string",
+            "description": "description field",
+            "example": "example value"
+          },
+          "approvalReference": {
+            "type": "string",
+            "description": "approvalReference field",
+            "example": "example value"
+          },
+          "approvedForFleet": {
+            "type": "boolean",
+            "description": "approvedForFleet field",
+            "example": true
+          }
+        }
+      },
+      "GetApiV1DiscountApprovalsResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "lineId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "customerName": {
+            "type": "string",
+            "description": "customerName of the entity",
+            "example": "John Doe"
+          },
+          "partNumber": {
+            "type": "string",
+            "description": "partNumber field",
+            "example": "example value"
+          },
+          "contractDiscountPercent": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "discountPercent": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "requestedBy": {
+            "type": "string",
+            "description": "requestedBy field",
+            "example": "example value"
+          },
+          "requestedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.669Z"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "PostApiV1DiscountApprovalsApprovalIdDecisionRequest": {
+        "type": "object",
+        "properties": {
+          "decision": {
+            "type": "string",
+            "description": "decision field",
+            "example": "example value"
+          },
+          "comment": {
+            "type": "string",
+            "description": "comment field",
+            "example": "example value"
+          }
+        }
+      },
+      "PostApiV1DiscountApprovalsApprovalIdDecisionResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "decidedBy": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "decidedAt": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "lineReleased": {
+            "type": "boolean",
+            "description": "lineReleased field",
+            "example": true
+          }
+        }
+      },
+      "GetApiV1RfqsRfqIdPartResolutionResponse": {
+        "type": "object",
+        "properties": {
+          "lineId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "lineNumber": {
+            "type": "number",
+            "description": "lineNumber field",
+            "example": 123
+          },
+          "requestedPartNumber": {
+            "type": "string",
+            "description": "requestedPartNumber field",
+            "example": "example value"
+          },
+          "quotedPartNumber": {
+            "type": "string",
+            "description": "quotedPartNumber field",
+            "example": "example value"
+          },
+          "description": {
+            "type": "string",
+            "description": "description field",
+            "example": "example value"
+          },
+          "matchStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "supersededBy": {
+            "type": "string",
+            "description": "supersededBy field",
+            "example": "example value"
+          }
+        }
+      },
+      "PostApiV1RfqsRfqIdAogAcknowledgementRequest": {
+        "type": "object",
+        "properties": {
+          "acknowledgedBy": {
+            "type": "string",
+            "description": "acknowledgedBy field",
+            "example": "example value"
+          },
+          "priorityHandlingStarted": {
+            "type": "boolean",
+            "description": "priorityHandlingStarted field",
+            "example": true
+          }
+        }
+      },
+      "PostApiV1RfqsRfqIdAogAcknowledgementResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "state": {
+            "type": "string",
+            "description": "state field",
+            "example": "example value"
+          },
+          "acknowledgedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.669Z"
+          },
+          "acknowledgedBy": {
+            "type": "string",
+            "description": "acknowledgedBy field",
+            "example": "example value"
+          },
+          "withinTarget": {
+            "type": "boolean",
+            "description": "withinTarget field",
+            "example": true
+          }
+        }
+      },
+      "GetApiV1RfqsResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "priority": {
+            "type": "string",
+            "description": "priority field",
+            "example": "example value"
+          },
+          "aogIndicator": {
+            "type": "string",
+            "description": "aogIndicator field",
+            "example": "example value"
+          },
+          "classification": {
+            "type": "string",
+            "description": "classification field",
+            "example": "example value"
+          },
+          "customerName": {
+            "type": "string",
+            "description": "customerName of the entity",
+            "example": "John Doe"
+          },
+          "subject": {
+            "type": "string",
+            "description": "subject field",
+            "example": "example value"
+          },
+          "channel": {
+            "type": "string",
+            "description": "channel field",
+            "example": "example value"
+          },
+          "receivedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.670Z"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "GetApiV1RfqsRfqIdLinesResponse": {
+        "type": "object",
+        "properties": {
+          "lineId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "lineNumber": {
+            "type": "number",
+            "description": "lineNumber field",
+            "example": 123
+          },
+          "partNumber": {
+            "type": "string",
+            "description": "partNumber field",
+            "example": "example value"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "confidenceScore": {
+            "type": "number",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": 12345
+          },
+          "reviewStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "PutApiV1RfqsRfqIdLinesLineIdRequest": {
+        "type": "object",
+        "properties": {
+          "partNumber": {
+            "type": "string",
+            "description": "partNumber field",
+            "example": "example value"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "reviewStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "PutApiV1RfqsRfqIdLinesLineIdResponse": {
+        "type": "object",
+        "properties": {
+          "lineId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "partNumber": {
+            "type": "string",
+            "description": "partNumber field",
+            "example": "example value"
+          },
+          "quantity": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "confidenceScore": {
+            "type": "number",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": 12345
+          },
+          "reviewStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "updatedBy": {
+            "type": "string",
+            "description": "updatedBy field",
+            "example": "example value"
+          },
+          "updatedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.670Z"
+          }
+        }
+      },
+      "GetApiV1RfqsRfqIdAvailabilityPricingResponse": {
+        "type": "object",
+        "properties": {
+          "lineId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "lineNumber": {
+            "type": "number",
+            "description": "lineNumber field",
+            "example": 123
+          },
+          "quotedPartNumber": {
+            "type": "string",
+            "description": "quotedPartNumber field",
+            "example": "example value"
+          },
+          "warehouse": {
+            "type": "string",
+            "description": "warehouse field",
+            "example": "example value"
+          },
+          "conditionCode": {
+            "type": "string",
+            "description": "conditionCode field",
+            "example": "example value"
+          },
+          "availableQuantity": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "leadTimeDays": {
+            "type": "number",
+            "description": "leadTimeDays field",
+            "example": 123
+          },
+          "priceSource": {
+            "type": "number",
+            "description": "Monetary amount",
+            "example": 1234.56
+          },
+          "contractReference": {
+            "type": "string",
+            "description": "contractReference field",
+            "example": "example value"
+          },
+          "unitPrice": {
+            "type": "number",
+            "description": "Monetary amount",
+            "example": 1234.56
+          },
+          "discountStatus": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          }
+        }
+      },
+      "PostApiV1RfqsRequest": {
+        "type": "object",
+        "properties": {
+          "channel": {
+            "type": "string",
+            "description": "channel field",
+            "example": "example value"
+          },
+          "externalMessageId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "receivedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.670Z"
+          },
+          "senderEmail": {
+            "type": "string",
+            "description": "User email address",
+            "format": "email",
+            "example": "user@example.com"
+          },
+          "subject": {
+            "type": "string",
+            "description": "subject field",
+            "example": "example value"
+          },
+          "body": {
+            "type": "string",
+            "description": "body field",
+            "example": "example value"
+          },
+          "attachments": {
+            "type": "array",
+            "description": "attachments field",
+            "example": [],
+            "items": {
+              "type": "object",
+              "description": "attachments item"
+            }
+          }
+        }
+      },
+      "PostApiV1RfqsResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for Derived from acceptance criteria",
+            "example": "abc-123-def"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "channel": {
+            "type": "string",
+            "description": "channel field",
+            "example": "example value"
+          },
+          "attachmentCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "createdAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.670Z"
+          }
+        }
+      },
+      "PostApiV1RfqsRfqIdReleaseRequest": {
+        "type": "object",
+        "properties": {
+          "releasedBy": {
+            "type": "string",
+            "description": "releasedBy field",
+            "example": "example value"
+          }
+        }
+      },
+      "PostApiV1RfqsRfqIdReleaseResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "releasedCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "heldCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "releasedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.670Z"
+          }
+        }
+      },
+      "GetApiV1UsersMePermissionsResponse": {
+        "type": "object",
+        "properties": {
+          "canDecideDiscounts": {
+            "type": "boolean",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          }
+        }
+      },
+      "GetApiV1DiscountApprovalsSummaryResponse": {
+        "type": "object",
+        "properties": {
+          "pendingCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "oldestWaitingMinutes": {
+            "type": "number",
+            "description": "oldestWaitingMinutes field",
+            "example": 123
+          },
+          "approvedTodayCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "rejectedTodayCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          }
+        }
+      },
+      "GetApiV1RfqsRfqIdPartResolutionSummaryResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "totalLines": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "matchedCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "supersededCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "noMatchCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          }
+        }
+      },
+      "GetApiV1RfqsRfqIdAogTimerResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "timerStartedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.671Z"
+          },
+          "dueAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.671Z"
+          },
+          "remainingSeconds": {
+            "type": "number",
+            "description": "remainingSeconds field",
+            "example": 123
+          },
+          "state": {
+            "type": "string",
+            "description": "state field",
+            "example": "example value"
+          },
+          "acknowledgedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.671Z"
+          },
+          "acknowledgedBy": {
+            "type": "string",
+            "description": "acknowledgedBy field",
+            "example": "example value"
+          }
+        }
+      },
+      "GetApiV1RfqsSummaryResponse": {
+        "type": "object",
+        "properties": {
+          "aogAwaitingCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "oldestAogDueInSeconds": {
+            "type": "number",
+            "description": "oldestAogDueInSeconds field",
+            "example": 123
+          },
+          "openRfqCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "followUpCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "followUpsWaitingOver2h": {
+            "type": "number",
+            "description": "followUpsWaitingOver2h field",
+            "example": 123
+          },
+          "receivedTodayCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "receivedTodayMailbox": {
+            "type": "number",
+            "description": "receivedTodayMailbox field",
+            "example": 123
+          },
+          "receivedTodayPortal": {
+            "type": "number",
+            "description": "receivedTodayPortal field",
+            "example": 123
+          }
+        }
+      },
+      "GetApiV1RfqsAogPendingResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "subject": {
+            "type": "string",
+            "description": "subject field",
+            "example": "example value"
+          },
+          "customerName": {
+            "type": "string",
+            "description": "customerName of the entity",
+            "example": "John Doe"
+          },
+          "partNumber": {
+            "type": "string",
+            "description": "partNumber field",
+            "example": "example value"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "remainingSeconds": {
+            "type": "number",
+            "description": "remainingSeconds field",
+            "example": 123
+          }
+        }
+      },
+      "GetApiV1RfqsRfqIdResponse": {
+        "type": "object",
+        "properties": {
+          "rfqId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "channel": {
+            "type": "string",
+            "description": "channel field",
+            "example": "example value"
+          },
+          "receivedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-10T16:20:19.672Z"
+          },
+          "senderEmail": {
+            "type": "string",
+            "description": "User email address",
+            "format": "email",
+            "example": "user@example.com"
+          },
+          "subject": {
+            "type": "string",
+            "description": "subject field",
+            "example": "example value"
+          },
+          "body": {
+            "type": "string",
+            "description": "body field",
+            "example": "example value"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "readableAttachments": {
+            "type": "boolean",
+            "description": "readableAttachments field",
+            "example": true
+          },
+          "attachments": {
+            "type": "string",
+            "description": "attachments field",
+            "example": "example value"
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "required": [
+          "error",
+          "code",
+          "timestamp"
+        ],
+        "properties": {
+          "error": {
+            "type": "string",
+            "description": "Human-readable error message",
+            "example": "Invalid request data"
+          },
+          "code": {
+            "type": "string",
+            "description": "Machine-readable error code for programmatic handling",
+            "example": "VALIDATION_ERROR",
+            "enum": [
+              "VALIDATION_ERROR",
+              "AUTHENTICATION_REQUIRED",
+              "AUTHORIZATION_FAILED",
+              "RESOURCE_NOT_FOUND",
+              "DUPLICATE_ENTRY",
+              "RATE_LIMIT_EXCEEDED",
+              "INTERNAL_SERVER_ERROR",
+              "SERVICE_UNAVAILABLE"
+            ]
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "description": "ISO 8601 timestamp when error occurred",
+            "example": "2024-01-01T12:00:00.000Z"
+          },
+          "details": {
+            "type": "object",
+            "description": "Additional error context and field-specific validation errors",
+            "additionalProperties": true,
+            "example": {
+              "email": "Invalid email format",
+              "password": "Must be at least 8 characters"
+            }
+          },
+          "requestId": {
+            "type": "string",
+            "description": "Unique request identifier for tracking and debugging",
+            "example": "req_1a2b3c4d5e6f"
+          },
+          "path": {
+            "type": "string",
+            "description": "API endpoint path where error occurred",
+            "example": "/api/auth/login"
+          }
+        }
+      },
+      "ValidationErrorResponse": {
+        "type": "object",
+        "required": [
+          "error",
+          "code",
+          "validationErrors"
+        ],
+        "properties": {
+          "error": {
+            "type": "string",
+            "description": "Error message",
+            "example": "Validation failed for one or more fields"
+          },
+          "code": {
+            "type": "string",
+            "description": "Error code",
+            "example": "VALIDATION_ERROR"
+          },
+          "validationErrors": {
+            "type": "array",
+            "description": "List of field validation errors",
+            "items": {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "description": "Field name that failed validation",
+                  "example": "email"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Validation error message",
+                  "example": "Email must be a valid email address"
+                },
+                "rule": {
+                  "type": "string",
+                  "description": "Validation rule that failed",
+                  "example": "email"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "The value that failed validation",
+                  "example": "invalid-email"
+                }
+              }
+            }
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2024-01-01T12:00:00.000Z"
+          }
+        }
+      },
+      "PaginationMeta": {
+        "type": "object",
+        "description": "Pagination metadata for list responses",
+        "properties": {
+          "page": {
+            "type": "number",
+            "description": "Current page number (1-indexed)",
+            "example": 1,
+            "minimum": 1
+          },
+          "pageSize": {
+            "type": "number",
+            "description": "Number of items per page",
+            "example": 20,
+            "minimum": 1,
+            "maximum": 100
+          },
+          "totalPages": {
+            "type": "number",
+            "description": "Total number of pages available",
+            "example": 5
+          },
+          "totalItems": {
+            "type": "number",
+            "description": "Total number of items across all pages",
+            "example": 97
+          },
+          "hasNextPage": {
+            "type": "boolean",
+            "description": "Whether there is a next page available",
+            "example": true
+          },
+          "hasPreviousPage": {
+            "type": "boolean",
+            "description": "Whether there is a previous page available",
+            "example": false
+          },
+          "links": {
+            "type": "object",
+            "description": "HATEOAS links for pagination navigation",
+            "properties": {
+              "self": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=1&pageSize=20"
+              },
+              "first": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=1&pageSize=20"
+              },
+              "last": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=5&pageSize=20"
+              },
+              "next": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=2&pageSize=20"
+              },
+              "prev": {
+                "type": "string",
+                "format": "uri",
+                "nullable": true,
+                "example": null
+              }
+            }
+          }
+        }
+      }
+    },
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "\nJWT token for authentication. \n\n**How to obtain:**\n1. Call POST /api/auth/login with valid credentials\n2. Extract the `token` from the response\n3. Include in subsequent requests: `Authorization: Bearer <token>`\n\n**Token expiration:**\n- Access tokens expire after 1 hour\n- Use POST /api/auth/refresh to obtain a new token\n\n**Token format:**\n```\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxMjM0NTY3ODkwIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c\n```\n"
+      },
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "API key for machine-to-machine authentication. Contact support to obtain an API key."
+      }
+    },
+    "responses": {
+      "BadRequest": {
+        "description": "Bad Request - Invalid input data or malformed request",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "examples": {
+              "validationError": {
+                "summary": "Validation error example",
+                "value": {
+                  "error": "Invalid request data",
+                  "code": "VALIDATION_ERROR",
+                  "timestamp": "2024-01-01T12:00:00.000Z",
+                  "details": {
+                    "email": "Invalid email format",
+                    "password": "Must be at least 8 characters"
+                  },
+                  "requestId": "req_1a2b3c4d5e6f",
+                  "path": "/api/auth/register"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Unauthorized": {
+        "description": "Unauthorized - Authentication required or token expired",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "examples": {
+              "missingToken": {
+                "summary": "Missing authentication token",
+                "value": {
+                  "error": "Authentication required",
+                  "code": "AUTHENTICATION_REQUIRED",
+                  "timestamp": "2024-01-01T12:00:00.000Z",
+                  "requestId": "req_2b3c4d5e6f7g"
+                }
+              },
+              "expiredToken": {
+                "summary": "Expired token",
+                "value": {
+                  "error": "Token has expired",
+                  "code": "TOKEN_EXPIRED",
+                  "timestamp": "2024-01-01T12:00:00.000Z",
+                  "requestId": "req_3c4d5e6f7g8h"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Forbidden": {
+        "description": "Forbidden - Insufficient permissions to access this resource",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "You do not have permission to perform this action",
+              "code": "AUTHORIZATION_FAILED",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "requestId": "req_4d5e6f7g8h9i"
+            }
+          }
+        }
+      },
+      "NotFound": {
+        "description": "Not Found - The requested resource does not exist",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "Resource not found",
+              "code": "RESOURCE_NOT_FOUND",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "path": "/api/users/999",
+              "requestId": "req_5e6f7g8h9i0j"
+            }
+          }
+        }
+      },
+      "Conflict": {
+        "description": "Conflict - Resource already exists or conflicting operation",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "A user with this email already exists",
+              "code": "DUPLICATE_ENTRY",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "details": {
+                "field": "email",
+                "value": "user@example.com"
+              },
+              "requestId": "req_6f7g8h9i0j1k"
+            }
+          }
+        }
+      },
+      "UnprocessableEntity": {
+        "description": "Unprocessable Entity - Validation failed for one or more fields",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ValidationErrorResponse"
+            }
+          }
+        }
+      },
+      "TooManyRequests": {
+        "description": "Too Many Requests - Rate limit exceeded",
+        "headers": {
+          "X-RateLimit-Limit": {
+            "description": "The maximum number of requests allowed in the time window",
+            "schema": {
+              "type": "integer",
+              "example": 100
+            }
+          },
+          "X-RateLimit-Remaining": {
+            "description": "The number of requests remaining in the current window",
+            "schema": {
+              "type": "integer",
+              "example": 0
+            }
+          },
+          "X-RateLimit-Reset": {
+            "description": "Unix timestamp when the rate limit resets",
+            "schema": {
+              "type": "integer",
+              "example": 1640995200
+            }
+          },
+          "Retry-After": {
+            "description": "Number of seconds until rate limit resets",
+            "schema": {
+              "type": "integer",
+              "example": 60
+            }
+          }
+        },
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "Rate limit exceeded. Please try again later.",
+              "code": "RATE_LIMIT_EXCEEDED",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "details": {
+                "limit": 100,
+                "remaining": 0,
+                "resetAt": "2024-01-01T12:01:00.000Z"
+              },
+              "requestId": "req_7g8h9i0j1k2l"
+            }
+          }
+        }
+      },
+      "InternalServerError": {
+        "description": "Internal Server Error - An unexpected error occurred",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "An unexpected error occurred. Please try again later.",
+              "code": "INTERNAL_SERVER_ERROR",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "requestId": "req_8h9i0j1k2l3m"
+            }
+          }
+        }
+      },
+      "ServiceUnavailable": {
+        "description": "Service Unavailable - The server is temporarily unable to handle the request",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "Service temporarily unavailable. Please try again later.",
+              "code": "SERVICE_UNAVAILABLE",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "requestId": "req_9i0j1k2l3m4n"
+            }
+          }
+        }
+      }
+    },
+    "parameters": {
+      "PageParam": {
+        "name": "page",
+        "in": "query",
+        "description": "Page number for pagination (1-indexed)",
+        "required": false,
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1,
+          "example": 1
+        }
+      },
+      "PageSizeParam": {
+        "name": "pageSize",
+        "in": "query",
+        "description": "Number of items per page",
+        "required": false,
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 20,
+          "example": 20
+        }
+      },
+      "SortParam": {
+        "name": "sort",
+        "in": "query",
+        "description": "Sort field and direction (e.g., createdAt:desc, name:asc)",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "pattern": "^[a-zA-Z]+:(asc|desc)$",
+          "example": "createdAt:desc"
+        }
+      },
+      "SearchParam": {
+        "name": "search",
+        "in": "query",
+        "description": "Search query to filter results",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "minLength": 1,
+          "example": "john"
+        }
+      }
+    }
+  }
+}

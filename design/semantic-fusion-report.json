@@ -1,0 +1,1276 @@
+{
+  "timestamp": "2026-12-10T16:17:48.113Z",
+  "version": "1.0.0",
+  "contextPromptProvided": false,
+  "contextPromptLength": 0,
+  "screens": [
+    {
+      "screen": "01 · Analyst Queue",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "filterHints:segmented_control@128:128",
+          "tableHints@128:166",
+          "actionHints:search@I128:3;174:24908",
+          "actionHints:filter@128:157",
+          "actionHints:filter@I128:3;174:24908",
+          "actionHints:unknown@I128:3;174:24908",
+          "actionHints:unknown@I128:3;174:24908",
+          "navigationHints:side_nav@128:3",
+          "navigationHints:top_nav@128:3",
+          "workflowHints:unknown@128:142",
+          "scrollOwnershipHints:App shell@128:3",
+          "scrollOwnershipHints:App header@128:41",
+          "scrollOwnershipHints:Content@128:55",
+          "scrollOwnershipHints:Queue table@128:166"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "workflowHints:approval",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Main",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Page header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:KPIs",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Toolbar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Queue table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:AOG group",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Pagination",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:kpi_card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:search_input",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:segmented_control",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:secondary_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:icon_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_badge",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_identity",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:nav_badge",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:alert_card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:group_divider_row",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_badge_cell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:row_hover_state",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints inferred solely from node names, types and hierarchy.",
+          "Column header labels were read from TEXT node names and may differ from rendered content; actual column order and widths must come from Figma geometry, not from these hints.",
+          "Nodes prefixed 'ac:' (e.g. 'ac:AC-3', 'ac:AC-8') appear to be acceptance-criteria annotations rather than semantic UI roles; treated as design annotations only.",
+          "Only 5 of 47 referenced RFQ rows exist in the structure; row count and data volume must not be inferred from this screen.",
+          "'Approval' workflow hint is weak — derived only from the sibling nav item 'Discount Approvals', not from content on this screen.",
+          "Scroll ownership is inferred from shell/content composition, not from measured overflow; verify against real bounds and clipping settings."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "02 · RFQ Detail",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "actionHints:approve@181:5145",
+          "actionHints:unknown@I131:3;174:24908",
+          "actionHints:unknown@131:238",
+          "actionHints:unknown@I131:3;174:24908",
+          "navigationHints:side_nav@131:3",
+          "navigationHints:top_nav@131:3",
+          "navigationHints:breadcrumb@131:3",
+          "scrollOwnershipHints:App shell@131:3",
+          "scrollOwnershipHints:App header@131:41",
+          "scrollOwnershipHints:Content@131:55",
+          "scrollOwnershipHints:Body@131:101,131:164,131:233,131:236"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "actionHints:upload",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "actionHints:download",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "workflowHints:approval",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "workflowHints:data_ingestion",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "scrollOwnershipHints:Email text",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Breadcrumb row",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:RFQ header card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:AOG Timer Banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Body",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:RFQ Source Panel",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Email body card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Attachments card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:AOG acknowledgement card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Side",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:side_nav_item",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:nav_badge_counter",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:countdown_timer_readout",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:progress_bar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:key_value_metadata_row",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:definition_list_pairs",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:attachment_list_item",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_identity",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:icon_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:activity_timeline",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:inline_notice",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:card_section_with_header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:annotated_acceptance_criteria_markers",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt was available; all hints are inferred solely from node names, types and hierarchy.",
+          "No tabular region was detected. 'Extracted Lines' is a single INSTANCE with 3 children and no repeated row/column structure is visible at the summarized depth, so no tableHints were emitted; the real component may still render a table.",
+          "No filter chips, tabs or segmented controls were detected, so filterHints were omitted.",
+          "Several node names carry 'ac:AC-n' acceptance-criteria prefixes and 'hover:' / 'ac:' state prefixes; these are annotation metadata and should not be treated as visible labels or as distinct UI patterns.",
+          "The 'Side' region's role is ambiguous from names alone (could be a summary panel, activity rail, or action panel); confidence is intentionally low.",
+          "Scroll ownership is inferred from shell-versus-content hierarchy only; no clipping or overflow data was provided."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "03 · Extracted Lines",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "filterHints:segmented_control@135:170",
+          "tableHints@135:186",
+          "actionHints:filter@I135:3;174:24908",
+          "actionHints:unknown@I135:3;174:24908",
+          "actionHints:unknown@135:67",
+          "navigationHints:side_nav@135:3",
+          "navigationHints:top_nav@135:3",
+          "navigationHints:breadcrumb@135:3",
+          "scrollOwnershipHints:Content@135:55",
+          "scrollOwnershipHints:App shell@135:3",
+          "scrollOwnershipHints:App header@135:41"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "actionHints:approve",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "workflowHints:data_ingestion",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "workflowHints:approval",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "scrollOwnershipHints:Lines table",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Breadcrumb",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Page header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Customer and summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Toolbar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Lines table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Legend",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Content",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:side_navigation",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:breadcrumb",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_identity",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_bell_with_unread_dot",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:back_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:summary_card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:progress_bar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:segmented_control",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:data_table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:row_status_accent",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:pagination_summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:inline_help_legend",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:refresh_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints derived solely from node names, types, and hierarchy.",
+          "Row-level actions are inferred from a trailing unnamed header column and per-row 7th column; actual control type (button, menu, link) is unknown.",
+          "Annotation-style prefixes ('ac:AC-2', 'ac:AC-3,AC-4', 'hover:') appear to be design-spec acceptance-criteria and state markers rather than literal UI labels; they should not be rendered as visible text.",
+          "Approve/confirm action is inferred from status vocabulary only and was not observed as an explicit button node.",
+          "Column count is 7 per row but only 6 header labels were identifiable; one column label is unnamed."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "03 · Edit Line",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "filterHints:segmented_control@135:594",
+          "tableHints@135:609",
+          "actionHints:submit@135:883",
+          "actionHints:unknown@135:875",
+          "actionHints:unknown@I135:503;174:24908",
+          "actionHints:filter@I135:503;174:24908",
+          "actionHints:unknown@I135:503;174:24908",
+          "actionHints:unknown@135:516",
+          "navigationHints:side_nav@I135:503;174:24902",
+          "navigationHints:top_nav@I135:503;174:24902",
+          "navigationHints:breadcrumb@I135:503;174:24902",
+          "workflowHints:approval@135:845",
+          "workflowHints:data_ingestion@135:845",
+          "scrollOwnershipHints:Modal/03 · Edit Line@135:819",
+          "scrollOwnershipHints:Content@135:506",
+          "scrollOwnershipHints:App shell@135:503",
+          "scrollOwnershipHints:Modal header@135:820",
+          "scrollOwnershipHints:Modal footer@135:868"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "scrollOwnershipHints:Edit form",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Background/03 · Extracted Lines",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Scrim",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Modal/03 · Edit Line",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Modal header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Extraction context",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Edit form",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Modal footer",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Main",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Lines table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Toolbar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Customer and summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:modal_dialog",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:icon_button_close",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:text_input_with_label_and_helper",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:number_input_with_stepper",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:required_field_indicator",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:character_counter",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:inline_info_note",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:quoted_source_snippet",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:primary_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:secondary_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_identity",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_bell_with_badge",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:nav_badge_counter",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:legend_hint",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:divider",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:breadcrumb_trail",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints inferred solely from node names, types and hierarchy.",
+          "Nodes named 'ac:AC-2'…'ac:AC-6' appear to be acceptance-criteria annotations rather than UI components; they may not be renderable regions.",
+          "The 'Modal/03 · Edit Line' frame lists 'App shell' and 'Main' as children alongside modal parts, so modal vs. underlying page boundaries are ambiguous from names alone and should be resolved from real geometry.",
+          "Segmented control option labels were not present in the structural summary; filter label set is unverified.",
+          "Table column header labels were not exposed, so expectedColumns reflects child count only (7) and column semantics are unknown.",
+          "Scroll ownership is inferred from region role only, not from measured overflow; treat as low confidence."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "04 · Part Resolution",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "tableHints@139:294",
+          "actionHints:submit@139:693",
+          "actionHints:unknown@139:207",
+          "actionHints:unknown@I139:143;174:24908",
+          "actionHints:unknown@I139:143;174:24908",
+          "navigationHints:side_nav@139:143",
+          "navigationHints:top_nav@139:143",
+          "navigationHints:breadcrumb@139:143",
+          "workflowHints:stepper@139:321",
+          "scrollOwnershipHints:App shell@139:143",
+          "scrollOwnershipHints:App header@139:181",
+          "scrollOwnershipHints:Content@139:195",
+          "scrollOwnershipHints:Resolved Lines@139:294,139:297",
+          "scrollOwnershipHints:Action bar@139:683"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "workflowHints:data_ingestion",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Content",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Breadcrumb",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:RFQ header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Match summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Resolved Lines",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Action bar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:side_nav_item_with_icon_label_badge",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_bell_with_unread_dot",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:user_avatar_with_name_and_role",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:metric_card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:progress_stepper",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:info_banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_badge_in_table_cell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:row_hover_state_variant",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:breadcrumb_with_chevron_separators",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:icon_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:progress_bar",
+            "reason": "confidence below 0.50 threshold"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints inferred solely from node names, types, layout modes and hierarchy depth.",
+          "Node names contain acceptance-criteria annotations (e.g. 'ac:AC-7,AC-8,AC-9,AC-10 Resolved rows', 'ac:AC-10 Review count'); these are design-process metadata, not UI labels, and should not be rendered as visible text.",
+          "Filter/segmented-control evidence is absent — no filter hints emitted; the table toolbar appears to contain only a title, sort descriptor and an info banner.",
+          "Column count (9) in headers and line rows exceeds the 7 readable header labels; two columns are likely an accent/selection or spacer column, so exact column mapping is uncertain.",
+          "Several generic 'Row'/'Column'/'Progress' frames are ambiguous; their roles were inferred conservatively and may not reflect intended semantics."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "04 · Alternates Panel",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "tableHints@139:787",
+          "actionHints:unknown@139:1186",
+          "actionHints:unknown@139:1080",
+          "actionHints:unknown@139:1087",
+          "navigationHints:side_nav@139:703",
+          "navigationHints:top_nav@139:703",
+          "navigationHints:breadcrumb@139:703",
+          "scrollOwnershipHints:Drawer body@139:1091",
+          "scrollOwnershipHints:Drawer header@139:1083",
+          "scrollOwnershipHints:Drawer footer@139:1185",
+          "scrollOwnershipHints:App shell@139:703",
+          "scrollOwnershipHints:App header@139:705",
+          "scrollOwnershipHints:Content@139:706"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "filterHints:unknown",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "actionHints:approve",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "workflowHints:stepper",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "workflowHints:approval",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "scrollOwnershipHints:ac:AC-7,AC-8,AC-9,AC-10 Resolved rows",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:Background/04 · Part Resolution",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Scrim",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Drawer/04 · Alternates Panel",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Drawer header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Drawer body",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Drawer footer",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Content",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Match summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Resolved Lines",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:ac:AC-3 Fleet scope banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Alternates list",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Line context",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Action bar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:drawer_panel",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:scrim_backdrop",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:icon_button_close",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_pill",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:metric_card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:progress_indicator",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:alternate_part_card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:info_banner_with_icon",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_identity",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_badge",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:requested_vs_quoted_comparison",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:pagination_summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:primary_cta_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints derive solely from node naming and hierarchy and may misstate intent.",
+          "Node names prefixed with 'ac:' (e.g. 'ac:AC-3 Fleet scope banner') appear to be acceptance-criteria annotations rather than UI labels; treat them as metadata, not rendered text.",
+          "Two sibling nodes are both named 'Close' with different child counts — their roles (header dismiss icon vs footer labeled button) are inferred, not confirmed.",
+          "Table column semantics are inferred from a 9-child 'Column headers' frame without text content; expectedColumns is speculative.",
+          "No explicit filter chip, tab, or segmented-control nodes were found; the 'Table toolbar' may contain search/filter controls but this is unverified.",
+          "Scroll ownership is inferred from drawer header/body/footer conventions, not from declared overflow or clipping properties."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "05 · Availability & Pricing",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "filterHints:segmented_control@176:1014",
+          "tableHints@176:1101",
+          "actionHints:submit@I176:942;174:24908",
+          "actionHints:filter@I176:942;174:24908",
+          "actionHints:unknown@I176:942;174:24908",
+          "actionHints:unknown@176:994",
+          "navigationHints:side_nav@176:942",
+          "navigationHints:top_nav@176:942",
+          "navigationHints:breadcrumb@176:942",
+          "scrollOwnershipHints:App shell@176:942",
+          "scrollOwnershipHints:App header@176:979",
+          "scrollOwnershipHints:Content@176:992"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "actionHints:approve",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "workflowHints:stepper",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "workflowHints:approval",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "scrollOwnershipHints:ac:AC-4,AC-5,AC-6,AC-7,AC-9,AC-11 Table rows",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Breadcrumb row",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Page header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:RFQ summary card",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:ac:AC-1 Held line banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Availability and Pricing table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:hover:Action bar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Content",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:side_nav_item_with_icon_label_badge_and_active_indicator",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_bell_with_unread_dot",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:user_avatar_with_name_and_role",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:key_value_fact_tile",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:alert_banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:segmented_control",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:table_pagination_summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:stepper_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:button_with_leading_and_trailing_icon",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints inferred solely from Figma node names, types and hierarchy.",
+          "Node names prefixed with 'ac:' appear to encode acceptance-criteria annotations rather than UI semantics; treat them as metadata, not component names.",
+          "The 'hover:Action bar' prefix suggests a state-specific variant; its default visibility and placement (sticky vs inline) cannot be determined from structure alone.",
+          "Sortability and row-level interactions are inferred from header frames having two children (likely label + sort icon) — not confirmed.",
+          "Segmented control option labels are not exposed in the structural summary; only the group of 3 children is visible.",
+          "Scroll ownership is inferred from shell/content layout nesting only; no overflow or clip data was available."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "06 · Discount Approvals",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "filterHints:filter_chip_group@180:232",
+          "tableHints@180:290",
+          "actionHints:approve@I180:143;174:24908",
+          "actionHints:filter@I180:143;174:24908",
+          "actionHints:unknown@180:223",
+          "actionHints:unknown@180:199",
+          "actionHints:unknown@I180:143;174:24908",
+          "navigationHints:side_nav@180:143",
+          "navigationHints:top_nav@180:143",
+          "navigationHints:breadcrumb@180:143",
+          "scrollOwnershipHints:Content@180:197",
+          "scrollOwnershipHints:App shell@180:143",
+          "scrollOwnershipHints:App header@180:183",
+          "scrollOwnershipHints:Approvals table@180:290"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "workflowHints:approval",
+            "reason": "no visual/structural evidence found in Figma extraction (no FORM-classified node detected)"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Context row",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Page header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Summary chips",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Context banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Toolbar",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Approvals table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Content",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:side_navigation_item",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:nav_badge_counter",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:breadcrumb_trail",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:kpi_stat_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:inline_alert_banner",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:data_table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:table_row_emphasis_accent",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:pagination_summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_identity_block",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_bell_with_unread_dot",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:last_updated_timestamp",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints inferred solely from node names, types, and hierarchy.",
+          "Column header labels were not exposed in the structural summary — expectedColumns are inferred from the domain and row cell counts (10 cells) and should be verified against actual text nodes.",
+          "Approve/reject row actions are inferred from the 'Pending' status filter and approval domain, not from explicit button node names in the table rows; confidence is moderate.",
+          "Scroll ownership is not derivable from the provided summary (no clipping/overflow data); these hints are conventional assumptions only.",
+          "The node 'ac:AC-2 Table columns' appears to carry an acceptance-criteria annotation prefix rather than a semantic UI name."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    },
+    {
+      "screen": "06 · Decision",
+      "semanticContext": {
+        "provided": true,
+        "interpreted": true,
+        "providerUsed": "claude-cli",
+        "hintsApplied": [
+          "filterHints:filter_chip_group@180:653",
+          "tableHints@180:696",
+          "actionHints:approve@180:1052",
+          "actionHints:submit@180:1048",
+          "actionHints:unknown@180:1041",
+          "actionHints:unknown@I180:633;174:24908",
+          "actionHints:unknown@180:652",
+          "actionHints:filter@I180:633;174:24908",
+          "navigationHints:side_nav@I180:633;174:24902",
+          "navigationHints:top_nav@I180:633;174:24902",
+          "navigationHints:breadcrumb@I180:633;174:24902",
+          "workflowHints:approval@180:1026",
+          "scrollOwnershipHints:Modal/06 · Decision@180:961",
+          "scrollOwnershipHints:Scrim@180:960",
+          "scrollOwnershipHints:App shell@180:633"
+        ],
+        "hintsIgnored": [
+          {
+            "hint": "filterHints:unknown",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "scrollOwnershipHints:Background/06 · Discount Approvals",
+            "reason": "confidence below 0.50 threshold"
+          },
+          {
+            "hint": "misc:Background/06 · Discount Approvals",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Scrim",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Modal/06 · Decision",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App shell",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:App header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Dialog header",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Line summary",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Discount comparison",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Request info",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:ac:AC-4 Impact note",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:ac:AC-5 Decision comment",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:ac:AC-3,AC-6 Decision actions",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:Approvals table",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:modal_dialog",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:status_pill",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:icon_close_button",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:definition_list_columns",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:comparison_card_pair",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:delta_indicator_chip",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:info_alert",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:textarea_with_counter",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:destructive_and_primary_button_pair",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:audit_note_with_icon",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:avatar_with_name_and_role",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:notification_bell_with_unread_dot",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          },
+          {
+            "hint": "misc:summary_metric_chips",
+            "reason": "no dedicated deterministic detector exists yet for this pattern category — hint recorded but not structurally consumable this pass"
+          }
+        ],
+        "warnings": [
+          "No user-provided context prompt; all hints inferred from node names and hierarchy only.",
+          "Node names prefixed with 'ac:AC-n' appear to be acceptance-criteria annotations rather than UI semantics; treat the prefix as metadata, not a visible label.",
+          "The modal and the background page are sibling frames at the same depth, so the modal's structural nesting does not by itself prove overlay stacking; verify via geometry/z-order.",
+          "Table column names and sortability are not observable from the structure ('ac:AC-2 Table columns' has 8 children but no column labels); table hints are low confidence.",
+          "Active/selected states for nav items and filter chips are not determinable from names alone.",
+          "Scroll ownership is not derivable from the provided fields; those hints are speculative."
+        ]
+      },
+      "semanticMode": "llm-assisted"
+    }
+  ],
+  "semanticContextStatus": {
+    "provided": false,
+    "agentExecuted": true,
+    "interpreted": true,
+    "state": "RAN_AUTO_CLASSIFIED",
+    "reason": null
+  },
+  "llmAvailable": true,
+  "semanticMode": "llm-assisted",
+  "inputSourcesRead": [
+    "design/design.ir.json"
+  ],
+  "semanticRegionsDetected": 95,
+  "componentIntentsDetected": 115,
+  "repeatedPatternsDetected": 16,
+  "navigationPatternsDetected": 26,
+  "interactionPatternsDetected": 61,
+  "semanticIrWritten": true,
+  "downstreamConsumers": [
+    "hierarchy-aware-generator.mjs: role=\"tablist\" (semanticEvidence.finalConfidence >= 0.5)",
+    "hierarchy-aware-generator.mjs: data-action-type attribute + upload-file-picker wiring (semanticEvidence.businessMetadata.businessRole)",
+    "hierarchy-aware-generator.mjs: role=\"navigation\" upgrade on SIDEBAR nodes (semanticEvidence.businessMetadata.expectedGrouping)"
+  ],
+  "fallbackReason": null
+}

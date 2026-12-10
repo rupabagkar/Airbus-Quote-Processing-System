@@ -1,0 +1,950 @@
+[
+  {
+    "screen": "01 · Analyst Queue",
+    "route": "/analyst-queue",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      }
+    ]
+  },
+  {
+    "screen": "02 · RFQ Detail",
+    "route": "/rfq-detail",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "03 · Extracted Lines",
+    "route": "/extracted-lines",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "03 · Edit Line",
+    "route": "/edit-line",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:831",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:503",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:652",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:652",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:652",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:831",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:503",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:652",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:652",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "135:652",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "04 · Part Resolution",
+    "route": "/part-resolution",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "04 · Alternates Panel",
+    "route": "/alternates-panel",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1094",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1099",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1112",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:703",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:796",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:845",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:850",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:845",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:850",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1075",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1094",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1099",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1112",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:703",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:796",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:845",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:850",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:845",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:850",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "139:1075",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "05 · Availability & Pricing",
+    "route": "/availability-pricing",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "06 · Discount Approvals",
+    "route": "/discount-approvals",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "180:143",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "180:263",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "180:143",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "180:263",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  },
+  {
+    "screen": "06 · Decision",
+    "route": "/decision",
+    "findings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ],
+    "blockingFindings": [
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:2",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:3",
+        "touchingCount": 8,
+        "childCount": 9
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:3;174:24484",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:40",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "I128:41;179:186",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:71",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:79",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:92",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:105",
+        "touchingCount": 1,
+        "childCount": 2
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:166",
+        "touchingCount": 3,
+        "childCount": 4
+      },
+      {
+        "category": "SPACING_LOSS",
+        "nodeId": "128:203",
+        "touchingCount": 1,
+        "childCount": 2
+      }
+    ]
+  }
+]

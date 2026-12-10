@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-10T16:30:17.853Z",
+  "executed": true,
+  "coverage": {
+    "statements": 32.58,
+    "branches": 31.07,
+    "functions": 23.84,
+    "lines": 33.69,
+    "thresholdMet": false
+  },
+  "actualCoverage": {
+    "statements": 32.58,
+    "branches": 31.07,
+    "functions": 23.84,
+    "lines": 33.69,
+    "thresholdMet": false
+  },
+  "thresholds": {
+    "statements": 90,
+    "branches": 80,
+    "functions": 90,
+    "lines": 90
+  },
+  "thresholdMet": false,
+  "enforcementMode": "controlled-testing",
+  "coverageEnforcement": "controlled-testing",
+  "testStatus": "CONTROLLED_TESTING_CONTINUED",
+  "productionReady": false,
+  "continuationAllowed": true,
+  "gateDecision": "WARN",
+  "reason": "Coverage below threshold (need statements>=90%, branches>=80%, functions>=90%, lines>=90%; got statements=32.58%, branches=31.07%, functions=23.84%, lines=33.69%) — warning only (controlled-testing mode)."
+}

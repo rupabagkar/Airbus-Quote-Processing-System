@@ -1,0 +1,185 @@
+{
+  "agent": "AngularModernizer",
+  "version": "1.0.0",
+  "success": true,
+  "status": "success",
+  "noOp": false,
+  "noOpReason": null,
+  "noOpRetracted": {
+    "previousReason": "Not an Angular project (react)",
+    "evidence": "produced c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json"
+  },
+  "artifacts": [
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json"
+  ],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:31:12.768Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "Read agent-config.json from c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\agent-config.json",
+      "context": {
+        "scope": "greenfield",
+        "framework": "react"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:12.768Z",
+      "phase": "plan",
+      "decision": "Config merge: inheriting global API keys",
+      "rationale": "Project config has no API keys, using global: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:12.768Z",
+      "phase": "plan",
+      "decision": "Global config merged",
+      "rationale": "~/.agent-panel/config.json — providers: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:12.774Z",
+      "phase": "plan",
+      "decision": "Output directory resolved",
+      "rationale": "Sub-project dir: c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "context": {
+        "outputDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:12.775Z",
+      "phase": "plan",
+      "decision": "Inputs valid",
+      "rationale": "All consumed artifacts present",
+      "context": {
+        "missing": []
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:12.776Z",
+      "phase": "execute",
+      "decision": "No-op",
+      "rationale": "Not an Angular project (react)",
+      "context": {
+        "confidence": 1
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:31:12.778Z",
+      "phase": "execute",
+      "decision": "No-op retracted",
+      "rationale": "Not an Angular project (react) — superseded because the agent produced c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json",
+      "context": {
+        "previousReason": "Not an Angular project (react)",
+        "evidence": "produced c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json"
+      },
+      "severity": "info"
+    }
+  ],
+  "gates": [
+    {
+      "id": "inputs-present",
+      "description": "All required input artifacts exist",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "noop-determination",
+      "description": "Agent determined no changes needed",
+      "status": "skip",
+      "message": "retracted: the agent produced c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json",
+      "data": null
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "duration": 13,
+    "gatesTotal": 2,
+    "gatesPassed": 1
+  },
+  "duration": 1594,
+  "failureType": null,
+  "retryable": false,
+  "exitContract": {
+    "idempotent": false,
+    "writes": [
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json"
+    ],
+    "semanticOutcomeHash": null,
+    "noOp": false
+  },
+  "artifactOwnership": {
+    "owned": [],
+    "touched": [],
+    "read": []
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 113,
+        "heapTotal": 43,
+        "heapUsed": 34,
+        "external": 31,
+        "arrayBuffers": 9
+      },
+      "cpu": 0,
+      "elapsed": 13,
+      "memoryPercent": "1.7",
+      "cpuPercent": "0.0",
+      "executionPercent": "0.0"
+    },
+    "averages": {
+      "memory": 34,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 34,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 0,
+    "elapsed": 13
+  },
+  "llmUsage": {
+    "calls": 0,
+    "totals": {
+      "calls": 0,
+      "callsOk": 0,
+      "callsFailed": 0,
+      "callsWithUsage": 0,
+      "callsWithoutUsage": 0,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "durationMs": 0,
+      "usageAvailable": false
+    },
+    "byAgent": {},
+    "byComponent": {},
+    "byProvider": {},
+    "providers": [],
+    "models": [],
+    "agent": "AngularModernizer",
+    "droppedRecords": 0,
+    "records": []
+  },
+  "code": 0,
+  "safetyNet": {
+    "agentId": "AngularModernizer",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  }
+}

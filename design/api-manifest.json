@@ -1,0 +1,592 @@
+{
+  "files": [
+    {
+      "path": "design/api-map.json",
+      "type": "api-map"
+    }
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}/alternates",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "partNumber",
+        "description",
+        "approvalReference",
+        "approvedForFleet"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discount-approvals",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "approvalId",
+        "rfqId",
+        "lineId",
+        "customerName",
+        "partNumber",
+        "contractDiscountPercent",
+        "discountPercent",
+        "requestedBy",
+        "requestedAt",
+        "status"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/discount-approvals/{approvalId}/decision",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "approvalId",
+        "status",
+        "decidedBy",
+        "decidedAt",
+        "lineReleased"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/part-resolution",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "lineId",
+        "lineNumber",
+        "requestedPartNumber",
+        "quotedPartNumber",
+        "description",
+        "matchStatus",
+        "supersededBy"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "rfqId",
+        "state",
+        "acknowledgedAt",
+        "acknowledgedBy",
+        "withinTarget"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "rfqId",
+        "priority",
+        "aogIndicator",
+        "classification",
+        "customerName",
+        "subject",
+        "channel",
+        "receivedAt",
+        "status"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/lines",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "lineId",
+        "lineNumber",
+        "partNumber",
+        "quantity",
+        "confidenceScore",
+        "reviewStatus"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "lineId",
+        "partNumber",
+        "quantity",
+        "confidenceScore",
+        "reviewStatus",
+        "updatedBy",
+        "updatedAt"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/availability-pricing",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "lineId",
+        "lineNumber",
+        "quotedPartNumber",
+        "warehouse",
+        "conditionCode",
+        "availableQuantity",
+        "leadTimeDays",
+        "priceSource",
+        "contractReference",
+        "unitPrice",
+        "discountStatus"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/rfqs",
+      "auth": true,
+      "purpose": "Derived from acceptance criteria",
+      "source": "acceptance-criteria",
+      "responseFields": [
+        "rfqId",
+        "status",
+        "channel",
+        "attachmentCount",
+        "createdAt"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/rfqs/{rfqId}/release",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "rfqId",
+        "releasedCount",
+        "heldCount",
+        "releasedAt"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/users/me/permissions",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "canDecideDiscounts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/discount-approvals/summary",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "pendingCount",
+        "oldestWaitingMinutes",
+        "approvedTodayCount",
+        "rejectedTodayCount"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/part-resolution/summary",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "rfqId",
+        "totalLines",
+        "matchedCount",
+        "supersededCount",
+        "noMatchCount"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}/aog-timer",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "rfqId",
+        "timerStartedAt",
+        "dueAt",
+        "remainingSeconds",
+        "state",
+        "acknowledgedAt",
+        "acknowledgedBy"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/summary",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "aogAwaitingCount",
+        "oldestAogDueInSeconds",
+        "openRfqCount",
+        "followUpCount",
+        "followUpsWaitingOver2h",
+        "receivedTodayCount",
+        "receivedTodayMailbox",
+        "receivedTodayPortal"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/aog-pending",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "rfqId",
+        "subject",
+        "customerName",
+        "partNumber",
+        "status",
+        "remainingSeconds"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/rfqs/{rfqId}",
+      "auth": true,
+      "purpose": "",
+      "source": "story-explicit",
+      "responseFields": [
+        "rfqId",
+        "channel",
+        "receivedAt",
+        "senderEmail",
+        "subject",
+        "body",
+        "status",
+        "readableAttachments",
+        "attachments"
+      ]
+    }
+  ],
+  "endpointCount": 18,
+  "screens": [],
+  "backendFiles": [
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdAogAcknowledgementRequest.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPutRfqIdLinesLineIdRequest.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRequest.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/dto/RfqsPostRfqIdReleaseRequest.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/service/RfqsService.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/controller/RfqsController.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/dto/DiscountApprovalsPostApprovalIdDecisionRequest.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/service/DiscountApprovalsService.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsController.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/service/UsersService.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/controller/UsersController.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/resources/contract-data.json",
+      "type": "data"
+    },
+    {
+      "path": "src/main/resources/openapi.json",
+      "type": "config"
+    },
+    {
+      "path": "pom.xml",
+      "type": "config"
+    },
+    {
+      "path": "src/main/resources/application.properties",
+      "type": "config"
+    },
+    {
+      "path": ".env",
+      "type": "config"
+    },
+    {
+      "path": ".env.example",
+      "type": "config"
+    },
+    {
+      "path": ".gitignore",
+      "type": "config"
+    },
+    {
+      "path": "README.md",
+      "type": "config"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/Application.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/config/ServerReadyListener.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/config/CorsConfig.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/config/TrailingSlashConfig.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/config/SecurityHeadersFilter.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilter.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/controller/ApiDocsController.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/controller/HealthController.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/GlobalExceptionHandler.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/Store.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/Stores.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/Lookups.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/SampleData.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/InMemoryStore.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/AppEnvironment.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ContractData.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ApiResults.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/RequestFields.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ContractValidation.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/DesignData.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/StoryRules.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/SessionTokens.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ApiSupport.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ColumnDefaults.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/RequestValidation.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandler.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/RequestBodyCapture.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/PastDate.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/IsoDate.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/TimeZoneId.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/DateOrder.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/RequiredWhen.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/config/JsonBindingConfig.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStore.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStore.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/persistence/LinesStore.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/persistence/UsersStore.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/StoreValues.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/model/RfqsRecord.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/model/DiscountApprovalsRecord.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/model/LinesRecord.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/model/UsersRecord.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/Paging.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/PageList.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ApiResponse.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ApiRecord.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ApiException.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/java/com/airbusquoteprocessingsystem/api/support/ApiExceptionHandler.java",
+      "type": "source"
+    },
+    {
+      "path": "src/main/resources/seed-data.json",
+      "type": "data"
+    },
+    {
+      "path": "mvnw",
+      "type": "config"
+    },
+    {
+      "path": "mvnw.cmd",
+      "type": "config"
+    },
+    {
+      "path": ".mvn/wrapper/maven-wrapper.properties",
+      "type": "config"
+    }
+  ],
+  "backendManualSteps": [
+    {
+      "id": "backend:story-job:Call POST /api/v1/rfqs from the scheduled job RFQ Intake Job",
+      "kind": "code",
+      "summary": "Call POST /api/v1/rfqs from the scheduled job RFQ Intake Job",
+      "reason": "its request needs channel, externalMessageId, senderEmail, subject, body, attachments, which the job does not know: the job leaves it out"
+    }
+  ],
+  "backendRoot": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+  "backendFramework": "spring-boot",
+  "backendArchitecture": {
+    "id": "layered",
+    "label": "Layered monolith",
+    "requested": null,
+    "fellBack": false,
+    "reason": null,
+    "applied": "layered",
+    "modules": []
+  }
+}

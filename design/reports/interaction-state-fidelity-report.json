@@ -1,0 +1,9 @@
+{
+  "filesScanned": 0,
+  "routesFound": 0,
+  "triggersFound": 0,
+  "status": "pass",
+  "checkedPairs": 0,
+  "orphanedCount": 0,
+  "findings": []
+}

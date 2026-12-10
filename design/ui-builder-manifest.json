@@ -1,0 +1,717 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-10T16:25:48.277Z",
+    "framework": "react",
+    "scope": "greenfield",
+    "agentVersion": "5.1.0",
+    "phases": [
+      "interpretation",
+      "architecture",
+      "synthesis",
+      "validation",
+      "optimization",
+      "reporting"
+    ],
+    "irFingerprint": "52f7541d64cc97d5299af5a4dc60a023210dd533966a9801bfa005b92e1c6af7"
+  },
+  "files": [
+    {
+      "path": "src/components/types.ts",
+      "type": "types",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "type": "tokens",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/layout/Layout.tsx",
+      "type": "layout",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/PillEarlier.tsx",
+      "type": "component",
+      "component": "Pill-Earlier",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconFile.tsx",
+      "type": "component",
+      "component": "Icon-File",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconList.tsx",
+      "type": "component",
+      "component": "Icon-List",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconClock.tsx",
+      "type": "component",
+      "component": "Icon-Clock",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconChevronDown.tsx",
+      "type": "component",
+      "component": "Icon-Chevron-Down",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconSearch.tsx",
+      "type": "component",
+      "component": "Icon-Search",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverSegmentNonRfq.tsx",
+      "type": "component",
+      "component": "Hover-Segment-Non-Rfq",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverSegmentFollowUp.tsx",
+      "type": "component",
+      "component": "Hover-Segment-Follow-Up",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/AppShellSatairQuoteDeskSidebarHeader.tsx",
+      "type": "component",
+      "component": "App-Shell-Satair-Quote-Desk-Sidebar-Header",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/AppShellSatairQuoteDeskSidebar.tsx",
+      "type": "component",
+      "component": "App-Shell-Satair-Quote-Desk-Sidebar",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen01AnalystQueue.tsx",
+      "type": "component",
+      "component": "01Analyst-Queue",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverOpen.tsx",
+      "type": "component",
+      "component": "Hover-Open",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconTag.tsx",
+      "type": "component",
+      "component": "Icon-Tag",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconMail.tsx",
+      "type": "component",
+      "component": "Icon-Mail",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverAcknowledgeAog.tsx",
+      "type": "component",
+      "component": "Hover-Acknowledge-Aog",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconRefresh.tsx",
+      "type": "component",
+      "component": "Icon-Refresh",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconChevronRight.tsx",
+      "type": "component",
+      "component": "Icon-Chevron-Right",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen02RfqDetail.tsx",
+      "type": "component",
+      "component": "02Rfq-Detail",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconInfo.tsx",
+      "type": "component",
+      "component": "Icon-Info",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverSegmentNeedsReview.tsx",
+      "type": "component",
+      "component": "Hover-Segment-Needs-Review",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen03ExtractedLines.tsx",
+      "type": "component",
+      "component": "03Extracted-Lines",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen03EditLine.tsx",
+      "type": "component",
+      "component": "03Edit-Line",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverColumn.tsx",
+      "type": "component",
+      "component": "Hover-Column",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverNoMatchChip.tsx",
+      "type": "component",
+      "component": "Hover-No-Match-Chip",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverRow.tsx",
+      "type": "component",
+      "component": "Hover-Row",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen04PartResolution.tsx",
+      "type": "component",
+      "component": "04Part-Resolution",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverActionBar.tsx",
+      "type": "component",
+      "component": "Hover-Action-Bar",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen05AvailabilityPricing.tsx",
+      "type": "component",
+      "component": "05Availability-Pricing",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen06DiscountApprovals.tsx",
+      "type": "component",
+      "component": "06Discount-Approvals",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen06Decision.tsx",
+      "type": "component",
+      "component": "06Decision",
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/AnalystQueuePage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/RfqDetailPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/ExtractedLinesPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/EditLinePage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/PartResolutionPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/AlternatesPanelPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/AvailabilityPricingPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/DiscountApprovalsPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/DecisionPage.tsx",
+      "type": "page",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/routes.tsx",
+      "type": "routing",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/lib/dialogOverlay.tsx",
+      "type": "utility",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/lib/outcome.ts",
+      "type": "utility",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/App.tsx",
+      "type": "entry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/main.tsx",
+      "type": "entry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/index.css",
+      "type": "style",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "index.html",
+      "type": "entry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconFallbacks.tsx",
+      "type": "component",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/hooks/useFocusTrap.ts",
+      "type": "component",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/generated/componentRegistry.ts",
+      "type": "registry",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/layout/LayoutNormalizer.tsx",
+      "type": "layout-normalizer",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/PillEarlier.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconFile.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconList.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconClock.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconChevronDown.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconSearch.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverSegmentNonRfq.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverSegmentFollowUp.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/AppShellSatairQuoteDeskSidebarHeader.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/AppShellSatairQuoteDeskSidebar.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen01AnalystQueue.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverOpen.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconTag.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconMail.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverAcknowledgeAog.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconRefresh.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconChevronRight.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen02RfqDetail.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/IconInfo.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverSegmentNeedsReview.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen03ExtractedLines.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen03EditLine.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverColumn.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverNoMatchChip.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverRow.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen04PartResolution.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/HoverActionBar.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen05AvailabilityPricing.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen06DiscountApprovals.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/components/Screen06Decision.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/AnalystQueuePage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/RfqDetailPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/ExtractedLinesPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/EditLinePage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/PartResolutionPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/AlternatesPanelPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/AvailabilityPricingPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/DiscountApprovalsPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/pages/DecisionPage.test.tsx",
+      "type": "test-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "security-report.json",
+      "type": "security-report",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/i18n/index.ts",
+      "type": "i18n-stub",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": ".env.example",
+      "type": "env-config",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/config/env.ts",
+      "type": "env-config",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    },
+    {
+      "path": "src/styles/figma-arbitrary-values.css",
+      "type": "style",
+      "component": null,
+      "action": "create",
+      "figmaSourced": false
+    }
+  ],
+  "summary": {
+    "totalFiles": 97,
+    "pages": 9,
+    "components": 32,
+    "routes": 1,
+    "validationPassed": true,
+    "optimizationSuggestions": 22,
+    "confidence": 0.7955
+  },
+  "assets": {
+    "total": 0,
+    "downloaded": 0,
+    "cached": 0,
+    "failed": 0,
+    "capped": 0
+  },
+  "svgIcons": {
+    "extracted": 0
+  }
+}

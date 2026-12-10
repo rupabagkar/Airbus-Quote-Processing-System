@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-10T16:11:30.980Z",
+  "questions": [
+    {
+      "kind": "request-field-source",
+      "api": "POST /api/v1/rfqs/{rfqId}/aog-acknowledgement",
+      "field": "acknowledgedBy",
+      "screen": "02 · RFQ Detail",
+      "control": "Acknowledge AOG",
+      "question": "Which input on 02 · RFQ Detail gives acknowledgedBy for POST /api/v1/rfqs/{rfqId}/aog-acknowledgement (sent by \"Acknowledge AOG\")? No input of that screen is named for it, so it is not sent."
+    },
+    {
+      "kind": "request-field-source",
+      "api": "PUT /api/v1/rfqs/{rfqId}/lines/{lineId}",
+      "field": "reviewStatus",
+      "screen": "03 · Edit Line",
+      "control": "Save Line",
+      "question": "Which input on 03 · Edit Line gives reviewStatus for PUT /api/v1/rfqs/{rfqId}/lines/{lineId} (sent by \"Save Line\")? No input of that screen is named for it, so it is not sent."
+    },
+    {
+      "kind": "request-field-source",
+      "api": "POST /api/v1/rfqs/{rfqId}/release",
+      "field": "releasedBy",
+      "screen": "05 · Availability & Pricing",
+      "control": "Release Lines for Quoting",
+      "question": "Which input on 05 · Availability & Pricing gives releasedBy for POST /api/v1/rfqs/{rfqId}/release (sent by \"Release Lines for Quoting\")? No input of that screen is named for it, so it is not sent."
+    }
+  ]
+}

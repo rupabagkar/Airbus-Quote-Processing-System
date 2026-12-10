@@ -1,0 +1,35 @@
+.sc-icon-button, .sc-icon-button * {
+  box-sizing: border-box;
+}
+
+.sc-icon-button {
+  appearance: none;
+  margin: 0;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+.sc-icon-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.sc-icon-button__n0 {
+  background-color: #f9fbfc;
+  border: 1px solid #d9e3ea;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 6px 6px 6px;
+}
+
+.sc-icon-button__n1 {
+  flex-shrink: 0;
+  position: relative;
+}

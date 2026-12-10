@@ -1,0 +1,89 @@
+{
+  "project": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System",
+  "score": 80.1,
+  "tier": "PARTIALLY_CERTIFIED",
+  "hasCritical": false,
+  "criticalFindings": [],
+  "dimensions": {
+    "componentBusinessReadiness": {
+      "total": 141,
+      "pass": 123,
+      "fail": 18,
+      "status": "measured",
+      "weight": 25,
+      "score": 87.23,
+      "confidence": 1,
+      "notApplicable": false
+    },
+    "buttonClickability": {
+      "total": 9,
+      "pass": 9,
+      "fail": 0,
+      "status": "measured",
+      "weight": 15,
+      "score": 100,
+      "confidence": 1,
+      "notApplicable": false
+    },
+    "tableGridInteraction": {
+      "total": 1,
+      "pass": 0,
+      "fail": 1,
+      "status": "measured",
+      "weight": 15,
+      "score": 0,
+      "confidence": 1,
+      "notApplicable": false
+    },
+    "navigationReachability": {
+      "total": 0,
+      "pass": 0,
+      "fail": 0,
+      "status": "measured",
+      "weight": 15,
+      "score": 100,
+      "confidence": 1,
+      "notApplicable": true
+    },
+    "formUploadFilterControls": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0,
+      "status": "measured",
+      "weight": 10,
+      "score": 100,
+      "confidence": 1,
+      "notApplicable": false
+    },
+    "semanticDomValidity": {
+      "total": 0,
+      "pass": 0,
+      "fail": 0,
+      "status": "measured",
+      "weight": 10,
+      "score": 100,
+      "confidence": 1,
+      "notApplicable": true
+    },
+    "accessibilitySurface": {
+      "status": "unknown",
+      "weight": 5,
+      "score": 0,
+      "confidence": 0,
+      "notApplicable": false
+    },
+    "measurementCompleteness": {
+      "status": "measured",
+      "total": 7,
+      "pass": 6,
+      "fail": 1,
+      "weight": 5,
+      "score": 85.71,
+      "confidence": 1,
+      "notApplicable": false
+    }
+  },
+  "measuredCount": 6,
+  "staleCount": 0,
+  "unknownCount": 1
+}

@@ -1,0 +1,1545 @@
+{
+  "agent": "TestingAgent",
+  "version": "5.0.0",
+  "success": true,
+  "status": "success",
+  "noOp": false,
+  "noOpReason": null,
+  "noOpRetracted": null,
+  "artifacts": [
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-ac-traceability.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-ac-coverage.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-quality-gates.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-confidence.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-flaky-history.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-flaky-detection.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-api-contract-checks.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-mutation-lane.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\__tests__\\test-manifest.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-agent-report.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-agent-report.md",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\test-coverage-report.json",
+    "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\unit-test-report.md"
+  ],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:29:02.214Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "Read agent-config.json from c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\agent-config.json",
+      "context": {
+        "scope": "greenfield",
+        "framework": "react"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:02.215Z",
+      "phase": "plan",
+      "decision": "Config merge: inheriting global API keys",
+      "rationale": "Project config has no API keys, using global: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:02.215Z",
+      "phase": "plan",
+      "decision": "Global config merged",
+      "rationale": "~/.agent-panel/config.json — providers: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:02.219Z",
+      "phase": "plan",
+      "decision": "Output directory resolved",
+      "rationale": "Sub-project dir: c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "context": {
+        "outputDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.072Z",
+      "phase": "plan",
+      "decision": "Mode=full, specs: 0, impacted: 30 components, 9 screens",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.484Z",
+      "phase": "generate-test-config",
+      "decision": "Detecting existing runner config before generating",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.486Z",
+      "phase": "generate-test-config",
+      "decision": "Config patched: Ensured setup file reference: src/generated/__tests__/setup.ts",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.488Z",
+      "phase": "generate-component-tests",
+      "decision": "Generating tests for 30 components",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.489Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Pill-Earlier\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\PillEarlier",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.490Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-File\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconFile",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.490Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-List\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconList",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.491Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Clock\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconClock",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.491Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Chevron-Down\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconChevronDown",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.492Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Search\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconSearch",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.492Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Segment-Non-Rfq\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverSegmentNonRfq",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.493Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Segment-Follow-Up\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverSegmentFollowUp",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.493Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"App-Shell-Satair-Quote-Desk-Sidebar-Header\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\AppShellSatairQuoteDeskSidebarHeader",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.494Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"App-Shell-Satair-Quote-Desk-Sidebar\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\AppShellSatairQuoteDeskSidebar",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.494Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"01Analyst-Queue\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen01AnalystQueue",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.495Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Open\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverOpen",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.495Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Tag\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconTag",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.495Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Mail\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconMail",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.496Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Acknowledge-Aog\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverAcknowledgeAog",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.496Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Refresh\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconRefresh",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.497Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Chevron-Right\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconChevronRight",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.497Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"02Rfq-Detail\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen02RfqDetail",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.497Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Icon-Info\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\IconInfo",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.498Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Segment-Needs-Review\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverSegmentNeedsReview",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.498Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"03Extracted-Lines\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen03ExtractedLines",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.499Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"03Edit-Line\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen03EditLine",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.499Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Column\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverColumn",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.500Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-No-Match-Chip\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverNoMatchChip",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.500Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Row\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverRow",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.501Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"04Part-Resolution\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen04PartResolution",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.501Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"Hover-Action-Bar\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\HoverActionBar",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.501Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"05Availability-Pricing\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen05AvailabilityPricing",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.501Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"06Discount-Approvals\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen06DiscountApprovals",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.502Z",
+      "phase": "generate-component-tests",
+      "decision": "Skipping component test for \"06Decision\": no file to import",
+      "rationale": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\generated\\components\\Screen06Decision",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.502Z",
+      "phase": "generate-page-tests",
+      "decision": "Generating tests for 9 pages",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.607Z",
+      "phase": "generate-page-tests",
+      "decision": "Infrastructure tests: 44 scaffold module(s)",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.608Z",
+      "phase": "generate-service-tests",
+      "decision": "API service tests skipped: src/generated/api/services was not generated in this project",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.750Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Generating Spring Boot API tests (JUnit 5 + MockMvc) for 18 contract(s)",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.760Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreListTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.761Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreLookupTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.762Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStorePageTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.764Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreListTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.765Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreLookupTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.766Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStorePageTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.771Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreListTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/LinesStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.772Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreLookupTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/LinesStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.773Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStorePageTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/LinesStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.776Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreListTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/UsersStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.777Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreLookupTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/UsersStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.778Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStorePageTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/UsersStore.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.829Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/support/DatabaseTest.java: src/main/java/com/airbusquoteprocessingsystem/api/support/Database.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.830Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/support/DatabaseSslTest.java: src/main/java/com/airbusquoteprocessingsystem/api/support/Database.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.830Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/support/SlowQueryLogTest.java: src/main/java/com/airbusquoteprocessingsystem/api/support/SlowQueryLog.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.854Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordGettersTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecord.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.858Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordGettersTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecord.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.861Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordGettersTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecord.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.863Z",
+      "phase": "generate-spring-contract-tests",
+      "decision": "Skipped src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordGettersTest.java: src/main/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecord.java does not have what it tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:04.083Z",
+      "phase": "generate-spring-boot-tests",
+      "decision": "Spring Boot tests follow the backend architecture",
+      "rationale": "design/reports/architecture-layout.json applied to the generated tests",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:29:32.359Z",
+      "phase": "generate-e2e-playwright",
+      "decision": "End-to-end tests (Playwright): 4 screen(s), their forms submitted",
+      "rationale": "npm run test:e2e:install once, then npm run test:e2e",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:30:17.774Z",
+      "phase": "plan",
+      "decision": "Extracted 90 acceptance criteria",
+      "rationale": "Collected AC from config/IR/Jira context",
+      "context": {},
+      "severity": "info"
+    }
+  ],
+  "gates": [
+    {
+      "id": "design-ir-exists",
+      "description": "design.ir.json must exist",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "has-agent-outputs",
+      "description": "UIBuilder or APIAgent output exists",
+      "status": "pass",
+      "message": "No UIBuilder/APIAgent manifests found",
+      "data": null
+    },
+    {
+      "id": "backend-tests-ran",
+      "description": "Backend tests executed: 93 passed, 0 failed, 0 skipped",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "backend-coverage-collected",
+      "description": "Backend code coverage summary collected",
+      "status": "pass",
+      "message": "statements=62.25%, branches=50.45%, functions=68.98%, lines=66%",
+      "data": null
+    },
+    {
+      "id": "tests-generated",
+      "description": "Generated 95 test files",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "test-deps-installed",
+      "description": "Test deps auto-installed: @vitest/coverage-v8",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "pre-test-sanitize",
+      "description": "Sanitized generated tests: 0/54 files needed fixes",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "tests-ran",
+      "description": "Test run had failures: 177 passed, 0 failed",
+      "status": "warn",
+      "message": "Command failed: npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailu",
+      "data": null
+    },
+    {
+      "id": "coverage-collected",
+      "description": "Code coverage summary collected",
+      "status": "pass",
+      "message": "statements=32.58%, branches=31.07%, functions=23.84%, lines=33.69%",
+      "data": null
+    },
+    {
+      "id": "ac-traceability",
+      "description": "Acceptance criteria mapped to generated tests",
+      "status": "pass",
+      "message": "85/90 criteria mapped (94%)",
+      "data": null
+    },
+    {
+      "id": "qg-generation-coverage",
+      "description": "Generated tests cover impacted scope",
+      "status": "pass",
+      "message": "91 test file(s), expected at least 23",
+      "data": null
+    },
+    {
+      "id": "qg-sanitizer-health",
+      "description": "Sanitizer fix rate within expected range",
+      "status": "pass",
+      "message": "0/54 file(s) fixed",
+      "data": null
+    },
+    {
+      "id": "qg-run-health",
+      "description": "Test execution quality is acceptable",
+      "status": "pass",
+      "message": "177 passed, 0 failed",
+      "data": null
+    },
+    {
+      "id": "qg-traceability",
+      "description": "AC traceability meets minimum coverage",
+      "status": "pass",
+      "message": "85/90 mapped",
+      "data": null
+    },
+    {
+      "id": "confidence-score",
+      "description": "Confidence score meets threshold (65)",
+      "status": "pass",
+      "message": "Score=99, band=high",
+      "data": null
+    },
+    {
+      "id": "flaky-detection",
+      "description": "Flaky behavior detection across recent runs",
+      "status": "pass",
+      "message": "history=1, failed variance=0",
+      "data": null
+    },
+    {
+      "id": "api-contract-checks",
+      "description": "API contracts are covered by generated API surface/tests",
+      "status": "warn",
+      "message": "0/18 matched; missing=18",
+      "data": null
+    },
+    {
+      "id": "mutation-lane",
+      "description": "Optional mutation lane",
+      "status": "skip",
+      "message": "Disabled by config",
+      "data": null
+    },
+    {
+      "id": "manifest-exists",
+      "description": "Test agent manifest exists",
+      "status": "pass",
+      "message": "",
+      "data": null
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "duration": 75640,
+    "gatesTotal": 19,
+    "gatesPassed": 16
+  },
+  "duration": 85614,
+  "failureType": null,
+  "retryable": false,
+  "exitContract": {
+    "idempotent": false,
+    "writes": [
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-ac-traceability.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-ac-coverage.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-quality-gates.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-confidence.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-flaky-history.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-flaky-detection.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-api-contract-checks.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-mutation-lane.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\src\\generated\\__tests__\\test-manifest.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-agent-report.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\testing-agent-report.md",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\test-coverage-report.json",
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\design\\reports\\unit-test-report.md"
+    ],
+    "semanticOutcomeHash": null,
+    "noOp": false
+  },
+  "artifactOwnership": {
+    "owned": [],
+    "touched": [],
+    "read": []
+  },
+  "testing": {
+    "agent": "TestingAgent",
+    "status": "PASSED_WITH_WARNINGS",
+    "framework": "react",
+    "testRunner": "vitest",
+    "generatedFiles": [
+      "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\vitest.config.ts",
+      "src/generated/__tests__/setup.ts",
+      "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+      "src/generated/__tests__/pages/Screen02RFQDetailPage.test.tsx",
+      "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+      "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+      "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+      "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+      "src/generated/__tests__/pages/Screen05AvailabilityPricingPage.test.tsx",
+      "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+      "src/generated/__tests__/pages/Screen06DecisionPage.test.tsx",
+      "src/generated/__tests__/infrastructure/apiClient.test.ts",
+      "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+      "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+      "src/generated/__tests__/infrastructure/SEO.test.tsx",
+      "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+      "src/generated/__tests__/infrastructure/IconFallbacks.test.ts",
+      "src/generated/__tests__/infrastructure/useFocusTrap.test.tsx",
+      "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+      "src/generated/__tests__/infrastructure/ThemeProvider.test.tsx",
+      "src/generated/__tests__/infrastructure/analytics.test.ts",
+      "src/generated/__tests__/infrastructure/pagination.test.ts",
+      "src/generated/__tests__/infrastructure/filtering.test.ts",
+      "src/generated/__tests__/infrastructure/ToastContext.test.tsx",
+      "src/generated/__tests__/infrastructure/LayoutNormalizer.test.tsx",
+      "src/generated/__tests__/infrastructure/env.test.ts",
+      "src/generated/__tests__/infrastructure/CardSkeleton.test.tsx",
+      "src/generated/__tests__/infrastructure/FormSkeleton.test.tsx",
+      "src/generated/__tests__/infrastructure/PageSkeleton.test.tsx",
+      "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+      "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+      "src/generated/__tests__/infrastructure/Spinner.test.tsx",
+      "src/generated/__tests__/infrastructure/ThemeToggle.test.tsx",
+      "src/generated/__tests__/infrastructure/Layout.test.tsx",
+      "src/generated/__tests__/infrastructure/queryClient.test.ts",
+      "src/generated/__tests__/infrastructure/seo.test.ts",
+      "src/generated/__tests__/infrastructure/i18nConfig.test.ts",
+      "src/generated/__tests__/infrastructure/i18nIndex.test.ts",
+      "src/generated/__tests__/infrastructure/useSocket.test.tsx",
+      "src/generated/__tests__/infrastructure/webVitals.test.ts",
+      "src/generated/__tests__/infrastructure/routes.test.tsx",
+      "src/generated/__tests__/infrastructure/App.test.tsx",
+      "src/generated/__tests__/infrastructure/services/alternateService.test.ts",
+      "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+      "src/generated/__tests__/infrastructure/services/aogPendingService.test.ts",
+      "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+      "src/generated/__tests__/infrastructure/services/availabilityPricingService.test.ts",
+      "src/generated/__tests__/infrastructure/services/decisionService.test.ts",
+      "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+      "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+      "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+      "src/generated/__tests__/infrastructure/services/permissionService.test.ts",
+      "src/generated/__tests__/infrastructure/services/releaseService.test.ts",
+      "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+      "src/generated/__tests__/infrastructure/services/summaryService.test.ts",
+      "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResultsTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestFieldsTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/DesignDataTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/SessionTokensTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiExceptionTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/GlobalExceptionHandlerTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiSupportTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/DateOrderTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandlerTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/ApplicationTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesEdgesTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreRulesTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/controller/HealthControllerRootTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentConfigurationTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationKindsTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+      "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java",
+      "e2e/support/forms.ts",
+      "e2e/app.spec.ts",
+      "playwright.config.ts"
+    ],
+    "testSuites": [
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/setup.ts",
+        "file": "src/generated/__tests__/setup.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen01AnalystQueuePage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen02RFQDetailPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen02RFQDetailPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen03ExtractedLinesPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen03EditLinePage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen04PartResolutionPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen04AlternatesPanelPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen05AvailabilityPricingPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen05AvailabilityPricingPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen06DiscountApprovalsPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/pages/Screen06DecisionPage.test.tsx",
+        "file": "src/generated/__tests__/pages/Screen06DecisionPage.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/apiClient.test.ts",
+        "file": "src/generated/__tests__/infrastructure/apiClient.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "file": "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "file": "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/SEO.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/SEO.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/IconFallbacks.test.ts",
+        "file": "src/generated/__tests__/infrastructure/IconFallbacks.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/useFocusTrap.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/useFocusTrap.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/ThemeProvider.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/ThemeProvider.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/analytics.test.ts",
+        "file": "src/generated/__tests__/infrastructure/analytics.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/pagination.test.ts",
+        "file": "src/generated/__tests__/infrastructure/pagination.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "file": "src/generated/__tests__/infrastructure/filtering.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/ToastContext.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/ToastContext.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/LayoutNormalizer.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/LayoutNormalizer.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/env.test.ts",
+        "file": "src/generated/__tests__/infrastructure/env.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/CardSkeleton.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/CardSkeleton.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/FormSkeleton.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/FormSkeleton.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/PageSkeleton.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/PageSkeleton.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/Spinner.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/Spinner.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/ThemeToggle.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/ThemeToggle.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/Layout.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/Layout.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/queryClient.test.ts",
+        "file": "src/generated/__tests__/infrastructure/queryClient.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/seo.test.ts",
+        "file": "src/generated/__tests__/infrastructure/seo.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/i18nConfig.test.ts",
+        "file": "src/generated/__tests__/infrastructure/i18nConfig.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/i18nIndex.test.ts",
+        "file": "src/generated/__tests__/infrastructure/i18nIndex.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/useSocket.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/useSocket.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/webVitals.test.ts",
+        "file": "src/generated/__tests__/infrastructure/webVitals.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/routes.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/routes.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/App.test.tsx",
+        "file": "src/generated/__tests__/infrastructure/App.test.tsx",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/alternateService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/alternateService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/aogAcknowledgementService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/aogPendingService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/aogPendingService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/aogTimerService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/availabilityPricingService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/availabilityPricingService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/decisionService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/decisionService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/discountApprovalService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/lineService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/partResolutionService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/permissionService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/permissionService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/releaseService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/releaseService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/rfqService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/generated/__tests__/infrastructure/services/summaryService.test.ts",
+        "file": "src/generated/__tests__/infrastructure/services/summaryService.test.ts",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/controller/RfqsControllerTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/controller/DiscountApprovalsControllerTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/controller/UsersControllerTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsStoreTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsStoreTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesStoreTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersStoreTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/ApiContractTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ContractValidationTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResultsTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResultsTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestFieldsTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestFieldsTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/DesignDataTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/DesignDataTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/SessionTokensTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/SessionTokensTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingPageListTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/PagingTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiExceptionTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiExceptionTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/GlobalExceptionHandlerTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/GlobalExceptionHandlerTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiSupportTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiSupportTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/DateOrderTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/DateOrderTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandlerTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ValidationExceptionHandlerTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/ApplicationTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/ApplicationTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesEdgesTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/StoreValuesEdgesTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreRulesTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/InMemoryStoreRulesTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/controller/HealthControllerRootTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/controller/HealthControllerRootTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentConfigurationTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/AppEnvironmentConfigurationTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/config/RateLimitFilterTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationKindsTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/RequestValidationKindsTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/support/ApiResponseFieldsTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/RfqsRecordTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/DiscountApprovalsRecordTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/LinesRecordTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "test",
+        "target": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java",
+        "file": "src/test/java/com/airbusquoteprocessingsystem/api/persistence/UsersRecordTest.java",
+        "status": "create",
+        "reason": ""
+      },
+      {
+        "type": "e2e",
+        "target": "e2e/support/forms.ts",
+        "file": "e2e/support/forms.ts",
+        "status": "created",
+        "reason": ""
+      },
+      {
+        "type": "e2e",
+        "target": "e2e/app.spec.ts",
+        "file": "e2e/app.spec.ts",
+        "status": "created",
+        "reason": ""
+      },
+      {
+        "type": "e2e",
+        "target": "playwright.config.ts",
+        "file": "playwright.config.ts",
+        "status": "created",
+        "reason": ""
+      }
+    ],
+    "execution": {
+      "executed": true,
+      "command": "npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailure",
+      "passed": 177,
+      "failed": 0,
+      "skipped": 0,
+      "exitReason": "9 test file(s) failed to run (load/compile error) — 0 individual test failures",
+      "outputTail": "(node:21960) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30160) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:39588) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20320) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:17884) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:45392) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28652) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33940) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:928) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25008) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:46112) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28880) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:528) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:41168) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:18712) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40612) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:44440) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14416) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38284) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34608) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31664) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27224) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+      "outputExcerpt": "JSON report written to C:/Users/a823496/Documents/Demo/Airbus-Working/Airbus-Quote-Processing-System/airbus-quote-processing-system-frontend/design/reports/vitest-results.json\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - `__dirname` (vitest.config.ts:34:25). Use `import.meta.dirname` instead\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n(node:31548) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15364) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15944) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35380) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:1188) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29232) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.…"
+    },
+    "coverage": {
+      "statements": 32.58,
+      "branches": 31.07,
+      "functions": 23.84,
+      "lines": 33.69,
+      "thresholdMet": false
+    },
+    "coverageThresholds": {
+      "statements": 90,
+      "branches": 80,
+      "functions": 90,
+      "lines": 90
+    },
+    "coverageEnforcementMode": "controlled-testing",
+    "coverageEnforcement": "controlled-testing",
+    "testStatus": "CONTROLLED_TESTING_CONTINUED",
+    "productionReady": false,
+    "continuationAllowed": true,
+    "limitations": [],
+    "gateDecision": {
+      "gate": "V4_TESTING",
+      "result": "WARN",
+      "reason": "Coverage below threshold (need statements>=90%, branches>=80%, functions>=90%, lines>=90%; got statements=32.58%, branches=31.07%, functions=23.84%, lines=33.69%) — warning only (controlled-testing mode)."
+    }
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 199,
+        "heapTotal": 103,
+        "heapUsed": 87,
+        "external": 5,
+        "arrayBuffers": 1
+      },
+      "cpu": 0,
+      "elapsed": 75647,
+      "memoryPercent": "4.2",
+      "cpuPercent": "0.0",
+      "executionPercent": "5.0"
+    },
+    "averages": {
+      "memory": 87,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 87,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 0,
+    "elapsed": 75647
+  },
+  "llmUsage": {
+    "calls": 0,
+    "totals": {
+      "calls": 0,
+      "callsOk": 0,
+      "callsFailed": 0,
+      "callsWithUsage": 0,
+      "callsWithoutUsage": 0,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "durationMs": 0,
+      "usageAvailable": false
+    },
+    "byAgent": {},
+    "byComponent": {},
+    "byProvider": {},
+    "providers": [],
+    "models": [],
+    "agent": "TestingAgent",
+    "droppedRecords": 0,
+    "records": []
+  },
+  "code": 0,
+  "safetyNet": {
+    "agentId": "TestingAgent",
+    "checked": false,
+    "changedFiles": 54,
+    "reverted": [],
+    "revertedAll": false,
+    "reason": "no checker available for the changed files"
+  }
+}

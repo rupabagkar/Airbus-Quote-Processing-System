@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-10T16:20:56.608Z",
+  "steps": [
+    {
+      "id": "flow:GET /api/v1/rfqs/{rfqId}:get",
+      "kind": "action",
+      "file": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "summary": "The story's get call (GET /api/v1/rfqs/{rfqId}) it lacks senderEmail, body, readableAttachments, attachments",
+      "reason": "found by calling the generated backend while it ran (V-Backend); the LLM repair made no change: The shown regions only contain the pass-through controller method and a getRfqId() getter, so there is no visible source of senderEmail, body, readableAttachments or attachments values to add without editing the service or record outside the given regions."
+    },
+    {
+      "id": "flow:GET /api/v1/rfqs/aog-pending:list",
+      "kind": "action",
+      "file": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-backend",
+      "summary": "The story's list call (GET /api/v1/rfqs/aog-pending) its rows lack partNumber, remainingSeconds",
+      "reason": "found by calling the generated backend while it ran (V-Backend); the LLM repair made no change: The stored rfq records expose only id, rfqId, priority, aogIndicator, classification, customerName, subject, channel, receivedAt and status, so the regions hold no value or lookup for partNumber or remainingSeconds, and the only sample containing them sits on the untouchable long line."
+    },
+    {
+      "id": "story-dialog-link:06 · Discount Approvals:Row click:06 · Decision",
+      "kind": "action",
+      "summary": "Story line \"Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)\": no control in \"06 · Discount Approvals\" reads \"Row click\", so nothing opens \"06 · Decision\". A control with no words is named by its layer name (\"Icon/edit\" is \"Edit icon\"): use those words, add a prototype link in Figma or give it a label.",
+      "reason": "Clicking a Pending row of the Discount Approvals Table opens the Decision dialog for that approval. (#196)"
+    },
+    {
+      "id": "record-route:05 · Availability & Pricing:06 · Discount Approvals",
+      "kind": "action",
+      "summary": "\"06 · Discount Approvals\" opened from a row of \"05 · Availability & Pricing\": no story API on \"06 · Discount Approvals\" takes a path parameter, so the row's record is not passed. Add the route parameter and its use by hand.",
+      "reason": "a row control in \"05 · Availability & Pricing\" links to \"06 · Discount Approvals\" in the design"
+    }
+  ]
+}

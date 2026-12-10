@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-10T16:30:17.791Z",
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "warned": 0
+  },
+  "gates": [
+    {
+      "id": "qg-generation-coverage",
+      "description": "Generated test files cover impacted scope",
+      "status": "pass",
+      "value": 91,
+      "target": ">= 23",
+      "message": "91 test file(s), impacted targets=39"
+    },
+    {
+      "id": "qg-sanitizer-health",
+      "description": "Generated tests are mostly clean before runner execution",
+      "status": "pass",
+      "value": 0,
+      "target": "<= 0.50",
+      "message": "0/54 file(s) auto-fixed"
+    },
+    {
+      "id": "qg-run-health",
+      "description": "Test run quality is acceptable for current phase",
+      "status": "pass",
+      "value": 1,
+      "target": ">= 0.60",
+      "message": "177 passed, 0 failed, 0 skipped"
+    },
+    {
+      "id": "qg-traceability",
+      "description": "Acceptance criteria traceability coverage",
+      "status": "pass",
+      "value": 94,
+      "target": ">= 70",
+      "message": "85/90 AC covered"
+    }
+  ]
+}

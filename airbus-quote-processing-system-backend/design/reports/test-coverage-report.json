@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-10T16:29:32.344Z",
+  "executed": true,
+  "coverage": {
+    "statements": 62.25,
+    "branches": 50.45,
+    "functions": 68.98,
+    "lines": 66,
+    "thresholdMet": false
+  },
+  "actualCoverage": {
+    "statements": 62.25,
+    "branches": 50.45,
+    "functions": 68.98,
+    "lines": 66,
+    "thresholdMet": false
+  },
+  "thresholds": {
+    "statements": 90,
+    "branches": 80,
+    "functions": 90,
+    "lines": 90
+  },
+  "thresholdMet": false,
+  "testStatus": "CONTROLLED_TESTING_CONTINUED",
+  "productionReady": false,
+  "continuationAllowed": true,
+  "reason": ""
+}

@@ -1,0 +1,33 @@
+.sc-condition-code, .sc-condition-code * {
+  box-sizing: border-box;
+}
+
+.sc-condition-code__n0 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0px 8px 0px 8px;
+  width: 80px;
+  max-width: 100%;
+}
+
+.sc-condition-code__n1 {
+  background-color: #e1efe8;
+  border-radius: 999px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  padding: 3px 10px 3px 10px;
+}
+
+.sc-condition-code__n2 {
+  color: #077840;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  white-space: nowrap;
+}

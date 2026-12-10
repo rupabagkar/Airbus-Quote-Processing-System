@@ -1,0 +1,14 @@
+{
+  "agent": "GeometryCorrector",
+  "success": true,
+  "duration": 547,
+  "code": 0,
+  "safetyNet": {
+    "agentId": "GeometryCorrector",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "version": "3.0.0"
+}

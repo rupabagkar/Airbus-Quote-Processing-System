@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "AgentStudio/AngularModernizer",
+          "version": "3.0.0",
+          "rules": [
+            {
+              "id": "noop-determination",
+              "shortDescription": {
+                "text": "Agent determined no changes needed"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "noop-determination",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "retracted: the agent produced c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend\\design\\reports\\angular-modernizer-report.json"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "startTimeUtc": "2026-12-10T16:31:12.768Z",
+          "endTimeUtc": "2026-12-10T16:31:12.778Z"
+        }
+      ]
+    }
+  ]
+}

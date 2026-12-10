@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="4" failures="0" skipped="0" time="2.61">
+  <testsuite name="DependencyInstaller" tests="4" failures="0" skipped="0">
+    <testcase name="inputs-present" classname="DependencyInstaller.inputs-present">
+    </testcase>
+    <testcase name="critical-deps-verified" classname="DependencyInstaller.critical-deps-verified">
+    </testcase>
+    <testcase name="dependencies-installed" classname="DependencyInstaller.dependencies-installed">
+    </testcase>
+    <testcase name="output-node_modules/" classname="DependencyInstaller.output-node_modules/">
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,447 @@
+{
+  "agent": "SemanticContextExtractionAgent",
+  "version": "1.0.0",
+  "success": true,
+  "status": "success",
+  "noOp": false,
+  "noOpReason": null,
+  "noOpRetracted": null,
+  "artifacts": [],
+  "reasoning": [
+    {
+      "timestamp": "2026-12-10T16:12:53.656Z",
+      "phase": "plan",
+      "decision": "Config loaded",
+      "rationale": "Read agent-config.json from c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\agent-config.json",
+      "context": {
+        "scope": "greenfield",
+        "framework": "react"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:12:53.656Z",
+      "phase": "plan",
+      "decision": "Config merge: inheriting global API keys",
+      "rationale": "Project config has no API keys, using global: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:12:53.656Z",
+      "phase": "plan",
+      "decision": "Global config merged",
+      "rationale": "~/.agent-panel/config.json — providers: [local]",
+      "context": {},
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:12:53.661Z",
+      "phase": "plan",
+      "decision": "Output directory resolved",
+      "rationale": "Sub-project dir: c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend",
+      "context": {
+        "outputDir": "c:\\Users\\a823496\\Documents\\Demo\\Airbus-Working\\Airbus-Quote-Processing-System\\airbus-quote-processing-system-frontend"
+      },
+      "severity": "info"
+    },
+    {
+      "timestamp": "2026-12-10T16:12:53.663Z",
+      "phase": "plan",
+      "decision": "Semantic IR extraction: 3 steps",
+      "rationale": {
+        "steps": [
+          "load-design-ir",
+          "extract-via-llm",
+          "write-semantic-ir"
+        ],
+        "llmAvailable": true
+      },
+      "context": {},
+      "severity": "info"
+    }
+  ],
+  "gates": [
+    {
+      "id": "design-ir-exists",
+      "description": "design.ir.json found",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "semantic-ir-written-and-valid",
+      "description": "design/semantic-ir.json exists and matches the expected shape",
+      "status": "pass",
+      "message": "",
+      "data": null
+    },
+    {
+      "id": "semantic-ir-schema",
+      "description": "design/semantic-ir.json passes schema validation",
+      "status": "pass",
+      "message": "",
+      "data": null
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "duration": 292183,
+    "gatesTotal": 3,
+    "gatesPassed": 3
+  },
+  "duration": 292507,
+  "failureType": null,
+  "retryable": false,
+  "exitContract": {
+    "idempotent": true,
+    "writes": [],
+    "semanticOutcomeHash": "98b59bfca639e0a9",
+    "noOp": false
+  },
+  "artifactOwnership": {
+    "owned": [],
+    "touched": [],
+    "read": []
+  },
+  "resourceUsage": {
+    "current": {
+      "memory": {
+        "rss": 115,
+        "heapTotal": 73,
+        "heapUsed": 71,
+        "external": 3,
+        "arrayBuffers": 0
+      },
+      "cpu": 0,
+      "elapsed": 292183,
+      "memoryPercent": "3.5",
+      "cpuPercent": "0.0",
+      "executionPercent": "19.5"
+    },
+    "averages": {
+      "memory": 78,
+      "cpu": 0
+    },
+    "peaks": {
+      "memory": 178,
+      "cpu": 0
+    },
+    "warnings": {
+      "memory": 0,
+      "cpu": 0,
+      "execution": 0
+    },
+    "samples": 58,
+    "elapsed": 292183
+  },
+  "llmUsage": {
+    "calls": 9,
+    "totals": {
+      "calls": 9,
+      "callsOk": 9,
+      "callsFailed": 0,
+      "callsWithUsage": 9,
+      "callsWithoutUsage": 0,
+      "inputTokens": 18,
+      "outputTokens": 90378,
+      "totalTokens": 90396,
+      "durationMs": 842060,
+      "usageAvailable": true
+    },
+    "byAgent": {
+      "SemanticContextExtractionAgent": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 90378,
+        "totalTokens": 90396,
+        "durationMs": 842060,
+        "usageAvailable": true
+      }
+    },
+    "byComponent": {
+      "SemanticIR": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 90378,
+        "totalTokens": 90396,
+        "durationMs": 842060,
+        "usageAvailable": true
+      }
+    },
+    "byProvider": {
+      "claude-cli": {
+        "calls": 9,
+        "callsOk": 9,
+        "callsFailed": 0,
+        "callsWithUsage": 9,
+        "callsWithoutUsage": 0,
+        "inputTokens": 18,
+        "outputTokens": 90378,
+        "totalTokens": 90396,
+        "durationMs": 842060,
+        "usageAvailable": true
+      }
+    },
+    "providers": [
+      "claude-cli"
+    ],
+    "models": [
+      "claude-opus-5"
+    ],
+    "agent": "SemanticContextExtractionAgent",
+    "droppedRecords": 0,
+    "records": [
+      {
+        "timestamp": "2026-12-10T16:14:16.378Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 82442,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 8686,
+          "totalTokens": 8688,
+          "cacheCreationInputTokens": 12544,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12546,
+          "billedTotalTokens": 21232,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:14:36.293Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 102359,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 11047,
+          "totalTokens": 11049,
+          "cacheCreationInputTokens": 12635,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12637,
+          "billedTotalTokens": 23684,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:14:38.281Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 104344,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 11164,
+          "totalTokens": 11166,
+          "cacheCreationInputTokens": 12482,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12484,
+          "billedTotalTokens": 23648,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:15:47.389Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 91008,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 9786,
+          "totalTokens": 9788,
+          "cacheCreationInputTokens": 12627,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12629,
+          "billedTotalTokens": 22415,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:16:07.871Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 91577,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 10030,
+          "totalTokens": 10032,
+          "cacheCreationInputTokens": 12458,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12460,
+          "billedTotalTokens": 22490,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:16:09.196Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 90914,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 9693,
+          "totalTokens": 9695,
+          "cacheCreationInputTokens": 12660,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12662,
+          "billedTotalTokens": 22355,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:17:27.292Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 99901,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 10852,
+          "totalTokens": 10854,
+          "cacheCreationInputTokens": 12962,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12964,
+          "billedTotalTokens": 23816,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:17:30.772Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 82900,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 8860,
+          "totalTokens": 8862,
+          "cacheCreationInputTokens": 12571,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12573,
+          "billedTotalTokens": 21433,
+          "available": true
+        }
+      },
+      {
+        "timestamp": "2026-12-10T16:17:45.812Z",
+        "agent": "SemanticContextExtractionAgent",
+        "component": "SemanticIR",
+        "sourceModule": "semanticIRExtractor.mjs",
+        "provider": "claude-cli",
+        "kind": "text",
+        "providerLabel": "Claude CLI",
+        "model": "claude-opus-5",
+        "ok": true,
+        "failureCategory": null,
+        "durationMs": 96615,
+        "timeoutMs": 600000,
+        "completionStatus": "ok",
+        "attempts": 1,
+        "usage": {
+          "inputTokens": 2,
+          "outputTokens": 10260,
+          "totalTokens": 10262,
+          "cacheCreationInputTokens": 12602,
+          "cacheReadInputTokens": 0,
+          "billedInputTokens": 12604,
+          "billedTotalTokens": 22864,
+          "available": true
+        }
+      }
+    ]
+  },
+  "code": 0,
+  "safetyNet": {
+    "agentId": "SemanticContextExtractionAgent",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  }
+}

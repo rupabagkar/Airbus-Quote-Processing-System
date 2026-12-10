@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="AgentStudio" tests="2" failures="0" skipped="1" time="1.59">
+  <testsuite name="AngularModernizer" tests="2" failures="0" skipped="1">
+    <testcase name="inputs-present" classname="AngularModernizer.inputs-present">
+    </testcase>
+    <testcase name="noop-determination" classname="AngularModernizer.noop-determination">
+      <skipped message="retracted: the agent produced c:\Users\a823496\Documents\Demo\Airbus-Working\Airbus-Quote-Processing-System\airbus-quote-processing-system-frontend\design\reports\angular-modernizer-report.json" />
+    </testcase>
+  </testsuite>
+</testsuites>

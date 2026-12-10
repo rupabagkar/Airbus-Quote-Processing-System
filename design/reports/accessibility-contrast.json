@@ -1,0 +1,313 @@
+{
+  "generatedAt": "2026-12-10T16:45:13.420Z",
+  "standard": "WCAG 2.1 AA 1.4.3 (4.5:1 text, 3:1 large text)",
+  "measuredOn": "rendered pages",
+  "screensMeasured": 4,
+  "textsChecked": 227,
+  "textsNeedingReview": 2,
+  "lowContrastTexts": 23,
+  "lowContrastFromDesign": 18,
+  "lowContrastFromGenerator": 4,
+  "lowContrastSourceUnknown": 1,
+  "screens": [
+    {
+      "screen": "01 · Analyst Queue",
+      "route": "/analyst-queue",
+      "checked": 86,
+      "needsReview": 1,
+      "count": 6,
+      "samples": [
+        {
+          "text": "MS",
+          "nodeId": "I128:41;179:185",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        },
+        {
+          "text": "Priority",
+          "nodeId": "128:177",
+          "foreground": "#0072ce",
+          "background": "#edf5f9",
+          "ratio": 4.43,
+          "required": 4.5,
+          "source": "unknown"
+        },
+        {
+          "text": "Open RFQ",
+          "nodeId": "I128:419;127:300",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        },
+        {
+          "text": "Open RFQ",
+          "nodeId": "I128:419;127:300",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        },
+        {
+          "text": "Open RFQ",
+          "nodeId": "I128:419;127:300",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        },
+        {
+          "text": "1",
+          "nodeId": "I128:627;127:300",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        }
+      ]
+    },
+    {
+      "screen": "03 · Edit Line",
+      "route": "/edit-line",
+      "checked": 16,
+      "needsReview": 0,
+      "count": 1,
+      "samples": [
+        {
+          "text": "·",
+          "nodeId": "135:837",
+          "foreground": "#a65c00",
+          "background": "#fcf0e0",
+          "ratio": 4.5,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#a65c00",
+          "designBackground": "#fcf0e0"
+        }
+      ]
+    },
+    {
+      "screen": "04 · Alternates Panel",
+      "route": "/alternates-panel",
+      "checked": 12,
+      "needsReview": 0,
+      "count": 2,
+      "samples": [
+        {
+          "text": "Fleet-approved alternates only",
+          "nodeId": "139:1113",
+          "foreground": "#00b8e0",
+          "background": "#e0f6fb",
+          "ratio": 2.1,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#00b8e0",
+          "designBackground": "#e0f6fb"
+        },
+        {
+          "text": "A320neo · 14 aircraft",
+          "nodeId": "I139:1118;127:765",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        }
+      ]
+    },
+    {
+      "screen": "06 · Discount Approvals",
+      "route": "/discount-approvals",
+      "checked": 113,
+      "needsReview": 1,
+      "count": 14,
+      "samples": [
+        {
+          "text": "MS",
+          "nodeId": "I180:183;179:185",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0eef9"
+        },
+        {
+          "text": "RFQ-2026-04817 first",
+          "nodeId": "180:264",
+          "foreground": "#00b8e0",
+          "background": "#e0f6fb",
+          "ratio": 2.1,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#00b8e0",
+          "designBackground": "#e0f6fb"
+        },
+        {
+          "text": "Dismiss",
+          "nodeId": "I180:266;127:390",
+          "foreground": "#0072ce",
+          "background": "#e0f6fb",
+          "ratio": 4.36,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#0072ce",
+          "designBackground": "#e0f6fb"
+        },
+        {
+          "text": "RFQ-2026-04817",
+          "nodeId": "180:413",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "generator",
+          "designForeground": "#0072ce",
+          "designBackground": "#ffffff",
+          "differs": [
+            "background"
+          ]
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        },
+        {
+          "text": "RFQ-2026-04823",
+          "nodeId": "180:413",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "generator",
+          "designForeground": "#0072ce",
+          "designBackground": "#ffffff",
+          "differs": [
+            "background"
+          ]
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        },
+        {
+          "text": "RFQ-2026-04830",
+          "nodeId": "180:413",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "generator",
+          "designForeground": "#0072ce",
+          "designBackground": "#ffffff",
+          "differs": [
+            "background"
+          ]
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        },
+        {
+          "text": "RFQ-2026-04839",
+          "nodeId": "180:413",
+          "foreground": "#0072ce",
+          "background": "#e0eef9",
+          "ratio": 4.13,
+          "required": 4.5,
+          "source": "generator",
+          "designForeground": "#0072ce",
+          "designBackground": "#ffffff",
+          "differs": [
+            "background"
+          ]
+        },
+        {
+          "text": "Pending",
+          "nodeId": "I180:347;127:771",
+          "foreground": "#e37e00",
+          "background": "#fcf0e0",
+          "ratio": 2.58,
+          "required": 4.5,
+          "source": "design",
+          "designForeground": "#e37e00",
+          "designBackground": "#fcf0e0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+/* agent-studio: generated from the inline styles of IconFile.tsx; colours are tokens (src/styles/tokens.css). */
+
+.label {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.input {
+  display: none;
+}
+
+.button {
+  padding: 8px 16px;
+  border: 1px solid var(--ds-color-gray-200);
+  border-radius: 4px;
+  cursor: pointer;
+  background: var(--ds-color-white);
+  font-weight: 500;
+}

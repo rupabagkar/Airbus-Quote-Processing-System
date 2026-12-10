@@ -1,0 +1,541 @@
+/* agent-studio: generated from the inline styles of ExtractedLinesPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div03ExtractedLines {
+  background-color: var(--ds-color-white);
+}
+
+.appShell {
+  background-color: var(--ds-color-gray-50);
+  border-top: 0;
+  border-right: 1px solid var(--ds-color-slate-100);
+  border-bottom: 0;
+  border-left: 0;
+}
+
+.vector {
+  object-fit: contain;
+}
+
+.quote {
+  color: var(--ds-color-sky-800);
+  font-size: 1.30953848361969px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 1.584839105606079px;
+}
+
+.satairQuoteDesk {
+  color: var(--ds-color-blue-800);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.8px;
+}
+
+.sales {
+  color: var(--ds-color-slate-700);
+  font-size: 12px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+}
+
+.navAnalystQueue {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 12px;
+}
+
+.analystQueue {
+  color: var(--ds-color-slate-900);
+  font-size: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.badge {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.p3Aog {
+  color: var(--ds-color-white);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.navDiscountApprovals {
+  background-color: var(--ds-color-transparent);
+  border-radius: 12px;
+}
+
+.navCustomers {
+  background-color: var(--ds-color-transparent);
+  border-radius: 20px;
+}
+
+.customers {
+  color: var(--ds-color-gray-900);
+  font-size: 15px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.appHeader {
+  background-color: var(--ds-color-gray-50);
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  border-left: 0;
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.updated09Dec2026 {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.buttonRefresh {
+  object-fit: contain;
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.actionBell {
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.separator {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarMetteSRensen {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 16px;
+}
+
+.ms {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 14px;
+}
+
+.metteSRensen {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.salesManager {
+  color: var(--ds-color-sky-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.iconChevronRight {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.extractedLines {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.label {
+  color: var(--ds-color-sky-600-2);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.extractedLines2 {
+  color: var(--ds-color-slate-900);
+  font-size: 28px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 34px;
+}
+
+.aogChip {
+  background-color: var(--ds-color-red-600);
+  border-radius: 999px;
+}
+
+.aogAckTimer {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.ackDueIn11 {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.rfq202604817Received {
+  color: var(--ds-color-sky-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.partResolution {
+  background-color: var(--ds-color-sky-600-2);
+  border-radius: 12px;
+}
+
+.label2 {
+  color: var(--ds-color-white);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.p3LinesStillNeed {
+  color: var(--ds-color-orange-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.customerCard {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.iconTileUsers {
+  object-fit: contain;
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.customer {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: 0.07800000309944154px;
+  text-transform: uppercase;
+}
+
+.nordicRegionalAirlines {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.confidenceChip {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 999px;
+}
+
+.p97 {
+  color: var(--ds-color-teal-800);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.h212 {
+  color: var(--ds-color-sky-600-2);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.iconTileAlert {
+  object-fit: contain;
+  cursor: pointer;
+  background-color: var(--ds-color-gray-100-3);
+  border-radius: 6px;
+}
+
+.h23 {
+  color: var(--ds-color-orange-700);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.iconTileCheck {
+  object-fit: contain;
+  pointer-events: none;
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 6px;
+}
+
+.h29 {
+  color: var(--ds-color-teal-800);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.iconTileFilter {
+  object-fit: contain;
+  pointer-events: none;
+  background-color: var(--ds-color-slate-50);
+  border-radius: 6px;
+}
+
+.h285 {
+  color: var(--ds-color-slate-900);
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.p9Of12Lines {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.p3LeftBeforePart {
+  color: var(--ds-color-orange-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.progress {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 999px;
+}
+
+.rectangle {
+  background-color: var(--ds-color-teal-800);
+  border-radius: 3px;
+}
+
+.reviewStatus {
+  color: var(--ds-color-sky-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.segmentedControl {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 6px;
+}
+
+.segmentAllActive {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.table {
+  width: 100%;
+  min-width: 920px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 88px;
+}
+
+.col2 {
+  width: 120px;
+}
+
+.col3 {
+  width: 220px;
+}
+
+.col4 {
+  width: 160px;
+}
+
+.col5 {
+  width: 112px;
+}
+
+.tr {
+  background-color: var(--ds-color-gray-50);
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  height: 40px;
+}
+
+.th {
+  color: var(--ds-color-sky-600-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-gray-50);
+}
+
+.th2 {
+  color: var(--ds-color-sky-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-gray-50);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 86%;
+}
+
+.span4 {
+  width: 46%;
+}
+
+.span5 {
+  width: 64%;
+}
+
+.span6 {
+  width: 78%;
+}
+
+.span7 {
+  width: 58%;
+}
+
+.tr2 {
+  border-bottom: 1px solid var(--ds-color-slate-100);
+  height: 55px;
+}
+
+.p1 {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.p32145522 {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.p2Ea {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.p98 {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.rectangle2 {
+  border-radius: 3px;
+}
+
+.pillConfirmed {
+  border-radius: 999px;
+}
+
+.dot {
+  border-radius: 9999px;
+}
+
+.label3 {
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.pagination {
+  background-color: var(--ds-color-gray-50);
+}
+
+.buttonPrevious {
+  background-color: var(--ds-color-transparent);
+  border-radius: 12px;
+  opacity: 0.45;
+}
+
+.label4 {
+  color: var(--ds-color-white);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.button2 {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 12px;
+}
+
+.frame {
+  background-color: var(--ds-color-orange-600);
+  border-radius: 2px;
+}

@@ -1,0 +1,14 @@
+{
+  "agent": "SEOOptimizationAgent",
+  "success": true,
+  "duration": 362,
+  "code": 0,
+  "safetyNet": {
+    "agentId": "SEOOptimizationAgent",
+    "checked": false,
+    "changedFiles": 0,
+    "reverted": [],
+    "revertedAll": false
+  },
+  "version": "3.0.0"
+}
